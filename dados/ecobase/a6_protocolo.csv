@@ -1,0 +1,47 @@
+model_id,model_name,ecosystem_type,n_groups,n_fluxos_dieta,P_bruta,P_op,razao,superest_pct,violacoes,fluxos_indispensaveis
+239,Central Gulf of California,channel/strait,27,153,1433.93,1368.5,0.9544,4.6,prejuizo,biomassa=27;qb=153;dieta=153;ee=27;respiracao=24;exportacao=15
+242,Alto Golfo de California,continental shelf,29,235,1688.36,1376.47,0.8153,18.5,prejuizo,biomassa=28;qb=235;dieta=235;ee=28;respiracao=26;exportacao=18
+246,Celestun,coastal lagoon,16,71,594.88,567.64,0.9542,4.6,prejuizo,biomassa=16;qb=71;dieta=71;ee=16;respiracao=13;exportacao=8
+247,Celestun mangrove,coastal lagoon,19,96,319.26,295.69,0.9262,7.4,prejuizo,biomassa=19;qb=96;dieta=96;ee=19;respiracao=16;exportacao=2
+252,Aleutian Islands,continental shelf,40,352,261.91,226.62,0.8652,13.5,prejuizo,biomassa=40;qb=352;dieta=352;ee=40;respiracao=37;exportacao=22
+2,"Alaska, Prince William Sound",bay/fjord,19,62,6628.25,6222.1,0.9387,6.1,prejuizo,biomassa=19;qb=62;dieta=62;ee=19;respiracao=16;exportacao=6
+323,Campeche,beach,19,100,352.18,330.13,0.9374,6.3,prejuizo,biomassa=19;qb=100;dieta=100;ee=19;respiracao=16;exportacao=12
+335,Bay of Biscay,continental shelf,32,192,129684.47,105025.21,0.8099,19.0,prejuizo,biomassa=32;qb=192;dieta=192;ee=32;respiracao=28;exportacao=14
+403,Western Channel,channel/strait,52,424,109.27,84.56,0.7738,22.6,prejuizo,biomassa=52;qb=424;dieta=424;ee=52;respiracao=49;exportacao=41
+405,Australia North West Shelf,continental shelf,37,334,947.87,883.08,0.9317,6.8,prejuizo,biomassa=37;qb=334;dieta=334;ee=37;respiracao=33;exportacao=28
+417,Baja California,continental shelf,18,114,1162.99,1003.36,0.8627,13.7,prejuizo,biomassa=18;qb=114;dieta=114;ee=18;respiracao=16;exportacao=13
+433,BlackSea,continental shelf,7,12,2236.02,2235.96,1.0,0.0,prejuizo,biomassa=7;qb=12;dieta=12;ee=7;respiracao=5;exportacao=4
+434,Black Sea,,7,12,24542.15,19999.19,0.8149,18.5,prejuizo,biomassa=7;qb=12;dieta=12;ee=7;respiracao=5;exportacao=4
+447,Antarctic,open ocean,61,691,1570.48,1494.66,0.9517,4.8,prejuizo,biomassa=61;qb=691;dieta=691;ee=61;respiracao=54;exportacao=12
+465,Albatross Bay,bay/fjord,99,1192,980.65,803.37,0.8192,18.1,prejuizo,biomassa=99;qb=1192;dieta=1192;ee=99;respiracao=85;exportacao=69
+473,Calvi Bay,bay/fjord,27,169,1471.09,1294.66,0.8801,12.0,prejuizo,biomassa=27;qb=169;dieta=169;ee=27;respiracao=24;exportacao=11
+478,British Columbia coast,continental shelf,53,463,1660.77,1536.68,0.9253,7.5,prejuizo,biomassa=53;qb=463;dieta=463;ee=53;respiracao=50;exportacao=34
+486,Cape Verde,continental shelf,31,220,740.48,680.35,0.9188,8.1,prejuizo,biomassa=31;qb=220;dieta=220;ee=31;respiracao=28;exportacao=25
+567,Arachania,beach,9,21,7.5,0.24,0.0315,96.9,prejuizo,biomassa=9;qb=21;dieta=21;ee=9;respiracao=7;exportacao=1
+568,Barra Del Chuy,beach,20,60,30.16,29.29,0.9712,2.9,prejuizo,biomassa=20;qb=60;dieta=60;ee=20;respiracao=18;exportacao=1
+608,Central Baltic Sea,continental shelf,22,89,442.03,427.62,0.9674,3.3,prejuizo,biomassa=22;qb=89;dieta=89;ee=22;respiracao=17;exportacao=8
+633,Bay of Biscay,continental shelf,37,463,1559.29,1440.9,0.9241,7.6,prejuizo,biomassa=37;qb=463;dieta=463;ee=37;respiracao=35;exportacao=24
+634,Bay of Biscay,continental shelf,37,456,1558.9,1440.88,0.9243,7.6,prejuizo,biomassa=37;qb=456;dieta=456;ee=37;respiracao=35;exportacao=24
+637,Central Chile,upwelling,21,60,4337.84,3983.3,0.9183,8.2,prejuizo,biomassa=21;qb=60;dieta=60;ee=21;respiracao=19;exportacao=17
+655,"Canada, Grand Banks of Newfoundland",open ocean,31,278,481.91,414.99,0.8611,13.9,prejuizo,biomassa=31;qb=278;dieta=278;ee=31;respiracao=29;exportacao=21
+682,Bolinao Coral Reef,coastal lagoon,26,108,103.09,84.98,0.8243,17.6,prejuizo,biomassa=26;qb=108;dieta=108;ee=26;respiracao=21;exportacao=20
+691,Black Sea,continental shelf,9,17,77.27,77.24,0.9996,0.0,prejuizo,biomassa=9;qb=17;dieta=17;ee=9;respiracao=7;exportacao=4
+692,Black Sea,continental shelf,9,17,66.97,65.93,0.9844,1.6,prejuizo,biomassa=9;qb=17;dieta=17;ee=9;respiracao=7;exportacao=5
+693,Black Sea,continental shelf,10,20,24.94,23.61,0.9469,5.3,prejuizo,biomassa=10;qb=20;dieta=20;ee=10;respiracao=8;exportacao=5
+728,Barnegat Bay,Estuary,27,109,2267.75,1871.34,0.8252,17.5,prejuizo,biomassa=27;qb=109;dieta=109;ee=27;respiracao=23;exportacao=15
+732,Celtic Sea-Biscay,continental shelf,38,450,857.7,803.38,0.9367,6.3,prejuizo,biomassa=38;qb=450;dieta=450;ee=38;respiracao=35;exportacao=30
+733,Celtic Sea-Biscay,continental shelf,38,453,827.69,770.99,0.9315,6.9,prejuizo,biomassa=38;qb=453;dieta=453;ee=38;respiracao=35;exportacao=30
+734,Celtic Sea,continental shelf,48,476,554.61,439.76,0.7929,20.7,prejuizo,biomassa=48;qb=476;dieta=476;ee=48;respiracao=43;exportacao=35
+735,Celtic Sea,continental shelf,48,485,627.53,483.32,0.7702,23.0,prejuizo,biomassa=48;qb=485;dieta=485;ee=48;respiracao=43;exportacao=35
+736,Bay of Biscay,continental shelf,43,343,1032.24,918.86,0.8902,11.0,prejuizo,biomassa=43;qb=343;dieta=343;ee=43;respiracao=38;exportacao=31
+737,Bay of Biscay,continental shelf,43,342,557.81,433.29,0.7768,22.3,prejuizo,biomassa=43;qb=342;dieta=342;ee=43;respiracao=38;exportacao=31
+738,Azores,Open ocean,45,406,26.48,18.82,0.7105,29.0,prejuizo,biomassa=45;qb=406;dieta=406;ee=45;respiracao=42;exportacao=35
+752,Baie de Seine,Estuary,42,333,236.77,198.23,0.8372,16.3,balanco-energia;prejuizo,biomassa=42;qb=333;dieta=333;ee=42;respiracao=39;exportacao=22
+754,Celtic Sea,continental shelf,54,706,491.2,444.9,0.9057,9.4,prejuizo,biomassa=54;qb=706;dieta=706;ee=54;respiracao=50;exportacao=38
+760,Aegean Sea,Open ocean,44,311,278.35,258.25,0.9278,7.2,prejuizo,biomassa=44;qb=311;dieta=311;ee=44;respiracao=41;exportacao=36
+766,Cap de Creus MPA - whole,Beach,67,702,325.81,308.41,0.9466,5.3,prejuizo,biomassa=67;qb=702;dieta=702;ee=67;respiracao=59;exportacao=32
+768,Apalachicola Bay,Estuary,54,516,2116.11,2116.11,1.0,0.0,NENHUMA,biomassa=54;qb=516;dieta=516;ee=54;respiracao=51;exportacao=31
+773,Carretas-Pereyra coastal lagoon system,coastal lagoon,32,191,349.93,349.93,1.0,0.0,NENHUMA,biomassa=32;qb=191;dieta=191;ee=32;respiracao=30;exportacao=1
+776,Apalachicola Bay,Estuary,52,577,2231.01,2231.01,1.0,0.0,NENHUMA,biomassa=52;qb=577;dieta=577;ee=52;respiracao=49;exportacao=27
+777,Burrard Inlet 1750-1980 CE,bay/fjord,52,213,211.92,211.92,1.0,0.0,NENHUMA,biomassa=52;qb=213;dieta=213;ee=52;respiracao=41;exportacao=39
+780,Bonifacio Straits Natural Reserve,marine-coastal,39,375,407.2,407.2,1.0,0.0,NENHUMA,biomassa=39;qb=375;dieta=375;ee=39;respiracao=34;exportacao=24

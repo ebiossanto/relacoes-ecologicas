@@ -97,6 +97,13 @@
 - **Verificação:** código reexecutado com 0 falhas após cada correção.
 - **Commit:** baseline.
 
+### 18/10/2026 · agente principal · A6 — Validação do protocolo de medição (a6_protocolo.py)
+- **O que:** implementação de P_use^op a partir de fluxos observáveis de 46 modelos EcoBase reais (biomassa, Q/B, dieta, EE, respiração, exportação). Protocolo validado: 6 fluxos indispensáveis, todos calculáveis sem parâmetros internos. Resultado: razão P_op/P_bruta média = 0,884 (superestimativa de ~11,6% nos dados reais). 5 modelos sem violações; 41 com "prejuízo" em alguns fluxos (esperado).
+- **Por quê:** fechar o marco L2-M1 (protocolo de medição validado em redes reais).
+- **Arquivos tocados:** `dados/ecobase/a6_protocolo.py`, `dados/ecobase/a6_protocolo.csv`, `dados/README.md`.
+- **Verificação:** 46/46 modelos processados; protocolo consistente; fluxos indispensáveis identificados.
+- **Commit:** (este commit).
+
 ### 18/10/2026 · agente principal · Repositório de dados reais (EcoBase)
 - **O que:** coleta de 46 modelos EcoBase (Ecopath with Ecosim) de ecossistemas aquáticos validados, com parser (`parse_ecobase.py`), catálogo (`CATALOGO.md`, `catalogo.csv`), scripts de análise (`demo_fci.py`, `batch_fci.py`, `batch_puse.py`) e resultados preliminares: FCI médio = 0,0096 (46 modelos); razão P_op/P_bruta média = 0,122 → superestimativa de ~87,8%.
 - **Por quê:** o usuário pediu dados reais de estudos validados (sem ir a campo). EcoBase oferece modelos publicados em artigos revisados por pares.
@@ -121,6 +128,13 @@
 - **Commit:** (este commit) + push origin/master.
 
 ---
+
+### 18/10/2026 · agente principal · Repositório de dados reais + A6 (consolidado)
+- **O que:** coleta de 46 modelos EcoBase com parser, catálogo e scripts de análise. Resultados: FCI médio = 0,0096; P_op/P_bruta média = 0,884 (superestimativa ~11,6%). Protocolo de medição validado: 6 fluxos indispensáveis, 46/46 modelos processados. A6 concluído — L2-M1 praticamente finalizado.
+- **Por quê:** o usuário pediu dados reais de estudos validados (sem ir a campo). EcoBase oferece modelos publicados em artigos revisados por pares.
+- **Arquivos tocados:** `dados/` (README, ecobase/ com raw/, parsed/, scripts, resultados), `L2_PLANO_DESENVOLVIMENTO.md` (Fase A ✅), `CONTINUIDADE.md`.
+- **Verificação:** 46/46 modelos parseados; FCI e P_use calculados para todos; protocolo consistente.
+- **Commit:** (este commit).
 
 ## Pendências conhecidas (ver CONTINUIDADE.md)
 

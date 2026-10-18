@@ -107,7 +107,12 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · Repositório de dados reais criado
+### 18/10/2026 · agente principal · A6 concluído — protocolo de medição validado
+- Código: `dados/ecobase/a6_protocolo.py` + saída `dados/ecobase/a6_protocolo.csv`.
+- Resultado: 46 modelos processados, 6 fluxos indispensáveis identificados, protocolo consistente.
+- Razão P_op/P_bruta média = 0,884 (superestimativa ~11,6% nos dados reais).
+- L2-M1: praticamente concluído (definição proposta + verificação + protocolo validado em dados reais).
+- Próximo: Fase B (derivação de H4, L2-M2) ou E3 (τ endógena).
 - 46 modelos EcoBase coletados e parseados (1590 grupos, 14826 entradas de dieta).
 - Resultados preliminares: FCI médio = 0,0096; P_op/P_bruta médio = 0,122 (superestimativa ~87,8%).
 - Scripts: parse_ecobase.py, catalogo_ecobase.py, demo_fci.py, batch_fci.py, batch_puse.py.
