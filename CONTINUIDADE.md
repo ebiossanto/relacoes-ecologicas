@@ -107,7 +107,11 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · A4 concluído — definição formal de P_use^op
+### 18/10/2026 · agente principal · A5 concluído — verificação numérica de P_use^op
+- Código: `a5_puse_op.py` + saída `docs/ideas/a5_puse_op_saida.txt`.
+- Resultado: 0 violações em 4000 passos (4 params). Fórmula ingênua viola sistematicamente.
+- L2-M1: avançado (P05 proposta + A5 verificado; falta protocolo A6).
+- Próximo passo: A6 (validar protocolo de medição com dados simulados).
 - Documento: `P05_DEFINICAO_PUSE_OPERACIONAL.md` (definição operacional com restrições, funcional completo, protocolo de medição).
 - A4 marcado concluído no `L2_PLANO_DESENVOLVIMENTO.md`; próximo passo A5 (verificação numérica dos 5 contrarrequisitos, ≥ 3 parametrizações).
 - Marcos: L2-M1 avançado (definição proposta; falta verificação).

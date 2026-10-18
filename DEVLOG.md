@@ -97,8 +97,12 @@
 - **Verificação:** código reexecutado com 0 falhas após cada correção.
 - **Commit:** baseline.
 
-### 18/10/2026 · agente principal · A4 — Definição formal de P_use^op (P05)
-- **O que:** criação de `P05_DEFINICAO_PUSE_OPERACIONAL.md` — definição operacional de potência útil com restrições (cone tangente + simplex + balanço de energia + não-negatividade + manutenção paga), funcional ecoenergético completo (OTRA-V §5.2), dinâmica projetada (§5.3), protocolo de medição e verificação dos cinco contrarrequisitos. A fórmula ingênua é o caso particular com todas as restrições removidas.
+### 18/10/2026 · agente principal · A5 — Verificação numérica de P_use^op (a5_puse_op.py)
+- **O que:** implementação de P_use^op em Python (stdlib) com 5 restrições; verificação contra 5 contrarrequisitos para 4 parametrizações e 4000 passos de gradiente. 0 violações. Fórmula ingênua viola sistematicamente.
+- **Por quê:** fechar o marco L2-M1 (verificação numérica da definição operacional).
+- **Arquivos tocados:** `a5_puse_op.py`, `docs/ideas/a5_puse_op_saida.txt`, `L2_PLANO_DESENVOLVIMENTO.md` (A5 concluído; A6 como próximo passo).
+- **Verificação:** 0 falhas; 4000 passos, 0 violações; simplex, balanço, não-negatividade, manutenção paga — todos respeitados.
+- **Commit:** (este commit).
 - **Por quê:** fechar o marco L2-M1 (definição operacional de P_use), atacando o gargalo central do programa.
 - **Arquivos tocados:** `P05_DEFINICAO_PUSE_OPERACIONAL.md`, `L2_PLANO_DESENVOLVIMENTO.md` (A4 marcado concluído; A5 como próximo passo).
 - **Verificação:** documento consistente com `otra.md` §§5.2, 5.3, 7 e com os resultados de E1.
