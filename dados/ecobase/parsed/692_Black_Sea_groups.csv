@@ -1,0 +1,10 @@
+group_seq,group_name,biomass,biomass_habitat_area,habitat_area,pb,qb,ee,ge,respiration,biomass_accum,biomass_accum_rate,emigration,immigration,export,other_mort,gs,pp,vbk,b_hab_area_input,pb_input,ee_input,qb_input,detritus_import,emigration_rate,shadow_price,ge_input,diet_imp,diet_descr,taxon_descr,pedigree_assignment_descr
+4.0,Small pelagic fish,1.457,1.457,1.0,1.5,11.0,0.413146764,0.13636364,10.6361,0.0,0.0,0.0,0.0,0.41,-9999.0,0.2,0.0,0.3,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+3.0,Demersal fish,0.329,0.329,1.0,0.63,1.5,0.42737478,0.42,0.18753,0.0,0.0,0.0,0.0,0.0212,-9999.0,0.2,0.0,0.3,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+2.0,Piscivorous fish,0.0497926921,-9999.0,1.0,0.55,5.0,0.995,0.11,0.171784788,0.0,0.0,0.0,0.0,0.0263,-9999.0,0.2,0.0,0.3,false,true,true,true,0.0,0.0,0.0,false,0.4,,,
+8.0,Phytoplankton,1.95,1.95,1.0,291.0,0.0,0.3724483,-9999.0,0.0,0.0,0.0,0.0,0.0,0.0,-9999.0,0.0,1.0,0.3,true,true,false,false,0.0,0.0,0.0,false,0.0,,,
+1.0,Dolphins,0.00999001,-9999.0,1.0,0.35,19.0,0.286,0.018421052,0.148351654,0.0,0.0,0.0,0.0,0.001,-9999.0,0.2,0.0,0.3,false,true,true,true,0.0,0.0,0.0,false,0.0,,,
+7.0,Noctiluca,1.06,1.06,1.0,7.3,36.2,0.0,0.201657459,22.9595985,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.3,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+5.0,Aurelia,0.48,0.48,1.0,11.0,29.2,0.0,0.376712322,5.93280029,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.3,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+9.0,Detritus,80.0,80.0,1.0,-9999.0,-9999.0,0.0,-9999.0,0.0,0.0,0.0,0.0,0.0,317.5589,-9999.0,0.0,2.0,-1.0,true,false,true,false,0.0,0.0,0.0,false,0.0,,,
+6.0,Zooplankton,0.903,0.903,1.0,44.0,345.0,0.727109134,0.127536237,209.496,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.3,true,true,false,true,0.0,0.0,0.0,false,0.0,,,

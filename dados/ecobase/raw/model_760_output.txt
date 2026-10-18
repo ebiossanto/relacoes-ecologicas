@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>760</model_number><model_name>Aegean Sea</model_name><country>Greece + Turkey</country><area>201535</area><geographic_extent>BOX(22.5297 34.6808750541378,27.9186366882351 41.1400656541422)</geographic_extent><ecosystem_type>Open ocean</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>A mass balanced Ecopath model in the Aegean Sea, a highly exploited ecosystem located in the eastern Mediterranean Sea, between Greece and Turkey, including 44 functional groups.</description><num_group>44</num_group><num_digits>3</num_digits><model_year>2003</model_year><model_period>3</model_period><author>Ioannis Keramidas</author><contact>ioannis.keramidas@outlook.com</contact><url>https://doi.org/10.1016/j.rsma.2022.102704</url><doi>https://doi.org/10.3354/meps14724</doi><temperature_mean>19.35</temperature_mean><temperature_min>0</temperature_min><temperature_max>0</temperature_max><depth_mean>0</depth_mean><depth_min>0</depth_min><depth_max>2250</depth_max><reference>Keramidas et al. 2022</reference><comments_objectives>The Ecopath model was published in 2022 (&lt;A href=https://doi.org/10.1016/j.rsma.2022.102704&gt;https://doi.org/10.1016/j.rsma.2022.102704&lt;/A&gt;) and, in 2024, an Ecosim model 
+was developed based on this initial model (&lt;A href=https://doi.org/10.3354/meps14724&gt;https://doi.org/10.3354/meps14724&lt;/A&gt;). Ecospace model was published afterwards(&lt;A href=https://www.sciencedirect.com/science/article/pii/S0304380025002649&gt;https://www.sciencedirect.com/science/article/pii/S0304380025002649&lt;/A&gt;)</comments_objectives><is_fitted>true</is_fitted><ecosim>true</ecosim><ecospace>true</ecospace><whole_food_web>false</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>true</environment_variability><ecosyst_functioning>true</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><comments_objectives>The Ecopath model was published in 2022 (&lt;A href=https://doi.org/10.1016/j.rsma.2022.102704&gt;https://doi.org/10.1016/j.rsma.2022.102704&lt;/A&gt;) and, in 2024, an Ecosim model 
+was developed based on this initial model (&lt;A href=https://doi.org/10.3354/meps14724&gt;https://doi.org/10.3354/meps14724&lt;/A&gt;). Ecospace model was published afterwards(&lt;A href=https://www.sciencedirect.com/science/article/pii/S0304380025002649&gt;https://www.sciencedirect.com/science/article/pii/S0304380025002649&lt;/A&gt;)</comments_objectives><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Anglerfish</group_name><group_seq>23</group_seq><tl>3.860437</tl><biomass>0.1687218</biomass><ee>0.09215537</ee><pb>0.6602612</pb><qb>3.45</qb><other_mort>0.5994145</other_mort>
+</group>
+
+<group>
+<group_name>Benthic invertebrates</group_name><group_seq>4</group_seq><tl>2.053356</tl><biomass>10.71</biomass><ee>0.8981358</ee><pb>1.9</pb><qb>5.844</qb><other_mort>0.1935419</other_mort>
+</group>
+
+<group>
+<group_name>Benthic small crustaceans</group_name><group_seq>6</group_seq><tl>2.190493</tl><biomass>1.366</biomass><ee>0.872577</ee><pb>9.29</pb><qb>56.11</qb><other_mort>1.18376</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>44</group_seq><tl>1</tl><biomass>29.86</biomass><ee>0.8878871</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-1121.017</other_mort>
+</group>
+
+<group>
+<group_name>Discards</group_name><group_seq>43</group_seq><tl>1</tl><biomass>0.1085807</biomass><ee>0.8912899</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-1086.992</other_mort>
+</group>
+
+<group>
+<group_name>Dolphins</group_name><group_seq>41</group_seq><tl>4.303128</tl><biomass>0.017</biomass><ee>0.0367647</ee><pb>0.08</pb><qb>12.97</qb><other_mort>0.07705882</other_mort>
+</group>
+
+<group>
+<group_name>European anchovy</group_name><group_seq>15</group_seq><tl>3.265138</tl><biomass>1.966745</biomass><ee>0.9913763</ee><pb>2.808134</pb><qb>9.1</qb><other_mort>0.02421639</other_mort>
+</group>
+
+<group>
+<group_name>European hake</group_name><group_seq>25</group_seq><tl>3.442111</tl><biomass>0.572185</biomass><ee>0.5165867</ee><pb>1.234142</pb><qb>4</qb><other_mort>0.5966008</other_mort>
+</group>
+
+<group>
+<group_name>European pilchard</group_name><group_seq>16</group_seq><tl>2.912164</tl><biomass>2.196661</biomass><ee>0.9292283</ee><pb>2.543311</pb><qb>24.8</qb><other_mort>0.1799944</other_mort>
+</group>
+
+<group>
+<group_name>Flatfishes</group_name><group_seq>24</group_seq><tl>3.323893</tl><biomass>0.06996638</biomass><ee>0.9162523</ee><pb>0.7206618</pb><qb>9.046154</qb><other_mort>0.0603538</other_mort>
+</group>
+
+<group>
+<group_name>Gurnards</group_name><group_seq>27</group_seq><tl>3.360109</tl><biomass>0.1435486</biomass><ee>0.4145882</ee><pb>0.5029671</pb><qb>8.4</qb><other_mort>0.2944428</other_mort>
+</group>
+
+<group>
+<group_name>Horse mackerels</group_name><group_seq>20</group_seq><tl>3.538933</tl><biomass>0.2345946</biomass><ee>0.8760255</ee><pb>1.020614</pb><qb>7.65</qb><other_mort>0.1265301</other_mort>
+</group>
+
+<group>
+<group_name>Jellyfish</group_name><group_seq>7</group_seq><tl>2.85042</tl><biomass>1.31</biomass><ee>0.4307469</ee><pb>15.75</pb><qb>23.84</qb><other_mort>8.965736</other_mort>
+</group>
+
+<group>
+<group_name>Large pelagics</group_name><group_seq>22</group_seq><tl>4.528417</tl><biomass>0.053</biomass><ee>0.8515626</ee><pb>0.2459017</pb><qb>4.75</qb><other_mort>0.03650102</other_mort>
+</group>
+
+<group>
+<group_name>Lobsters</group_name><group_seq>11</group_seq><tl>3.061522</tl><biomass>0.01089589</biomass><ee>0.4802014</ee><pb>2.475</pb><qb>7.21</qb><other_mort>1.286502</other_mort>
+</group>
+
+<group>
+<group_name>Mackerels</group_name><group_seq>19</group_seq><tl>4.018176</tl><biomass>0.1000903</biomass><ee>0.9955395</ee><pb>2.148107</pb><qb>5.75</qb><other_mort>0.00958153</other_mort>
+</group>
+
+<group>
+<group_name>Macrozooplankton</group_name><group_seq>3</group_seq><tl>2.531101</tl><biomass>0.995</biomass><ee>0.9606783</ee><pb>20.26</pb><qb>57.49</qb><other_mort>0.796658</other_mort>
+</group>
+
+<group>
+<group_name>Medium-large demersals 1</group_name><group_seq>33</group_seq><tl>3.693862</tl><biomass>0.06454512</biomass><ee>0.2579336</ee><pb>0.5643866</pb><qb>6.244444</qb><other_mort>0.4188123</other_mort>
+</group>
+
+<group>
+<group_name>Medium-large demersals 2</group_name><group_seq>34</group_seq><tl>3.472477</tl><biomass>0.07018503</biomass><ee>0.4338008</ee><pb>0.9579768</pb><qb>4.475</qb><other_mort>0.5424057</other_mort>
+</group>
+
+<group>
+<group_name>Medium pelagics</group_name><group_seq>21</group_seq><tl>4.116146</tl><biomass>0.2528441</biomass><ee>0.4606039</ee><pb>0.7053421</pb><qb>7.166667</qb><other_mort>0.3804587</other_mort>
+</group>
+
+<group>
+<group_name>Micro/Mesozooplankton</group_name><group_seq>2</group_seq><tl>2.010101</tl><biomass>4.987</biomass><ee>0.9350592</ee><pb>28.385</pb><qb>81.01</qb><other_mort>1.843345</other_mort>
+</group>
+
+<group>
+<group_name>Monk seal</group_name><group_seq>42</group_seq><tl>4.307251</tl><biomass>0.004</biomass><ee>0.02</ee><pb>0.125</pb><qb>12.125</qb><other_mort>0.1225</other_mort>
+</group>
+
+<group>
+<group_name>Norway lobster</group_name><group_seq>12</group_seq><tl>2.708061</tl><biomass>0.01479218</biomass><ee>0.9077986</ee><pb>1.35</pb><qb>4.865</qb><other_mort>0.1244718</other_mort>
+</group>
+
+<group>
+<group_name>Octopus and cuttlefish</group_name><group_seq>13</group_seq><tl>3.164242</tl><biomass>0.439946</biomass><ee>0.9523346</ee><pb>2.552</pb><qb>5.883</qb><other_mort>0.1216421</other_mort>
+</group>
+
+<group>
+<group_name>Other gadiforms</group_name><group_seq>26</group_seq><tl>3.428508</tl><biomass>0.6227598</biomass><ee>0.7518497</ee><pb>0.4134465</pb><qb>6.183333</qb><other_mort>0.1025969</other_mort>
+</group>
+
+<group>
+<group_name>Other small pelagics</group_name><group_seq>17</group_seq><tl>3.239632</tl><biomass>1.152946</biomass><ee>0.8245409</ee><pb>1.354147</pb><qb>14.1375</qb><other_mort>0.2375976</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>1</group_seq><tl>1</tl><biomass>2.664</biomass><ee>0.9821104</ee><pb>120.215</pb><qb>0</qb><other_mort>2.1506</other_mort>
+</group>
+
+<group>
+<group_name>Picarels and bogue</group_name><group_seq>18</group_seq><tl>3.367094</tl><biomass>0.7842993</biomass><ee>0.9082607</ee><pb>1.837113</pb><qb>9.033334</qb><other_mort>0.1685354</other_mort>
+</group>
+
+<group>
+<group_name>Piscivorous deep sea fish</group_name><group_seq>36</group_seq><tl>3.419723</tl><biomass>0.2174342</biomass><ee>0.9643273</ee><pb>0.2469581</pb><qb>6.84</qb><other_mort>0.008809667</other_mort>
+</group>
+
+<group>
+<group_name>Planktivorous deep sea fish</group_name><group_seq>35</group_seq><tl>3.156404</tl><biomass>0.5103969</biomass><ee>0.9807798</ee><pb>0.3419111</pb><qb>16.85</qb><other_mort>0.006571611</other_mort>
+</group>
+
+<group>
+<group_name>Polychaetes</group_name><group_seq>5</group_seq><tl>2.108383</tl><biomass>6.19</biomass><ee>0.9096391</ee><pb>2.85</pb><qb>15.41</qb><other_mort>0.2575287</other_mort>
+</group>
+
+<group>
+<group_name>Rays and skates</group_name><group_seq>37</group_seq><tl>3.665368</tl><biomass>0.1514502</biomass><ee>0.1322717</ee><pb>0.2442157</pb><qb>4.2</qb><other_mort>0.2119128</other_mort>
+</group>
+
+<group>
+<group_name>Red mullets</group_name><group_seq>28</group_seq><tl>3.493342</tl><biomass>0.07322223</biomass><ee>0.7630036</ee><pb>1.814266</pb><qb>7.6</qb><other_mort>0.4299743</other_mort>
+</group>
+
+<group>
+<group_name>Rockfish</group_name><group_seq>29</group_seq><tl>3.495397</tl><biomass>0.04568275</biomass><ee>0.2595343</ee><pb>0.4440437</pb><qb>6.6</qb><other_mort>0.3287991</other_mort>
+</group>
+
+<group>
+<group_name>Seabirds</group_name><group_seq>40</group_seq><tl>2.541208</tl><biomass>0.001</biomass><ee>0.001980198</ee><pb>5.05</pb><qb>99.22</qb><other_mort>5.04</other_mort>
+</group>
+
+<group>
+<group_name>Sea turtles</group_name><group_seq>39</group_seq><tl>2.893707</tl><biomass>0.08</biomass><ee>0.003787879</ee><pb>0.165</pb><qb>2.743</qb><other_mort>0.164375</other_mort>
+</group>
+
+<group>
+<group_name>Sharks</group_name><group_seq>38</group_seq><tl>4.166295</tl><biomass>0.2101547</biomass><ee>0.3740075</ee><pb>0.0831009</pb><qb>4.2</qb><other_mort>0.05202054</other_mort>
+</group>
+
+<group>
+<group_name>Shelf crabs</group_name><group_seq>8</group_seq><tl>2.894541</tl><biomass>0.07741021</biomass><ee>0.9171739</ee><pb>2.85</pb><qb>12.58</qb><other_mort>0.2360543</other_mort>
+</group>
+
+<group>
+<group_name>Shrimps</group_name><group_seq>10</group_seq><tl>3.038693</tl><biomass>0.4456868</biomass><ee>0.673484</ee><pb>3.48</pb><qb>8.32</qb><other_mort>1.136276</other_mort>
+</group>
+
+<group>
+<group_name>Slope crabs</group_name><group_seq>9</group_seq><tl>2.894541</tl><biomass>0.000806361</biomass><ee>0.9132087</ee><pb>1.49</pb><qb>8.2</qb><other_mort>0.1293191</other_mort>
+</group>
+
+<group>
+<group_name>Small demersals 1</group_name><group_seq>30</group_seq><tl>3.221973</tl><biomass>0.1025257</biomass><ee>0.6474459</ee><pb>1.229357</pb><qb>10.2</qb><other_mort>0.4334147</other_mort>
+</group>
+
+<group>
+<group_name>Small demersals 2</group_name><group_seq>31</group_seq><tl>3.228364</tl><biomass>0.1616288</biomass><ee>0.7552752</ee><pb>0.6128955</pb><qb>8.976923</qb><other_mort>0.1499907</other_mort>
+</group>
+
+<group>
+<group_name>Small demersals 3</group_name><group_seq>32</group_seq><tl>3.201149</tl><biomass>0.04352378</biomass><ee>0.8623344</ee><pb>0.2864777</pb><qb>11.23077</qb><other_mort>0.03943814</other_mort>
+</group>
+
+<group>
+<group_name>Squids</group_name><group_seq>14</group_seq><tl>3.890465</tl><biomass>0.6209143</biomass><ee>0.8354909</ee><pb>2.792</pb><qb>23.966</qb><other_mort>0.4593093</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

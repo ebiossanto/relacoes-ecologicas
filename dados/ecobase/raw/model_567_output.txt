@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>567</model_number><model_name>Arachania</model_name><country>Uruguay</country><area>2</area><region>41</region><lme>14</lme><geographic_extent>BOX(-54.15520174769967 -34.65140309138288,-54.12219553011555 -34.59431700455428)</geographic_extent><ecosystem_type>beach</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>este es el ultimo; 06/07/2009 01:59:27 p.m.; 06/07/2009 02:01:07 p.m.</description><num_group>9</num_group><num_digits>3</num_digits><model_year>1992</model_year><model_period>15</model_period><author>Lercari, D.</author><contact>lercari@fcien.edu.uy</contact><url>http://www.sciencedirect.com/science/article/pii/S0304380010004229</url><temperature_mean>19</temperature_mean><temperature_min>12</temperature_min><temperature_max>27</temperature_max><depth_mean>0.5</depth_mean><depth_min>0</depth_min><depth_max>2</depth_max><reference>Lercari D.,Bergamino L.,Defeo O.(2010). Trophic models in sandy beaches with contrasting morphodynamics: comparing ecosystem structure and biomass flow Ecological Modelling. pp 2751-2759</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Atlantorchestoidea brasiliensis</group_name><group_seq>2</group_seq><tl>0</tl><biomass>0.4650961</biomass><ee>-9999</ee><pb>2.326204</pb><qb>212.2693</qb><other_mort>23262.04</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>9</group_seq><tl>0</tl><biomass>141.475</biomass><ee>0.06844477</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-9314.621</other_mort>
+</group>
+
+<group>
+<group_name>Donax hanleyanus</group_name><group_seq>6</group_seq><tl>0</tl><biomass>20.13247</biomass><ee>-9999</ee><pb>1.396274</pb><qb>6.900596</qb><other_mort>13962.74</other_mort>
+</group>
+
+<group>
+<group_name>Emerita brasiliensis</group_name><group_seq>5</group_seq><tl>0</tl><biomass>4.483127</biomass><ee>-9999</ee><pb>3.614982</pb><qb>6.535106</qb><other_mort>36149.82</other_mort>
+</group>
+
+<group>
+<group_name>Excirolana braziliensis</group_name><group_seq>4</group_seq><tl>0</tl><biomass>0.1694408</biomass><ee>-9999</ee><pb>3.778907</pb><qb>82.62095</qb><other_mort>37789.07</other_mort>
+</group>
+
+<group>
+<group_name>Fishes</group_name><group_seq>1</group_seq><tl>0</tl><biomass>1.157928</biomass><ee>-9999</ee><pb>1.156388</pb><qb>4.627669</qb><other_mort>11563.88</other_mort>
+</group>
+
+<group>
+<group_name>Hemipodus olivieri</group_name><group_seq>3</group_seq><tl>0</tl><biomass>0.7094777</biomass><ee>-9999</ee><pb>3.567846</pb><qb>19.32543</qb><other_mort>35678.46</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>8</group_seq><tl>0</tl><biomass>16.83766</biomass><ee>-9999</ee><pb>509.5485</pb><qb>-9999</qb><other_mort>5095485</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton</group_name><group_seq>7</group_seq><tl>0</tl><biomass>2.580918</biomass><ee>-9999</ee><pb>114.6622</pb><qb>313.2169</qb><other_mort>1146622</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

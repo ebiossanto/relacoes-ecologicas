@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>777</model_number><model_name>Burrard Inlet 1750-1980 CE</model_name><country>Canada</country><area>443</area><geographic_extent>BOX(-123.7 49.26,-122.83 49.49)</geographic_extent><ecosystem_type>bay/fjord</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>Ecopath and Ecosim model of səl̓ilwət (Burrard Inlet, BC, Canada) from 1750-1980 CE, incorporating major events with ecological impacts. Contact for Ecosim.</description><num_group>52</num_group><num_digits>3</num_digits><model_year>1750</model_year><model_period>230</model_period><author>Meaghan Efford</author><contact>meaghan.efford@gmail.com</contact><url>http://hdl.handle.net/2429/89446 </url><doi>10.14288/1.0445601 </doi><temperature_mean>0</temperature_mean><temperature_min>0</temperature_min><temperature_max>0</temperature_max><depth_mean>0</depth_mean><depth_min>0</depth_min><depth_max>0</depth_max><reference>Efford, M. (2024). Archaeological investigations and ecological modelling into pre-contact (1792 CE) Tsleil-Waututh stewardship of Burrard Inlet, BC, Canada (T). University of British Columbia. Retrieved from https://open.library.ubc.ca/collections/ubctheses/24/items/1.0445601</reference><comments_objectives>Smallpox, urbanization, and shoreline loss.</comments_objectives><is_fitted>false</is_fitted><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>false</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>true</other_impact_assessment><comments_objectives>Smallpox, urbanization, and shoreline loss.</comments_objectives><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Anchovy</group_name><group_seq>18</group_seq><tl>2.213302</tl><biomass>2.4</biomass><ee>0.5648286</ee><pb>1</pb><qb>2.25</qb><other_mort>0.4351714</other_mort>
+</group>
+
+<group>
+<group_name>Berries</group_name><group_seq>3</group_seq><tl>1</tl><biomass>0.456</biomass><ee>0.9520096</ee><pb>2</pb><qb>0</qb><other_mort>0.09598076</other_mort>
+</group>
+
+<group>
+<group_name>Birds pelagic</group_name><group_seq>8</group_seq><tl>3.609183</tl><biomass>3.12e-05</biomass><ee>0</ee><pb>0.3</pb><qb>0.758</qb><other_mort>0.3</other_mort>
+</group>
+
+<group>
+<group_name>Bivalves</group_name><group_seq>43</group_seq><tl>2.246939</tl><biomass>9.84</biomass><ee>0.8668008</ee><pb>1.2</pb><qb>6</qb><other_mort>0.1598391</other_mort>
+</group>
+
+<group>
+<group_name>Chinook salmon ad</group_name><group_seq>29</group_seq><tl>3.474198</tl><biomass>0.24</biomass><ee>0.8740425</ee><pb>1.4</pb><qb>5.21979</qb><other_mort>0.1763406</other_mort>
+</group>
+
+<group>
+<group_name>Chinook salmon juv</group_name><group_seq>28</group_seq><tl>3.346237</tl><biomass>0.6</biomass><ee>0.7692909</ee><pb>2.2</pb><qb>11.86429</qb><other_mort>0.50756</other_mort>
+</group>
+
+<group>
+<group_name>Chum salmon ad</group_name><group_seq>24</group_seq><tl>3</tl><biomass>2.4</biomass><ee>0.9313473</ee><pb>1</pb><qb>7.00185</qb><other_mort>0.06865269</other_mort>
+</group>
+
+<group>
+<group_name>Chum salmon juv</group_name><group_seq>23</group_seq><tl>3.676955</tl><biomass>0.042</biomass><ee>0.1536097</ee><pb>1</pb><qb>13.15</qb><other_mort>0.8463902</other_mort>
+</group>
+
+<group>
+<group_name>Coho salmon ad</group_name><group_seq>27</group_seq><tl>3</tl><biomass>0.09</biomass><ee>0.5728896</ee><pb>1.3</pb><qb>3.240002</qb><other_mort>0.5552435</other_mort>
+</group>
+
+<group>
+<group_name>Coho salmon juv</group_name><group_seq>26</group_seq><tl>3.661379</tl><biomass>0.528</biomass><ee>0.4676059</ee><pb>2.4</pb><qb>7.871432</qb><other_mort>1.277746</other_mort>
+</group>
+
+<group>
+<group_name>Crabs</group_name><group_seq>42</group_seq><tl>2.819012</tl><biomass>3.12</biomass><ee>0.7078521</ee><pb>1.5</pb><qb>3.5</qb><other_mort>0.4382218</other_mort>
+</group>
+
+<group>
+<group_name>Cultural shell deposit</group_name><group_seq>51</group_seq><tl>1</tl><biomass>38</biomass><ee>0</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-9999</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>52</group_seq><tl>1</tl><biomass>2.4</biomass><ee>0.4897239</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-5102.251</other_mort>
+</group>
+
+<group>
+<group_name>Dogfish</group_name><group_seq>14</group_seq><tl>3.524401</tl><biomass>1.92</biomass><ee>0.9534608</ee><pb>0.19</pb><qb>2.7</qb><other_mort>0.008842457</other_mort>
+</group>
+
+<group>
+<group_name>Eagles</group_name><group_seq>7</group_seq><tl>3.952356</tl><biomass>1e-05</biomass><ee>0</ee><pb>0.2</pb><qb>3</qb><other_mort>0.2</other_mort>
+</group>
+
+<group>
+<group_name>Echinoderms</group_name><group_seq>44</group_seq><tl>2.678689</tl><biomass>7.2</biomass><ee>0.6745769</ee><pb>0.3</pb><qb>1.2</qb><other_mort>0.09762692</other_mort>
+</group>
+
+<group>
+<group_name>Eelgrass</group_name><group_seq>45</group_seq><tl>1</tl><biomass>4.8</biomass><ee>0.2328161</ee><pb>4.95</pb><qb>0</qb><other_mort>3.79756</other_mort>
+</group>
+
+<group>
+<group_name>Eulachon</group_name><group_seq>19</group_seq><tl>2.213302</tl><biomass>1.2</biomass><ee>0.5851882</ee><pb>1</pb><qb>5.7</qb><other_mort>0.4148118</other_mort>
+</group>
+
+<group>
+<group_name>Flatfish</group_name><group_seq>17</group_seq><tl>3.418798</tl><biomass>2.904</biomass><ee>0.9980428</ee><pb>0.2</pb><qb>1.2</qb><other_mort>0.0003914475</other_mort>
+</group>
+
+<group>
+<group_name>Herring</group_name><group_seq>21</group_seq><tl>3.20718</tl><biomass>13.2</biomass><ee>0.6953852</ee><pb>1</pb><qb>2</qb><other_mort>0.3046148</other_mort>
+</group>
+
+<group>
+<group_name>Jellyfish</group_name><group_seq>39</group_seq><tl>3.081066</tl><biomass>0.72</biomass><ee>0.733593</ee><pb>9.6</pb><qb>13</qb><other_mort>2.557508</other_mort>
+</group>
+
+<group>
+<group_name>Macrophytes</group_name><group_seq>48</group_seq><tl>1</tl><biomass>2.64</biomass><ee>0.8173094</ee><pb>9</pb><qb>0</qb><other_mort>1.644215</other_mort>
+</group>
+
+<group>
+<group_name>Marine white fish</group_name><group_seq>16</group_seq><tl>3.29677</tl><biomass>3.6</biomass><ee>0.2043472</ee><pb>0.8</pb><qb>5</qb><other_mort>0.6365223</other_mort>
+</group>
+
+<group>
+<group_name>Medicinal plants</group_name><group_seq>5</group_seq><tl>1</tl><biomass>0.076</biomass><ee>0.5420577</ee><pb>2</pb><qb>0</qb><other_mort>0.9158846</other_mort>
+</group>
+
+<group>
+<group_name>Misc. prey fish</group_name><group_seq>35</group_seq><tl>2</tl><biomass>2.4</biomass><ee>0.8494883</ee><pb>10</pb><qb>30</qb><other_mort>1.505117</other_mort>
+</group>
+
+<group>
+<group_name>Mushrooms</group_name><group_seq>49</group_seq><tl>1</tl><biomass>0.912</biomass><ee>0.9034296</ee><pb>0.05</pb><qb>0</qb><other_mort>0.004828522</other_mort>
+</group>
+
+<group>
+<group_name>Octopus/squid</group_name><group_seq>40</group_seq><tl>3.344824</tl><biomass>0.24</biomass><ee>0.5182878</ee><pb>2.6</pb><qb>6.4</qb><other_mort>1.252452</other_mort>
+</group>
+
+<group>
+<group_name>Other benthos</group_name><group_seq>46</group_seq><tl>2.06651</tl><biomass>12</biomass><ee>0.8193057</ee><pb>4.5</pb><qb>15</qb><other_mort>0.8131245</other_mort>
+</group>
+
+<group>
+<group_name>Outside system</group_name><group_seq>36</group_seq><tl>2</tl><biomass>12</biomass><ee>0.1993288</ee><pb>10</pb><qb>30</qb><other_mort>8.006712</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>47</group_seq><tl>1</tl><biomass>8.88</biomass><ee>0.5695919</ee><pb>130</pb><qb>0</qb><other_mort>55.95305</other_mort>
+</group>
+
+<group>
+<group_name>Pink salmon</group_name><group_seq>22</group_seq><tl>3.504744</tl><biomass>0.48</biomass><ee>0.9820068</ee><pb>0.8</pb><qb>8.9</qb><other_mort>0.01439452</other_mort>
+</group>
+
+<group>
+<group_name>Rockfish</group_name><group_seq>32</group_seq><tl>3.163208</tl><biomass>1.2</biomass><ee>0.7912416</ee><pb>0.18</pb><qb>2.6</qb><other_mort>0.03757652</other_mort>
+</group>
+
+<group>
+<group_name>Root vegetables</group_name><group_seq>4</group_seq><tl>1</tl><biomass>0.38</biomass><ee>0.7424116</ee><pb>2</pb><qb>0</qb><other_mort>0.5151769</other_mort>
+</group>
+
+<group>
+<group_name>Salmonid</group_name><group_seq>30</group_seq><tl>3.346493</tl><biomass>0.48</biomass><ee>0.91312</ee><pb>1.1</pb><qb>6.5</qb><other_mort>0.09556803</other_mort>
+</group>
+
+<group>
+<group_name>Salmon shark</group_name><group_seq>13</group_seq><tl>4.22328</tl><biomass>0.0048</biomass><ee>0</ee><pb>0.2</pb><qb>1.2</qb><other_mort>0.2</other_mort>
+</group>
+
+<group>
+<group_name>Sculpin</group_name><group_seq>33</group_seq><tl>3.29099</tl><biomass>0.12</biomass><ee>0.8802648</ee><pb>1</pb><qb>6.4</qb><other_mort>0.1197352</other_mort>
+</group>
+
+<group>
+<group_name>Sea lions</group_name><group_seq>11</group_seq><tl>3.328986</tl><biomass>0.192</biomass><ee>0.6355031</ee><pb>0.06</pb><qb>12.7</qb><other_mort>0.02186981</other_mort>
+</group>
+
+<group>
+<group_name>Seals</group_name><group_seq>12</group_seq><tl>3.331624</tl><biomass>0.24</biomass><ee>0.9946203</ee><pb>0.14</pb><qb>15.95</qb><other_mort>0.0007531631</other_mort>
+</group>
+
+<group>
+<group_name>Shrimp</group_name><group_seq>41</group_seq><tl>2.890816</tl><biomass>2.4</biomass><ee>0.7572774</ee><pb>1.2</pb><qb>9.667</qb><other_mort>0.2912672</other_mort>
+</group>
+
+<group>
+<group_name>Sm terrestrial mammals</group_name><group_seq>2</group_seq><tl>2.292563</tl><biomass>0.1368</biomass><ee>0.9265969</ee><pb>1.3</pb><qb>6.5</qb><other_mort>0.09542406</other_mort>
+</group>
+
+<group>
+<group_name>Sockeye salmon</group_name><group_seq>25</group_seq><tl>3.702202</tl><biomass>0.132</biomass><ee>0.5014442</ee><pb>0.8</pb><qb>8.4</qb><other_mort>0.3988447</other_mort>
+</group>
+
+<group>
+<group_name>Stickleback</group_name><group_seq>34</group_seq><tl>3.12117</tl><biomass>0.24</biomass><ee>0.3492926</ee><pb>1</pb><qb>10.5</qb><other_mort>0.6507074</other_mort>
+</group>
+
+<group>
+<group_name>Sturgeon</group_name><group_seq>15</group_seq><tl>3.251687</tl><biomass>7.2</biomass><ee>0.9228582</ee><pb>0.06</pb><qb>0.9</qb><other_mort>0.004628509</other_mort>
+</group>
+
+<group>
+<group_name>Surfperch</group_name><group_seq>31</group_seq><tl>3.032651</tl><biomass>0.24</biomass><ee>0.381448</ee><pb>1</pb><qb>2.4</qb><other_mort>0.618552</other_mort>
+</group>
+
+<group>
+<group_name>Surf smelt</group_name><group_seq>20</group_seq><tl>2.213302</tl><biomass>1.44</biomass><ee>0.6686909</ee><pb>1</pb><qb>4.2</qb><other_mort>0.3313091</other_mort>
+</group>
+
+<group>
+<group_name>Terrestrial</group_name><group_seq>50</group_seq><tl>1</tl><biomass>7.6</biomass><ee>0</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-9999</other_mort>
+</group>
+
+<group>
+<group_name>Undergrowth</group_name><group_seq>6</group_seq><tl>1</tl><biomass>0.76</biomass><ee>0.6536</ee><pb>5</pb><qb>0</qb><other_mort>1.732</other_mort>
+</group>
+
+<group>
+<group_name>Ungulates</group_name><group_seq>1</group_seq><tl>2</tl><biomass>0.76</biomass><ee>0.7391711</ee><pb>0.4</pb><qb>4</qb><other_mort>0.1043316</other_mort>
+</group>
+
+<group>
+<group_name>Waterfowl</group_name><group_seq>9</group_seq><tl>3.220564</tl><biomass>0.432</biomass><ee>0.7977183</ee><pb>1</pb><qb>29.19</qb><other_mort>0.2022817</other_mort>
+</group>
+
+<group>
+<group_name>Whales/dolphins</group_name><group_seq>10</group_seq><tl>3.899268</tl><biomass>0.0048</biomass><ee>0</ee><pb>0.03</pb><qb>13.1</qb><other_mort>0.03</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton (carn)</group_name><group_seq>37</group_seq><tl>2.969388</tl><biomass>5.04</biomass><ee>0.9226617</ee><pb>7</pb><qb>20</qb><other_mort>0.5413679</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton (herb)</group_name><group_seq>38</group_seq><tl>2</tl><biomass>6.72</biomass><ee>0.6540354</ee><pb>30</pb><qb>80</qb><other_mort>10.37894</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

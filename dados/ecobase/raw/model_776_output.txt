@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>776</model_number><model_name>Apalachicola Bay</model_name><country>United States</country><area>540</area><geographic_extent>BOX(-85.04087 29.67966,-84.93238 29.7983)</geographic_extent><ecosystem_type>Estuary</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>Food web model for Apalachicola Bay based on FWC FIM data, designed to focus on forage fish</description><num_group>52</num_group><num_digits>3</num_digits><model_year>2000</model_year><model_period>50</model_period><author>ki179353</author><contact>kiralallen27@gmail.com</contact><url>https://www.sciencedirect.com/science/article/pii/S2352249624000387?via%3Dihub</url><doi>10.1016/j.fooweb.2024.e00372</doi><temperature_mean>0</temperature_mean><temperature_min>0</temperature_min><temperature_max>0</temperature_max><depth_mean>0</depth_mean><depth_min>0</depth_min><depth_max>0</depth_max><reference>Kira L. Allen, Kristy A. Lewis,Future impacts of reduced freshwater inflow and sea level rise on forage fish and their predators in Apalachicola Bay, Florida,Food Webs,Volume 41,2024,e00372,ISSN 2352-2496.</reference><is_fitted>true</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>false</whole_food_web><fisheries>false</fisheries><aquaculture>false</aquaculture><environment_variability>true</environment_variability><ecosyst_functioning>true</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Adult Atlantic Croaker</group_name><group_seq>20</group_seq><tl>3.461758</tl><biomass>0.1024447</biomass><ee>0.5380797</ee><pb>1.46507</pb><qb>8.02</qb><other_mort>0.6767457</other_mort>
+</group>
+
+<group>
+<group_name>Adult Bay Anchovy</group_name><group_seq>39</group_seq><tl>3.139242</tl><biomass>0.07915417</biomass><ee>0.5216731</ee><pb>2.853145</pb><qb>19.6549</qb><other_mort>1.364736</other_mort>
+</group>
+
+<group>
+<group_name>Adult Menhaden</group_name><group_seq>31</group_seq><tl>2.001734</tl><biomass>2.257509</biomass><ee>0.03378521</ee><pb>1.836992</pb><qb>8.428227</qb><other_mort>1.774928</other_mort>
+</group>
+
+<group>
+<group_name>Adult Pigfish</group_name><group_seq>24</group_seq><tl>3.237664</tl><biomass>1.536429</biomass><ee>0.06634608</ee><pb>0.7699333</pb><qb>1.960074</qb><other_mort>0.7188513</other_mort>
+</group>
+
+<group>
+<group_name>Adult Pinfish</group_name><group_seq>22</group_seq><tl>2.982231</tl><biomass>9.166493</biomass><ee>0.07407852</ee><pb>0.3204443</pb><qb>8.312057</qb><other_mort>0.2967063</other_mort>
+</group>
+
+<group>
+<group_name>Adult Red Drum</group_name><group_seq>8</group_seq><tl>3.38279</tl><biomass>0.005288237</biomass><ee>0.7136073</ee><pb>0.6311523</pb><qb>2.626976</qb><other_mort>0.1807574</other_mort>
+</group>
+
+<group>
+<group_name>Adult Sand Seatrout</group_name><group_seq>10</group_seq><tl>2.682587</tl><biomass>0.461239</biomass><ee>0.3728788</ee><pb>0.7572331</pb><qb>7.753695</qb><other_mort>0.4748769</other_mort>
+</group>
+
+<group>
+<group_name>Adult Scaled Sardine</group_name><group_seq>41</group_seq><tl>3.108471</tl><biomass>0.617753</biomass><ee>0.07111568</ee><pb>1.748702</pb><qb>5.579477</qb><other_mort>1.624342</other_mort>
+</group>
+
+<group>
+<group_name>Adult Silver Perch</group_name><group_seq>13</group_seq><tl>3.59186</tl><biomass>0.09301442</biomass><ee>0.3236392</ee><pb>1.405795</pb><qb>11.92758</qb><other_mort>0.9508246</other_mort>
+</group>
+
+<group>
+<group_name>Adult Spot</group_name><group_seq>17</group_seq><tl>2.972178</tl><biomass>0.393559</biomass><ee>0.1871106</ee><pb>1.054232</pb><qb>5.001129</qb><other_mort>0.856974</other_mort>
+</group>
+
+<group>
+<group_name>Adult Striped Anchovy</group_name><group_seq>36</group_seq><tl>3.190583</tl><biomass>0.0815821</biomass><ee>0.2434445</ee><pb>2.821316</pb><qb>7.018188</qb><other_mort>2.134483</other_mort>
+</group>
+
+<group>
+<group_name>Adult Striped Mullet</group_name><group_seq>28</group_seq><tl>2.00998</tl><biomass>1.360535</biomass><ee>0.2026179</ee><pb>0.6742221</pb><qb>16.02044</qb><other_mort>0.5376126</other_mort>
+</group>
+
+<group>
+<group_name>Ariid Catfish</group_name><group_seq>25</group_seq><tl>3.290375</tl><biomass>0.530973</biomass><ee>0.1639554</ee><pb>2.229103</pb><qb>6.17</qb><other_mort>1.863629</other_mort>
+</group>
+
+<group>
+<group_name>Atlantic Bumper</group_name><group_seq>26</group_seq><tl>2</tl><biomass>0.004320979</biomass><ee>0.7126486</ee><pb>1.092003</pb><qb>12</qb><other_mort>0.3137887</other_mort>
+</group>
+
+<group>
+<group_name>Atlantic Stingray</group_name><group_seq>5</group_seq><tl>3.233131</tl><biomass>0.2675249</biomass><ee>0.02894932</ee><pb>0.3892581</pb><qb>4</qb><other_mort>0.3779894</other_mort>
+</group>
+
+<group>
+<group_name>Atlantic Thread Herring</group_name><group_seq>33</group_seq><tl>2.651094</tl><biomass>0.009736216</biomass><ee>0.3058724</ee><pb>2.547376</pb><qb>12.1</qb><other_mort>1.768204</other_mort>
+</group>
+
+<group>
+<group_name>Blue crab</group_name><group_seq>45</group_seq><tl>3.123892</tl><biomass>0.0554732</biomass><ee>0.8712015</ee><pb>2.983083</pb><qb>17.04</qb><other_mort>0.3842167</other_mort>
+</group>
+
+<group>
+<group_name>Commercial shrimp</group_name><group_seq>44</group_seq><tl>2.02672</tl><biomass>0.06744081</biomass><ee>0.6734318</ee><pb>2.845387</pb><qb>66.65</qb><other_mort>0.929213</other_mort>
+</group>
+
+<group>
+<group_name>Darter Goby</group_name><group_seq>34</group_seq><tl>2.561684</tl><biomass>0.003654146</biomass><ee>0.7191393</ee><pb>1.331832</pb><qb>7.5</qb><other_mort>0.3740592</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>52</group_seq><tl>1</tl><biomass>100</biomass><ee>0.7121606</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-2878.106</other_mort>
+</group>
+
+<group>
+<group_name>Dolphins</group_name><group_seq>3</group_seq><tl>3.702096</tl><biomass>0.002364432</biomass><ee>0.7535316</ee><pb>0.0972638</pb><qb>30</qb><other_mort>0.02397246</other_mort>
+</group>
+
+<group>
+<group_name>Dusky Anchovy</group_name><group_seq>37</group_seq><tl>3.128938</tl><biomass>1.11932e-05</biomass><ee>0.3550497</ee><pb>3.913067</pb><qb>15.9</qb><other_mort>2.523734</other_mort>
+</group>
+
+<group>
+<group_name>Flounders</group_name><group_seq>15</group_seq><tl>4.017802</tl><biomass>0.0355587</biomass><ee>0.7443244</ee><pb>0.7530407</pb><qb>4.52</qb><other_mort>0.1925341</other_mort>
+</group>
+
+<group>
+<group_name>Inshore Lizardfish</group_name><group_seq>14</group_seq><tl>3.956663</tl><biomass>0.008892398</biomass><ee>0.7556374</ee><pb>0.7636507</pb><qb>7.33</qb><other_mort>0.1866077</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Atlantic Croaker</group_name><group_seq>19</group_seq><tl>2.404844</tl><biomass>0.01393846</biomass><ee>0.5245665</ee><pb>2.062683</pb><qb>21.61414</qb><other_mort>0.9806686</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Bay Anchovy</group_name><group_seq>38</group_seq><tl>3.128938</tl><biomass>0.07588862</biomass><ee>0.4744683</ee><pb>3.14995</pb><qb>39.78</qb><other_mort>1.655399</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Menhaden</group_name><group_seq>30</group_seq><tl>2.001734</tl><biomass>0.6428767</biomass><ee>0.1493478</ee><pb>2.333472</pb><qb>19.5</qb><other_mort>1.984973</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Pigfish</group_name><group_seq>23</group_seq><tl>2.261515</tl><biomass>0.3535096</biomass><ee>0.7586654</ee><pb>0.7267904</pb><qb>4</qb><other_mort>0.1753996</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Pinfish</group_name><group_seq>21</group_seq><tl>3.14775</tl><biomass>1.313091</biomass><ee>0.2274169</ee><pb>1.111507</pb><qb>19.19</qb><other_mort>0.8587312</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Red Drum</group_name><group_seq>7</group_seq><tl>3.149891</tl><biomass>0.5594747</biomass><ee>0.133567</ee><pb>2.185249</pb><qb>6.699</qb><other_mort>1.893372</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Sand Seatrout</group_name><group_seq>9</group_seq><tl>3.128938</tl><biomass>0.005364556</biomass><ee>0.3565049</ee><pb>3.777375</pb><qb>38.61</qb><other_mort>2.430722</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Scaled Sardine</group_name><group_seq>40</group_seq><tl>3.128938</tl><biomass>0.1546175</biomass><ee>0.5914713</ee><pb>1.815705</pb><qb>12.106</qb><other_mort>0.7417675</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Silver Perch</group_name><group_seq>12</group_seq><tl>3.320557</tl><biomass>0.2711311</biomass><ee>0.5687127</ee><pb>3.882846</pb><qb>17.31</qb><other_mort>1.674622</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Spot</group_name><group_seq>16</group_seq><tl>3.128938</tl><biomass>1.130326</biomass><ee>0.06908262</ee><pb>2.127785</pb><qb>8.7</qb><other_mort>1.980792</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Striped Anchovy</group_name><group_seq>35</group_seq><tl>3.128938</tl><biomass>0.05937559</biomass><ee>0.4379767</ee><pb>2.408795</pb><qb>13.475</qb><other_mort>1.353799</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile Striped Mullet</group_name><group_seq>27</group_seq><tl>2.001734</tl><biomass>0.4626825</biomass><ee>0.3253981</ee><pb>1.98908</pb><qb>32.97</qb><other_mort>1.341837</other_mort>
+</group>
+
+<group>
+<group_name>Large coastal sharks</group_name><group_seq>1</group_seq><tl>3.737686</tl><biomass>0.06636366</biomass><ee>0.5954288</ee><pb>0.2744543</pb><qb>3.2</qb><other_mort>0.1110363</other_mort>
+</group>
+
+<group>
+<group_name>Macrozooplankton</group_name><group_seq>48</group_seq><tl>2.257877</tl><biomass>7.478904</biomass><ee>0.5903176</ee><pb>24.22725</pb><qb>67</qb><other_mort>9.925479</other_mort>
+</group>
+
+<group>
+<group_name>Microzooplankton</group_name><group_seq>49</group_seq><tl>2</tl><biomass>6.740556</biomass><ee>0.7849181</ee><pb>38.18108</pb><qb>89</qb><other_mort>8.21206</other_mort>
+</group>
+
+<group>
+<group_name>Mojarra</group_name><group_seq>32</group_seq><tl>2.935992</tl><biomass>0.0314649</biomass><ee>0.6227879</ee><pb>1.766193</pb><qb>15</qb><other_mort>0.6662295</other_mort>
+</group>
+
+<group>
+<group_name>Oysters</group_name><group_seq>46</group_seq><tl>2</tl><biomass>570.7515</biomass><ee>0.01357278</ee><pb>2.311546</pb><qb>10</qb><other_mort>2.280172</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>51</group_seq><tl>1</tl><biomass>29.52209</biomass><ee>0.6403267</ee><pb>186.895</pb><qb>0</qb><other_mort>67.22115</other_mort>
+</group>
+
+<group>
+<group_name>Rainwater Killifish</group_name><group_seq>43</group_seq><tl>3.180395</tl><biomass>0.01271003</biomass><ee>0.777072</ee><pb>2.274945</pb><qb>19.4</qb><other_mort>0.5071489</other_mort>
+</group>
+
+<group>
+<group_name>Seabirds</group_name><group_seq>4</group_seq><tl>3.133589</tl><biomass>0.007430371</biomass><ee>0.3076602</ee><pb>0.908302</pb><qb>17.74</qb><other_mort>0.6288537</other_mort>
+</group>
+
+<group>
+<group_name>Seagrass</group_name><group_seq>50</group_seq><tl>1</tl><biomass>11.08818</biomass><ee>0.6285837</ee><pb>8.004799</pb><qb>0</qb><other_mort>2.973113</other_mort>
+</group>
+
+<group>
+<group_name>Silversides</group_name><group_seq>42</group_seq><tl>3.128938</tl><biomass>0.1894933</biomass><ee>0.3482427</ee><pb>2.425434</pb><qb>19.4</qb><other_mort>1.580794</other_mort>
+</group>
+
+<group>
+<group_name>Small coastal sharks</group_name><group_seq>2</group_seq><tl>3.773263</tl><biomass>0.09602948</biomass><ee>0.5938517</ee><pb>0.4918449</pb><qb>4.7</qb><other_mort>0.199762</other_mort>
+</group>
+
+<group>
+<group_name>Snapper</group_name><group_seq>6</group_seq><tl>3.959876</tl><biomass>0.00448348</biomass><ee>0.7509069</ee><pb>1.758114</pb><qb>11.8</qb><other_mort>0.437934</other_mort>
+</group>
+
+<group>
+<group_name>Southern Kingfish</group_name><group_seq>18</group_seq><tl>3.310506</tl><biomass>0.01758348</biomass><ee>0.9072831</ee><pb>1.174427</pb><qb>13.58</qb><other_mort>0.1088892</other_mort>
+</group>
+
+<group>
+<group_name>Spotted Seatrout</group_name><group_seq>11</group_seq><tl>3.844988</tl><biomass>0.06869102</biomass><ee>0.6742494</ee><pb>1.40333</pb><qb>12.94</qb><other_mort>0.4571355</other_mort>
+</group>
+
+<group>
+<group_name>White Mullet</group_name><group_seq>29</group_seq><tl>2.939665</tl><biomass>0.1110523</biomass><ee>0.7169584</ee><pb>0.9601691</pb><qb>10.021</qb><other_mort>0.2717678</other_mort>
+</group>
+
+<group>
+<group_name>Zoobenthos</group_name><group_seq>47</group_seq><tl>2.257148</tl><biomass>22.78712</biomass><ee>0.5727352</ee><pb>3.80652</pb><qb>22</qb><other_mort>1.626392</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

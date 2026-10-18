@@ -1,0 +1,47 @@
+model_id,model_name,ecosystem_type,n_groups,P_bruta,P_op,razao_Pop_Pbruta,superestimativa_pct
+239,Central Gulf of California,channel/strait,27,2011.58,163.71,0.0814,91.9
+242,Alto Golfo de California,continental shelf,29,3029.03,1150.91,0.38,62.0
+246,Celestun,coastal lagoon,16,1887.3,61.68,0.0327,96.7
+247,Celestun mangrove,coastal lagoon,19,1349.48,128.01,0.0949,90.5
+252,Aleutian Islands,continental shelf,40,1626.44,182.85,0.1124,88.8
+2,"Alaska, Prince William Sound",bay/fjord,19,12552.92,792.5,0.0631,93.7
+323,Campeche,beach,19,980.91,127.7,0.1302,87.0
+335,Bay of Biscay,continental shelf,32,446143.11,64915.33,0.1455,85.4
+403,Western Channel,channel/strait,52,1099.51,168.13,0.1529,84.7
+405,Australia North West Shelf,continental shelf,37,3255.17,628.08,0.1929,80.7
+417,Baja California,continental shelf,18,2991.3,305.05,0.102,89.8
+433,BlackSea,continental shelf,7,203.55,0.12,0.0006,99.9
+434,Black Sea,,7,83680.24,0.1,0.0,100.0
+447,Antarctic,open ocean,61,3802.38,628.47,0.1653,83.5
+465,Albatross Bay,bay/fjord,99,4686.19,1995.85,0.4259,57.4
+473,Calvi Bay,bay/fjord,27,5746.1,1450.81,0.2525,74.8
+478,British Columbia coast,continental shelf,53,3123.28,87.84,0.0281,97.2
+486,Cape Verde,continental shelf,31,1574.09,168.39,0.107,89.3
+567,Arachania,beach,9,8.67,0.05,0.006,99.4
+568,Barra Del Chuy,beach,20,223.98,1.52,0.0068,99.3
+608,Central Baltic Sea,continental shelf,22,863.76,50.33,0.0583,94.2
+633,Bay of Biscay,continental shelf,37,3425.09,85.49,0.025,97.5
+634,Bay of Biscay,continental shelf,37,3398.88,84.33,0.0248,97.5
+637,Central Chile,upwelling,21,11541.66,463.79,0.0402,96.0
+655,"Canada, Grand Banks of Newfoundland",open ocean,31,1655.83,27.37,0.0165,98.3
+682,Bolinao Coral Reef,coastal lagoon,26,1135.95,97.01,0.0854,91.5
+691,Black Sea,continental shelf,9,27.26,0.03,0.0012,99.9
+692,Black Sea,continental shelf,9,238.79,0.02,0.0001,100.0
+693,Black Sea,continental shelf,10,194.17,0.07,0.0004,100.0
+728,Barnegat Bay,Estuary,27,4581.47,451.88,0.0986,90.1
+732,Celtic Sea-Biscay,continental shelf,38,2311.54,134.18,0.058,94.2
+733,Celtic Sea-Biscay,continental shelf,38,2358.43,143.47,0.0608,93.9
+734,Celtic Sea,continental shelf,48,3458.59,440.15,0.1273,87.3
+735,Celtic Sea,continental shelf,48,4329.84,606.87,0.1402,86.0
+736,Bay of Biscay,continental shelf,43,3159.07,416.08,0.1317,86.8
+737,Bay of Biscay,continental shelf,43,3458.99,495.48,0.1432,85.7
+738,Azores,Open ocean,45,333.96,31.26,0.0936,90.6
+752,Baie de Seine,Estuary,42,1086.05,77.09,0.071,92.9
+754,Celtic Sea,continental shelf,54,1403.23,325.96,0.2323,76.8
+760,Aegean Sea,Open ocean,44,772.58,218.09,0.2823,71.8
+766,Cap de Creus MPA - whole,Beach,67,1378.2,167.84,0.1218,87.8
+768,Apalachicola Bay,Estuary,54,1414.43,415.58,0.2938,70.6
+773,Carretas-Pereyra coastal lagoon system,coastal lagoon,32,2482.24,420.55,0.1694,83.1
+776,Apalachicola Bay,Estuary,52,1175.09,277.95,0.2365,76.3
+777,Burrard Inlet 1750-1980 CE,bay/fjord,52,917.22,60.64,0.0661,93.4
+780,Bonifacio Straits Natural Reserve,marine-coastal,39,1817.85,793.93,0.4367,56.3

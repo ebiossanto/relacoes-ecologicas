@@ -1,0 +1,23 @@
+{
+  "model_number": "417",
+  "model_name": "Baja California",
+  "country": "Mexico",
+  "area": "286744",
+  "region": "77",
+  "lme": "3_4",
+  "ecosystem_type": "continental shelf",
+  "currency_units": "WetWeight",
+  "currency_units_custom": "false",
+  "num_group": "18",
+  "num_digits": "3",
+  "model_year": "1970",
+  "model_period": "0",
+  "author": "Cisneros-Montemayor, A.M.",
+  "contact": "a.cisneros@fisheries.ubc.ca",
+  "url": "http://www.sciencedirect.com/science/article/pii/S0304380011006090",
+  "reference": "Cisneros-Montemayor A.M.,Christensen V.,Arreguín-Sánchez F.,Sumaila R.U.(2012). Ecosystem models for management advice: An analysis of recreational and commercial fisheries policies in Baja California Sur, Mexico Ecological Modelling. pp 8-16",
+  "ecosim": "true",
+  "ecospace": "false",
+  "whole_food_web": "true",
+  "dissemination_allow": "true"
+}

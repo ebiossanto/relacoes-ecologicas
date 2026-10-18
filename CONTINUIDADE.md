@@ -107,7 +107,11 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · A5 concluído — verificação numérica de P_use^op
+### 18/10/2026 · agente principal · Repositório de dados reais criado
+- 46 modelos EcoBase coletados e parseados (1590 grupos, 14826 entradas de dieta).
+- Resultados preliminares: FCI médio = 0,0096; P_op/P_bruta médio = 0,122 (superestimativa ~87,8%).
+- Scripts: parse_ecobase.py, catalogo_ecobase.py, demo_fci.py, batch_fci.py, batch_puse.py.
+- Próximo: usar dados para validar P_use^op (A6) em redes reais.
 - Código: `a5_puse_op.py` + saída `docs/ideas/a5_puse_op_saida.txt`.
 - Resultado: 0 violações em 4000 passos (4 params). Fórmula ingênua viola sistematicamente.
 - L2-M1: avançado (P05 proposta + A5 verificado; falta protocolo A6).

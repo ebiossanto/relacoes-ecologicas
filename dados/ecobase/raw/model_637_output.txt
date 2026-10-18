@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>637</model_number><model_name>Central Chile</model_name><country>Chile</country><area>50042</area><region>87</region><lme>13</lme><geographic_extent>BOX(-74.2717357257114 -38.9948877149569,-71.1480265976651 -33.0436832554895)</geographic_extent><ecosystem_type>upwelling</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>No description</description><num_group>21</num_group><num_digits>3</num_digits><model_year>1998</model_year><model_period>1</model_period><author>Neira, S.</author><contact>seneira@udec.cl</contact><url>http://www.sciencedirect.com/science/article/pii/S0304380003003715</url><reference>Neira S.,Arancibia H.,Cubillos L.(2004). Comparative analysis of trophic structure of commercial fishery species off Central Chile in 1992 and 1998 Ecological Modelling. pp 233-248</reference><is_fitted>false</is_fitted><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Anchovy (a)</group_name><group_seq>7</group_seq><tl>2.022279</tl><biomass>13.163</biomass><ee>0.8760708</ee><pb>1.113</pb><qb>12</qb><other_mort>0.1379332</other_mort>
+</group>
+
+<group>
+<group_name>Anchovy (j)</group_name><group_seq>6</group_seq><tl>2.022279</tl><biomass>2.322</biomass><ee>0.7498024</ee><pb>1.276</pb><qb>15</qb><other_mort>0.3192521</other_mort>
+</group>
+
+<group>
+<group_name>Big-eye flounder</group_name><group_seq>14</group_seq><tl>3.182112</tl><biomass>0.091</biomass><ee>0.6788579</ee><pb>0.259</pb><qb>3</qb><other_mort>0.08317582</other_mort>
+</group>
+
+<group>
+<group_name>Black conger</group_name><group_seq>12</group_seq><tl>3.864889</tl><biomass>0.305</biomass><ee>0.9124652</ee><pb>0.212</pb><qb>3</qb><other_mort>0.01855737</other_mort>
+</group>
+
+<group>
+<group_name>Cardinal fish</group_name><group_seq>15</group_seq><tl>3.724071</tl><biomass>0.035</biomass><ee>0.6006006</ee><pb>0.333</pb><qb>4.5</qb><other_mort>0.133</other_mort>
+</group>
+
+<group>
+<group_name>Carrot prawn (a)</group_name><group_seq>9</group_seq><tl>2</tl><biomass>1.402</biomass><ee>0.9941924</ee><pb>1.061</pb><qb>12.5</qb><other_mort>0.006161841</other_mort>
+</group>
+
+<group>
+<group_name>Carrot prawn (j)</group_name><group_seq>8</group_seq><tl>2</tl><biomass>1.346</biomass><ee>0.9819129</ee><pb>5.9</pb><qb>18</qb><other_mort>0.1067142</other_mort>
+</group>
+
+<group>
+<group_name>Chilean hake (a)</group_name><group_seq>3</group_seq><tl>3.626871</tl><biomass>8.56</biomass><ee>0.609249</ee><pb>0.504</pb><qb>5.159</qb><other_mort>0.1969385</other_mort>
+</group>
+
+<group>
+<group_name>Chilean hake (j)</group_name><group_seq>2</group_seq><tl>3.589316</tl><biomass>2.653</biomass><ee>0.9498755</ee><pb>2.497</pb><qb>8.323</qb><other_mort>0.1251609</other_mort>
+</group>
+
+<group>
+<group_name>Copepopds</group_name><group_seq>18</group_seq><tl>2.113956</tl><biomass>70.782</biomass><ee>0.9500046</ee><pb>35</pb><qb>154.519</qb><other_mort>1.749838</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>21</group_seq><tl>1</tl><biomass>100</biomass><ee>0.00393243</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-9959.68</other_mort>
+</group>
+
+<group>
+<group_name>Euphausiids</group_name><group_seq>19</group_seq><tl>2.724071</tl><biomass>106.315</biomass><ee>0.9530036</ee><pb>2.96</pb><qb>16.2</qb><other_mort>0.1391092</other_mort>
+</group>
+
+<group>
+<group_name>Horse mackerel</group_name><group_seq>11</group_seq><tl>3.717532</tl><biomass>19.624</biomass><ee>0.3333786</ee><pb>0.45</pb><qb>14.2</qb><other_mort>0.2999796</other_mort>
+</group>
+
+<group>
+<group_name>Pacific sand perch</group_name><group_seq>16</group_seq><tl>3.022279</tl><biomass>1.499</biomass><ee>0.5848649</ee><pb>0.146</pb><qb>7</qb><other_mort>0.06060973</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>20</group_seq><tl>1</tl><biomass>160.995</biomass><ee>0.499996</ee><pb>120</pb><qb>0</qb><other_mort>60.00048</other_mort>
+</group>
+
+<group>
+<group_name>Pilchard (a)</group_name><group_seq>5</group_seq><tl>2.022279</tl><biomass>7.351</biomass><ee>0.5675393</ee><pb>1.65</pb><qb>12</qb><other_mort>0.7135602</other_mort>
+</group>
+
+<group>
+<group_name>Pilchard (j)</group_name><group_seq>4</group_seq><tl>2.022279</tl><biomass>2.157</biomass><ee>0.7742497</ee><pb>1.411</pb><qb>15</qb><other_mort>0.3185337</other_mort>
+</group>
+
+<group>
+<group_name>Rattail fish</group_name><group_seq>13</group_seq><tl>3</tl><biomass>0.1</biomass><ee>0.9137055</ee><pb>0.197</pb><qb>4</qb><other_mort>0.01700001</other_mort>
+</group>
+
+<group>
+<group_name>Sea Lion</group_name><group_seq>1</group_seq><tl>3.899171</tl><biomass>0.052</biomass><ee>0.09157509</ee><pb>1.05</pb><qb>15</qb><other_mort>0.9538461</other_mort>
+</group>
+
+<group>
+<group_name>Skates</group_name><group_seq>17</group_seq><tl>3</tl><biomass>0.093</biomass><ee>0.7501875</ee><pb>0.258</pb><qb>3.5</qb><other_mort>0.06445162</other_mort>
+</group>
+
+<group>
+<group_name>Yellow prawn</group_name><group_seq>10</group_seq><tl>2</tl><biomass>0.578</biomass><ee>0.9763007</ee><pb>1.314</pb><qb>11.6</qb><other_mort>0.03114086</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

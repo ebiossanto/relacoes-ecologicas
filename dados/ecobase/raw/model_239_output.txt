@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>239</model_number><model_name>Central Gulf of California</model_name><country>Mexico</country><area>27900</area><region>77</region><lme>4</lme><geographic_extent>BOX(-113.0236856502759 25.33073388506476,-108.3138435192457 30.08076345509026)</geographic_extent><ecosystem_type>channel/strait</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 14/04/2006 11:09:21 a.m.; 14/04/2006 11:11:28 a.m.; 14/04/2006 11:15:11 a.m.</description><num_group>27</num_group><num_digits>3</num_digits><model_year>1978</model_year><model_period>2</model_period><author>Arreguín-Sánchez, F.</author><contact>farregui@ipn.mx</contact><url>http://www.sciencedirect.com/science/article/pii/S030438000200159X</url><depth_min>5</depth_min><depth_max>65</depth_max><reference>Arreguın-Sánchez F.,Arcos E.,Chávez E.A.(2002). Flows of biomass and structure in an exploited benthic ecosystem in the Gulf of California, Mexico Ecological Modelling. pp 167-183</reference><is_fitted>false</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Carangidae</group_name><group_seq>7</group_seq><tl>3.519809</tl><biomass>0.9207015</biomass><ee>0.9670001</ee><pb>0.635</pb><qb>3.204</qb><other_mort>0.02095496</other_mort>
+</group>
+
+<group>
+<group_name>Clupaeidae</group_name><group_seq>12</group_seq><tl>3.019025</tl><biomass>10.66858</biomass><ee>0.9399999</ee><pb>3.309</pb><qb>10.556</qb><other_mort>0.1985402</other_mort>
+</group>
+
+<group>
+<group_name>Crabs</group_name><group_seq>20</group_seq><tl>2.365355</tl><biomass>0.3532665</biomass><ee>0.964</ee><pb>2.638</pb><qb>9.072</qb><other_mort>0.09496804</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>27</group_seq><tl>1</tl><biomass>2</biomass><ee>0.3304933</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-6694.398</other_mort>
+</group>
+
+<group>
+<group_name>Discarded fish</group_name><group_seq>26</group_seq><tl>1</tl><biomass>0.647</biomass><ee>-9999</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-99990000</other_mort>
+</group>
+
+<group>
+<group_name>Haemulidae</group_name><group_seq>11</group_seq><tl>3.249436</tl><biomass>0.337</biomass><ee>0.4969912</ee><pb>1.474</pb><qb>8.567</qb><other_mort>0.7414349</other_mort>
+</group>
+
+<group>
+<group_name>Lutjanidae</group_name><group_seq>13</group_seq><tl>2.910079</tl><biomass>0.174161</biomass><ee>0.9489999</ee><pb>0.601</pb><qb>5.088</qb><other_mort>0.03065104</other_mort>
+</group>
+
+<group>
+<group_name>Meiobenthos</group_name><group_seq>24</group_seq><tl>2.043841</tl><biomass>1.648046</biomass><ee>0.9339999</ee><pb>8.444</pb><qb>52.928</qb><other_mort>0.5573049</other_mort>
+</group>
+
+<group>
+<group_name>Myctophidae</group_name><group_seq>16</group_seq><tl>2.739922</tl><biomass>0.8648831</biomass><ee>0.803</ee><pb>1.456</pb><qb>7.937</qb><other_mort>0.286832</other_mort>
+</group>
+
+<group>
+<group_name>Other fish</group_name><group_seq>10</group_seq><tl>3.191143</tl><biomass>2.205302</biomass><ee>0.933</ee><pb>1.528</pb><qb>7.954</qb><other_mort>0.102376</other_mort>
+</group>
+
+<group>
+<group_name>Other macrocrus</group_name><group_seq>17</group_seq><tl>2.770809</tl><biomass>0.4927337</biomass><ee>0.9579999</ee><pb>2.337</pb><qb>7.938</qb><other_mort>0.09815413</other_mort>
+</group>
+
+<group>
+<group_name>Other molluscs</group_name><group_seq>15</group_seq><tl>2.844193</tl><biomass>0.686</biomass><ee>0.9841363</ee><pb>2.018</pb><qb>8.752</qb><other_mort>0.03201286</other_mort>
+</group>
+
+<group>
+<group_name>Paralichthydae</group_name><group_seq>14</group_seq><tl>2.701468</tl><biomass>0.5433912</biomass><ee>0.965</ee><pb>0.584</pb><qb>2.987</qb><other_mort>0.02044002</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>25</group_seq><tl>1</tl><biomass>26.14013</biomass><ee>0.9</ee><pb>66.396</pb><qb>0</qb><other_mort>6.639602</other_mort>
+</group>
+
+<group>
+<group_name>Polychaeta</group_name><group_seq>21</group_seq><tl>2.259916</tl><biomass>0.6201127</biomass><ee>0.9509999</ee><pb>4.283</pb><qb>20.611</qb><other_mort>0.2098674</other_mort>
+</group>
+
+<group>
+<group_name>Red crab</group_name><group_seq>18</group_seq><tl>2.459466</tl><biomass>0.059</biomass><ee>0.2641103</ee><pb>6.734</pb><qb>24.547</qb><other_mort>4.955482</other_mort>
+</group>
+
+<group>
+<group_name>Sciaenidae</group_name><group_seq>3</group_seq><tl>3.474868</tl><biomass>0.3087754</biomass><ee>0.941</ee><pb>0.791</pb><qb>4.417</qb><other_mort>0.04666901</other_mort>
+</group>
+
+<group>
+<group_name>Scombridae</group_name><group_seq>4</group_seq><tl>3.666742</tl><biomass>0.2952854</biomass><ee>0.96</ee><pb>0.864</pb><qb>7.265</qb><other_mort>0.03456002</other_mort>
+</group>
+
+<group>
+<group_name>Scorp/Triglidae</group_name><group_seq>9</group_seq><tl>3.333313</tl><biomass>0.112</biomass><ee>0.7914323</ee><pb>0.821</pb><qb>3.883</qb><other_mort>0.1712341</other_mort>
+</group>
+
+<group>
+<group_name>Sea birds</group_name><group_seq>2</group_seq><tl>3.85084</tl><biomass>0.013</biomass><ee>0</ee><pb>0.391</pb><qb>89.032</qb><other_mort>0.391</other_mort>
+</group>
+
+<group>
+<group_name>Sea mammals</group_name><group_seq>1</group_seq><tl>4.001822</tl><biomass>0.015</biomass><ee>0</ee><pb>2.165</pb><qb>29.304</qb><other_mort>2.165</other_mort>
+</group>
+
+<group>
+<group_name>Serranidae</group_name><group_seq>8</group_seq><tl>3.444852</tl><biomass>0.327</biomass><ee>0.9021065</ee><pb>1.323</pb><qb>6.444</qb><other_mort>0.1295131</other_mort>
+</group>
+
+<group>
+<group_name>Sharks / Rays</group_name><group_seq>5</group_seq><tl>3.900729</tl><biomass>0.1785297</biomass><ee>0.736</ee><pb>0.465</pb><qb>9.48</qb><other_mort>0.12276</other_mort>
+</group>
+
+<group>
+<group_name>Shrimp</group_name><group_seq>19</group_seq><tl>2.323591</tl><biomass>0.5020179</biomass><ee>0.9200001</ee><pb>5.875</pb><qb>20.14</qb><other_mort>0.4699996</other_mort>
+</group>
+
+<group>
+<group_name>Squid</group_name><group_seq>6</group_seq><tl>3.702105</tl><biomass>1.139855</biomass><ee>0.825</ee><pb>3.163</pb><qb>19.265</qb><other_mort>0.553525</other_mort>
+</group>
+
+<group>
+<group_name>Stomatopods</group_name><group_seq>22</group_seq><tl>2.20856</tl><biomass>0.01871599</biomass><ee>0.944</ee><pb>2.168</pb><qb>8.747</qb><other_mort>0.121408</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton</group_name><group_seq>23</group_seq><tl>2.189061</tl><biomass>20.175</biomass><ee>0.8806024</ee><pb>24.458</pb><qb>97.704</qb><other_mort>2.920228</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

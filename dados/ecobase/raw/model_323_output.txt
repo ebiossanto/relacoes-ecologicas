@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>323</model_number><model_name>Campeche</model_name><country>Mexico</country><area>250</area><region>31</region><lme>5</lme><geographic_extent>BOX(-90.55272672776694 20.74821426293128,-90.35513625641066 21.01353004746142)</geographic_extent><ecosystem_type>beach</ecosystem_type><currency_units>DryWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 01/07/2006 06:01:02 p.m.; 01/07/2006 06:01:25 p.m.; 20/07/2006 11:35:09 p.m.; 8/30/2006 3:11:24 PM</description><num_group>19</num_group><num_digits>3</num_digits><model_year>1985</model_year><model_period>5</model_period><author>Vega-Cendejas, M.E.</author><contact>maruvega@mda.cinvestav.mx</contact><url>http://books.google.ca/books?id=eIMQJ0LDahEC&amp;amp;pg=PA206&amp;amp;lpg=PA206&amp;amp;dq=Trophic+Fluxes+on+the+Campeche+Bank,+Mexico+vega+ecopath&amp;amp;source=bl&amp;amp;ots=A_FZsGkVEG&amp;amp;sig=bHu-EXHWiJM7JCD1StWvGrtRSrM&amp;amp;hl=fr&amp;amp;sa=X&amp;amp;ei=mPsvUdf_GKGjigLy8ICwCw&amp;amp;ved=0CFIQ6AEwAw#v=onepage&amp;amp;q=Trophic%20Fluxes%20on%20the%20Campeche%20Bank%2C%20Mexico%20vega%20ecopath&amp;amp;f=false</url><reference>Vega-Cendejas M.E.,Arreguın-Sánchez F.,Hernández M.(1993). Trophic fluxes on the Campeche Bank, Mexico . pp 206-213. In Christensen V.,Pauly D.,Christensen V.,Pauly D.,Christensen V.,Pauly D.</reference><is_fitted>false</is_fitted><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>A. quadricornis</group_name><group_seq>10</group_seq><tl>2.698039</tl><biomass>0.09968103</biomass><ee>0.9499999</ee><pb>1.056</pb><qb>8.8</qb><other_mort>0.05280007</other_mort>
+</group>
+
+<group>
+<group_name>A. rhomboidalis</group_name><group_seq>12</group_seq><tl>2.561412</tl><biomass>0.3070176</biomass><ee>0.95</ee><pb>0.48</pb><qb>11.7</qb><other_mort>0.02400001</other_mort>
+</group>
+
+<group>
+<group_name>B. chrysoura</group_name><group_seq>1</group_seq><tl>3.652525</tl><biomass>0.07974482</biomass><ee>0.95</ee><pb>1.32</pb><qb>11</qb><other_mort>0.06600001</other_mort>
+</group>
+
+<group>
+<group_name>Benthic prod.</group_name><group_seq>18</group_seq><tl>1</tl><biomass>8.895316</biomass><ee>0.9499999</ee><pb>12.5</pb><qb>0</qb><other_mort>0.6250009</other_mort>
+</group>
+
+<group>
+<group_name>Catfish</group_name><group_seq>7</group_seq><tl>3.07177</tl><biomass>0.0994755</biomass><ee>0.95</ee><pb>1.164</pb><qb>9.7</qb><other_mort>0.05820001</other_mort>
+</group>
+
+<group>
+<group_name>Copepoda</group_name><group_seq>16</group_seq><tl>2</tl><biomass>2.514407</biomass><ee>0.95</ee><pb>18.62</pb><qb>93.1</qb><other_mort>0.9310003</other_mort>
+</group>
+
+<group>
+<group_name>Decapoda</group_name><group_seq>11</group_seq><tl>2.647273</tl><biomass>3.712162</biomass><ee>0.95</ee><pb>2.7</pb><qb>11</qb><other_mort>0.1349999</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>19</group_seq><tl>1</tl><biomass>12.4</biomass><ee>0.9627725</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-372.2373</other_mort>
+</group>
+
+<group>
+<group_name>H. jaguana</group_name><group_seq>2</group_seq><tl>3.492134</tl><biomass>0.7533516</biomass><ee>0.9499999</ee><pb>1.57</pb><qb>13.3</qb><other_mort>0.07850011</other_mort>
+</group>
+
+<group>
+<group_name>H. plumieri</group_name><group_seq>3</group_seq><tl>3.295678</tl><biomass>0.3617291</biomass><ee>0.9499999</ee><pb>1.164</pb><qb>9.7</qb><other_mort>0.05820008</other_mort>
+</group>
+
+<group>
+<group_name>L. rhomboides</group_name><group_seq>8</group_seq><tl>3.061549</tl><biomass>0.6463617</biomass><ee>0.95</ee><pb>1.6</pb><qb>12.7</qb><other_mort>0.08000002</other_mort>
+</group>
+
+<group>
+<group_name>Microcrustacean</group_name><group_seq>13</group_seq><tl>2.212121</tl><biomass>10.31111</biomass><ee>0.95</ee><pb>5.62</pb><qb>18.73</qb><other_mort>0.2809997</other_mort>
+</group>
+
+<group>
+<group_name>Mojarra</group_name><group_seq>4</group_seq><tl>3.277374</tl><biomass>0.0656244</biomass><ee>0.95</ee><pb>2.616</pb><qb>21.8</qb><other_mort>0.1308</other_mort>
+</group>
+
+<group>
+<group_name>Molluscs</group_name><group_seq>14</group_seq><tl>2.2</tl><biomass>21.18373</biomass><ee>0.95</ee><pb>1.72</pb><qb>8.6</qb><other_mort>0.08600003</other_mort>
+</group>
+
+<group>
+<group_name>O. chrysoptera</group_name><group_seq>6</group_seq><tl>3.086727</tl><biomass>1.905675</biomass><ee>0.9499999</ee><pb>1.2</pb><qb>9.8</qb><other_mort>0.06000009</other_mort>
+</group>
+
+<group>
+<group_name>O. oglinum</group_name><group_seq>9</group_seq><tl>2.918975</tl><biomass>1.518081</biomass><ee>0.9499999</ee><pb>1.6</pb><qb>13.7</qb><other_mort>0.08000012</other_mort>
+</group>
+
+<group>
+<group_name>Other fishes</group_name><group_seq>5</group_seq><tl>3.111038</tl><biomass>6.56208</biomass><ee>0.95</ee><pb>1.44</pb><qb>7.2</qb><other_mort>0.07199993</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>17</group_seq><tl>1</tl><biomass>7.804912</biomass><ee>0.95</ee><pb>46.423</pb><qb>0</qb><other_mort>2.321148</other_mort>
+</group>
+
+<group>
+<group_name>Worms</group_name><group_seq>15</group_seq><tl>2.060606</tl><biomass>19.35287</biomass><ee>0.95</ee><pb>2.75</pb><qb>13.75</qb><other_mort>0.1374999</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

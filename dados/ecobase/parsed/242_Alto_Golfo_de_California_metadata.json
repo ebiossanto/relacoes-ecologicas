@@ -1,0 +1,23 @@
+{
+  "model_number": "242",
+  "model_name": "Alto Golfo de California",
+  "country": "Mexico",
+  "area": "7200",
+  "region": "77",
+  "lme": "4",
+  "ecosystem_type": "continental shelf",
+  "currency_units": "WetWeight",
+  "currency_units_custom": "false",
+  "num_group": "29",
+  "num_digits": "3",
+  "model_year": "0",
+  "author": "Morales-Zárate, M.V.",
+  "contact": "slluch@cibnor.mx",
+  "url": "http://www.sciencedirect.com/science/article/pii/S0304380003004320",
+  "depth_mean": "200",
+  "reference": "Morales-Zárate M.V.,Arreguın-Sánchez F.,López-Martınez J.,Lluch-Cota S.E.(2004). Ecosystem trophic structure and energy flux in the Northern Gulf of California, México Ecological Modelling. pp 331-345",
+  "ecosim": "false",
+  "ecospace": "false",
+  "whole_food_web": "true",
+  "dissemination_allow": "true"
+}

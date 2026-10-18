@@ -97,8 +97,12 @@
 - **Verificação:** código reexecutado com 0 falhas após cada correção.
 - **Commit:** baseline.
 
-### 18/10/2026 · agente principal · A5 — Verificação numérica de P_use^op (a5_puse_op.py)
-- **O que:** implementação de P_use^op em Python (stdlib) com 5 restrições; verificação contra 5 contrarrequisitos para 4 parametrizações e 4000 passos de gradiente. 0 violações. Fórmula ingênua viola sistematicamente.
+### 18/10/2026 · agente principal · Repositório de dados reais (EcoBase)
+- **O que:** coleta de 46 modelos EcoBase (Ecopath with Ecosim) de ecossistemas aquáticos validados, com parser (`parse_ecobase.py`), catálogo (`CATALOGO.md`, `catalogo.csv`), scripts de análise (`demo_fci.py`, `batch_fci.py`, `batch_puse.py`) e resultados preliminares: FCI médio = 0,0096 (46 modelos); razão P_op/P_bruta média = 0,122 → superestimativa de ~87,8%.
+- **Por quê:** o usuário pediu dados reais de estudos validados (sem ir a campo). EcoBase oferece modelos publicados em artigos revisados por pares.
+- **Arquivos tocados:** `dados/` (README, ecobase/ com raw/, parsed/, scripts, resultados), `dados/ecobase/README.md`.
+- **Verificação:** 46/46 modelos parseados com sucesso; FCI e P_use calculados para todos.
+- **Commit:** (este commit).
 - **Por quê:** fechar o marco L2-M1 (verificação numérica da definição operacional).
 - **Arquivos tocados:** `a5_puse_op.py`, `docs/ideas/a5_puse_op_saida.txt`, `L2_PLANO_DESENVOLVIMENTO.md` (A5 concluído; A6 como próximo passo).
 - **Verificação:** 0 falhas; 4000 passos, 0 violações; simplex, balanço, não-negatividade, manutenção paga — todos respeitados.

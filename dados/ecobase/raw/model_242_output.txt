@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>242</model_number><model_name>Alto Golfo de California</model_name><country>Mexico</country><area>7200</area><region>77</region><lme>4</lme><geographic_extent>BOX(-115.3311252891309 29.47589209370281,-112.4041103902635 32.01904443051024)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 14/04/2006 01:24:38 a.m.; 14/04/2006 01:25:01 a.m.; 14/04/2006 11:16:48 a.m.</description><num_group>29</num_group><num_digits>3</num_digits><model_year>0</model_year><author>Morales-Zárate, M.V.</author><contact>slluch@cibnor.mx</contact><url>http://www.sciencedirect.com/science/article/pii/S0304380003004320</url><depth_mean>200</depth_mean><reference>Morales-Zárate M.V.,Arreguın-Sánchez F.,López-Martınez J.,Lluch-Cota S.E.(2004). Ecosystem trophic structure and energy flux in the Northern Gulf of California, México Ecological Modelling. pp 331-345</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Ballenas barbadas</group_name><group_seq>7</group_seq><tl>3.58999</tl><biomass>0.19</biomass><ee>0.1709516</ee><pb>0.2</pb><qb>2.92</qb><other_mort>0.1658097</other_mort>
+</group>
+
+<group>
+<group_name>Ballenas dentadas</group_name><group_seq>5</group_seq><tl>3.932575</tl><biomass>0.138</biomass><ee>0.1994645</ee><pb>0.236</pb><qb>26.449</qb><other_mort>0.1889264</other_mort>
+</group>
+
+<group>
+<group_name>C. azul</group_name><group_seq>19</group_seq><tl>2.954657</tl><biomass>0.44975</biomass><ee>0.8640694</ee><pb>4.03</pb><qb>10.2</qb><other_mort>0.5478004</other_mort>
+</group>
+
+<group>
+<group_name>C. cafe</group_name><group_seq>18</group_seq><tl>3.01544</tl><biomass>0.0256</biomass><ee>0.9068932</ee><pb>2.65</pb><qb>8.5</qb><other_mort>0.246733</other_mort>
+</group>
+
+<group>
+<group_name>C. de roca</group_name><group_seq>14</group_seq><tl>3.137768</tl><biomass>0.09</biomass><ee>0.9230981</ee><pb>3</pb><qb>8.5</qb><other_mort>0.2307057</other_mort>
+</group>
+
+<group>
+<group_name>Cefalópodos</group_name><group_seq>20</group_seq><tl>2.914414</tl><biomass>3.186275</biomass><ee>0.75</ee><pb>3.45</pb><qb>11.68</qb><other_mort>0.8625</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>29</group_seq><tl>1</tl><biomass>-9999</biomass><ee>0.2518409</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-7480.843</other_mort>
+</group>
+
+<group>
+<group_name>Fitoplancton</group_name><group_seq>27</group_seq><tl>1</tl><biomass>33.95061</biomass><ee>0.9</ee><pb>60</pb><qb>0</qb><other_mort>6.000001</other_mort>
+</group>
+
+<group>
+<group_name>Haemulidos</group_name><group_seq>22</group_seq><tl>2.825056</tl><biomass>3.628</biomass><ee>0.9456167</ee><pb>2.85</pb><qb>14.4</qb><other_mort>0.1549923</other_mort>
+</group>
+
+<group>
+<group_name>Infauna</group_name><group_seq>25</group_seq><tl>2.492431</tl><biomass>2.886</biomass><ee>0.9746278</ee><pb>38</pb><qb>84</qb><other_mort>0.9641439</other_mort>
+</group>
+
+<group>
+<group_name>Jaibas</group_name><group_seq>12</group_seq><tl>3.289372</tl><biomass>0.02915</biomass><ee>0.9820261</ee><pb>2.65</pb><qb>6.28</qb><other_mort>0.04763084</other_mort>
+</group>
+
+<group>
+<group_name>Lobo marino</group_name><group_seq>4</group_seq><tl>4.044885</tl><biomass>0.033</biomass><ee>0.3618627</ee><pb>0.544</pb><qb>23.725</qb><other_mort>0.3471467</other_mort>
+</group>
+
+<group>
+<group_name>Macrofitas</group_name><group_seq>28</group_seq><tl>1</tl><biomass>1.61</biomass><ee>0.8998689</ee><pb>60</pb><qb>0</qb><other_mort>6.007866</other_mort>
+</group>
+
+<group>
+<group_name>Mantarayas</group_name><group_seq>13</group_seq><tl>3.235004</tl><biomass>0.5634</biomass><ee>0.9438461</ee><pb>3.45</pb><qb>18.4</qb><other_mort>0.1937309</other_mort>
+</group>
+
+<group>
+<group_name>Merlucciidos</group_name><group_seq>6</group_seq><tl>3.903843</tl><biomass>0.147</biomass><ee>0.8937337</ee><pb>0.45</pb><qb>1.85</qb><other_mort>0.04781984</other_mort>
+</group>
+
+<group>
+<group_name>Mojarras</group_name><group_seq>23</group_seq><tl>2.764511</tl><biomass>3.3036</biomass><ee>0.9076865</ee><pb>1.65</pb><qb>6.2</qb><other_mort>0.1523173</other_mort>
+</group>
+
+<group>
+<group_name>Myctophidos</group_name><group_seq>17</group_seq><tl>3.041463</tl><biomass>1.25323</biomass><ee>0.7500001</ee><pb>2.5</pb><qb>7.937</qb><other_mort>0.6249999</other_mort>
+</group>
+
+<group>
+<group_name>Otros peces</group_name><group_seq>16</group_seq><tl>3.042742</tl><biomass>5.54</biomass><ee>0.8640638</ee><pb>1.95</pb><qb>5.6</qb><other_mort>0.2650756</other_mort>
+</group>
+
+<group>
+<group_name>Peces planos</group_name><group_seq>15</group_seq><tl>3.051656</tl><biomass>1.50435</biomass><ee>0.499176</ee><pb>4.95</pb><qb>10.2</qb><other_mort>2.479079</other_mort>
+</group>
+
+<group>
+<group_name>Pelágicos</group_name><group_seq>24</group_seq><tl>2.743986</tl><biomass>0.0729</biomass><ee>0.9811432</ee><pb>3.98</pb><qb>10.3</qb><other_mort>0.07505016</other_mort>
+</group>
+
+<group>
+<group_name>Poliquetos</group_name><group_seq>21</group_seq><tl>2.850204</tl><biomass>22.93339</biomass><ee>0.8</ee><pb>8</pb><qb>27</qb><other_mort>1.6</other_mort>
+</group>
+
+<group>
+<group_name>Rhinobatidos</group_name><group_seq>9</group_seq><tl>3.515474</tl><biomass>0.3306</biomass><ee>0.9159901</ee><pb>2.3</pb><qb>10.2</qb><other_mort>0.1932229</other_mort>
+</group>
+
+<group>
+<group_name>Sciaenidos</group_name><group_seq>8</group_seq><tl>3.538</tl><biomass>0.3456</biomass><ee>0.8223642</ee><pb>2.95</pb><qb>12.1</qb><other_mort>0.5240256</other_mort>
+</group>
+
+<group>
+<group_name>Serranidos</group_name><group_seq>10</group_seq><tl>3.488022</tl><biomass>0.294</biomass><ee>0.9717235</ee><pb>0.79</pb><qb>3.6</qb><other_mort>0.02233844</other_mort>
+</group>
+
+<group>
+<group_name>Stomatópodos</group_name><group_seq>11</group_seq><tl>3.308307</tl><biomass>0.264</biomass><ee>0.9450207</ee><pb>6.3</pb><qb>12.9</qb><other_mort>0.3463694</other_mort>
+</group>
+
+<group>
+<group_name>Tiburón</group_name><group_seq>3</group_seq><tl>4.101341</tl><biomass>0.474</biomass><ee>0.7641898</ee><pb>0.28</pb><qb>3</qb><other_mort>0.06602684</other_mort>
+</group>
+
+<group>
+<group_name>Totoaba</group_name><group_seq>1</group_seq><tl>4.165402</tl><biomass>0.0099</biomass><ee>0.8470163</ee><pb>0.4</pb><qb>5</qb><other_mort>0.06119349</other_mort>
+</group>
+
+<group>
+<group_name>Vaquita</group_name><group_seq>2</group_seq><tl>4.128461</tl><biomass>0.0015</biomass><ee>0.5634951</ee><pb>0.6</pb><qb>30</qb><other_mort>0.2619029</other_mort>
+</group>
+
+<group>
+<group_name>Zooplancton</group_name><group_seq>26</group_seq><tl>2.428571</tl><biomass>39.45771</biomass><ee>0.9</ee><pb>27</pb><qb>60</qb><other_mort>2.700001</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

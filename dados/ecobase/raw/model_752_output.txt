@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>752</model_number><model_name>Baie de Seine</model_name><country>France</country><area>8771</area><geographic_extent>BOX(-1.3 49.2,0.17 50.2)</geographic_extent><ecosystem_type>Estuary</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>The extended Bay of Seine (eBoS) is a shallow coastal ecosystem located on the northwestern French coast and opening onto the Eastern English Channel to the limit of the French Exclusive Economic Zone. 
+The eBoS covers approximately 13,500 km2. The mean depth of the study area is about 35 m with a maximum tidal amplitude up to 7.5 m height near the mouth of the Seine estuary. The intertidal zone and the shallowest subtidal zone (i.e. 0–5 m depth) was not considered given the specificity of its ecological functioning. In its eastern south part, the eBoS receives the Seine river which is highly loaded with nutrients. Furthermore, the eBoS constitutes an important nursery, feeding, and breeding ground for several marine species.</description><num_group>42</num_group><num_digits>3</num_digits><model_year>2000</model_year><model_period>1</model_period><author>Ghassen Halouani</author><contact>ghassen.halouani@ifremer.fr</contact><url>https://www.sciencedirect.com/science/article/pii/S0924796320301305</url><doi>https://doi.org/10.1016/j.jmarsys.2020.103434</doi><temperature_mean>0</temperature_mean><temperature_min>0</temperature_min><temperature_max>0</temperature_max><depth_mean>0</depth_mean><depth_min>0</depth_min><depth_max>0</depth_max><reference>Halouani, G., Villanueva, C.-M., Raoux, A., Dauvin, J.C., Ben Rais Lasram, F., Foucher, E., Le Loc’h, F., Safi, G., Araignous, E., Robin, J.P., Niquil, N., 2020. A spatial food web model to investigate potential spillover effects of a fishery closure in an offshore wind farm. Journal of Marine Systems 212, 103434. https://doi.org/10.1016/j.jmarsys.2020.103434
+</reference><comments_objectives>Effects of a fishery closure in an offshore wind farm</comments_objectives><is_fitted>false</is_fitted><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>false</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>true</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>true</other_impact_assessment><comments_objectives>Effects of a fishery closure in an offshore wind farm</comments_objectives><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Bacteria</group_name><group_seq>2</group_seq><tl>2</tl><biomass>0.4128935</biomass><ee>0.8000001</ee><pb>72.8</pb><qb>145.6</qb><other_mort>14.56</other_mort>
+</group>
+
+<group>
+<group_name>Benthic cephalopods</group_name><group_seq>33</group_seq><tl>4.014007</tl><biomass>0.15</biomass><ee>0.5400074</ee><pb>3.5</pb><qb>15</qb><other_mort>1.609974</other_mort>
+</group>
+
+<group>
+<group_name>Benthic feeders seabirds</group_name><group_seq>37</group_seq><tl>3.573758</tl><biomass>0.000330661</biomass><ee>0</ee><pb>0.28</pb><qb>64.12025</qb><other_mort>0.28</other_mort>
+</group>
+
+<group>
+<group_name>Benthic inv. bivalves filter feeders</group_name><group_seq>10</group_seq><tl>2.134494</tl><biomass>1.439046</biomass><ee>0.8</ee><pb>0.6</pb><qb>3</qb><other_mort>0.12</other_mort>
+</group>
+
+<group>
+<group_name>Benthic inv. deposit feeders (Subsurface)</group_name><group_seq>8</group_seq><tl>2</tl><biomass>1.899333</biomass><ee>0.8000001</ee><pb>3</pb><qb>20</qb><other_mort>0.5999998</other_mort>
+</group>
+
+<group>
+<group_name>Benthic inv. deposit feeders (Surface)</group_name><group_seq>7</group_seq><tl>2.223109</tl><biomass>12.76965</biomass><ee>0.8</ee><pb>0.89</pb><qb>9.87</qb><other_mort>0.178</other_mort>
+</group>
+
+<group>
+<group_name>Benthic inv. filter feeders</group_name><group_seq>11</group_seq><tl>2.562276</tl><biomass>4.19836</biomass><ee>0.7999874</ee><pb>2.4</pb><qb>10</qb><other_mort>0.4800303</other_mort>
+</group>
+
+<group>
+<group_name>Benthic inv. predators</group_name><group_seq>12</group_seq><tl>3.182635</tl><biomass>6.923564</biomass><ee>0.4854181</ee><pb>2.24</pb><qb>5.167144</qb><other_mort>1.152663</other_mort>
+</group>
+
+<group>
+<group_name>Benthopelagic cephalopods</group_name><group_seq>34</group_seq><tl>4.289612</tl><biomass>0.1</biomass><ee>0.9155592</ee><pb>3</pb><qb>15</qb><other_mort>0.2533225</other_mort>
+</group>
+
+<group>
+<group_name>Bottlenose dolphins</group_name><group_seq>40</group_seq><tl>5.001934</tl><biomass>0.006024557</biomass><ee>0</ee><pb>0.08</pb><qb>23.64</qb><other_mort>0.08</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>42</group_seq><tl>1</tl><biomass>10</biomass><ee>0.1977423</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-8021.775</other_mort>
+</group>
+
+<group>
+<group_name>Discards</group_name><group_seq>41</group_seq><tl>1</tl><biomass>0.025</biomass><ee>0.7759735</ee><pb>0.08</pb><qb>-9999</qb><other_mort>0.01792212</other_mort>
+</group>
+
+<group>
+<group_name>Fish atlantic cod</group_name><group_seq>28</group_seq><tl>4.177891</tl><biomass>0.4566944</biomass><ee>0.9395254</ee><pb>0.3665345</pb><qb>1.97803</qb><other_mort>0.02216604</other_mort>
+</group>
+
+<group>
+<group_name>Fish atlantic horse mackerel</group_name><group_seq>26</group_seq><tl>3.87886</tl><biomass>0.85</biomass><ee>0.8749964</ee><pb>0.401894</pb><qb>3.011884</qb><other_mort>0.05023821</other_mort>
+</group>
+
+<group>
+<group_name>Fish benthos feeders</group_name><group_seq>18</group_seq><tl>3.825801</tl><biomass>0.9088187</biomass><ee>0.974299</ee><pb>0.8714923</pb><qb>3.936043</qb><other_mort>0.02239826</other_mort>
+</group>
+
+<group>
+<group_name>Fish european pilchard</group_name><group_seq>22</group_seq><tl>3.402736</tl><biomass>1.326605</biomass><ee>0.997269</ee><pb>1.687836</pb><qb>6.335375</qb><other_mort>0.004609524</other_mort>
+</group>
+
+<group>
+<group_name>Fish european plaice</group_name><group_seq>15</group_seq><tl>3.416524</tl><biomass>0.4685671</biomass><ee>0.7949776</ee><pb>0.6869562</pb><qb>3.370577</qb><other_mort>0.1408414</other_mort>
+</group>
+
+<group>
+<group_name>Fish european seabass</group_name><group_seq>31</group_seq><tl>4.086749</tl><biomass>0.1812084</biomass><ee>0.7570791</ee><pb>0.2527901</pb><qb>2.628197</qb><other_mort>0.061408</other_mort>
+</group>
+
+<group>
+<group_name>Fish european sprat</group_name><group_seq>21</group_seq><tl>3.405626</tl><biomass>0.3448815</biomass><ee>0.958867</ee><pb>1.105942</pb><qb>8.66548</qb><other_mort>0.04549075</other_mort>
+</group>
+
+<group>
+<group_name>Fish flounder</group_name><group_seq>14</group_seq><tl>3.613741</tl><biomass>0.1982443</biomass><ee>0.7801427</ee><pb>0.5666712</pb><qb>3.186915</qb><other_mort>0.1245868</other_mort>
+</group>
+
+<group>
+<group_name>Fish gurnard</group_name><group_seq>25</group_seq><tl>3.712163</tl><biomass>0.1148708</biomass><ee>0.995355</ee><pb>1.094683</pb><qb>3.240519</qb><other_mort>0.005084856</other_mort>
+</group>
+
+<group>
+<group_name>Fish limande </group_name><group_seq>13</group_seq><tl>3.301017</tl><biomass>0.25039</biomass><ee>0.6037918</ee><pb>0.7103496</pb><qb>3.891737</qb><other_mort>0.2814463</other_mort>
+</group>
+
+<group>
+<group_name>Fish mackerel</group_name><group_seq>32</group_seq><tl>3.706684</tl><biomass>0.4078192</biomass><ee>0.954779</ee><pb>0.8165904</pb><qb>5.869884</qb><other_mort>0.03692701</other_mort>
+</group>
+
+<group>
+<group_name>Fish piscivorous</group_name><group_seq>20</group_seq><tl>4.256438</tl><biomass>0.4021113</biomass><ee>0.9684208</ee><pb>0.7052003</pb><qb>2.489715</qb><other_mort>0.02226966</other_mort>
+</group>
+
+<group>
+<group_name>Fish planctivorous</group_name><group_seq>19</group_seq><tl>3.274269</tl><biomass>0.4935773</biomass><ee>0.9360164</ee><pb>1.24</pb><qb>4.72456</qb><other_mort>0.07933969</other_mort>
+</group>
+
+<group>
+<group_name>Fish poor cod</group_name><group_seq>23</group_seq><tl>3.771392</tl><biomass>0.3538168</biomass><ee>0.8198399</ee><pb>0.7747152</pb><qb>4.787525</qb><other_mort>0.1395728</other_mort>
+</group>
+
+<group>
+<group_name>Fish pouting</group_name><group_seq>24</group_seq><tl>3.939155</tl><biomass>1.141626</biomass><ee>0.9009833</ee><pb>0.7083754</pb><qb>3.02548</qb><other_mort>0.07014097</other_mort>
+</group>
+
+<group>
+<group_name>Fish rays</group_name><group_seq>30</group_seq><tl>4.134743</tl><biomass>0.100509</biomass><ee>0.2437573</ee><pb>0.2238313</pb><qb>2.101191</qb><other_mort>0.1692708</other_mort>
+</group>
+
+<group>
+<group_name>Fish sea bream</group_name><group_seq>17</group_seq><tl>3.367955</tl><biomass>0.2885945</biomass><ee>0.7519223</ee><pb>0.6779773</pb><qb>3.986043</qb><other_mort>0.168191</other_mort>
+</group>
+
+<group>
+<group_name>Fish sharks</group_name><group_seq>29</group_seq><tl>4.307174</tl><biomass>0.5</biomass><ee>0.8528133</ee><pb>0.2542625</pb><qb>2.20658</qb><other_mort>0.03742406</other_mort>
+</group>
+
+<group>
+<group_name>Fish sole</group_name><group_seq>16</group_seq><tl>3.27755</tl><biomass>0.2573756</biomass><ee>0.6643565</ee><pb>1.264524</pb><qb>4.203959</qb><other_mort>0.4244294</other_mort>
+</group>
+
+<group>
+<group_name>Fish whiting</group_name><group_seq>27</group_seq><tl>4.274599</tl><biomass>0.2978192</biomass><ee>0.7546206</ee><pb>0.9591791</pb><qb>2.860962</qb><other_mort>0.2353628</other_mort>
+</group>
+
+<group>
+<group_name>Harbour porpoises</group_name><group_seq>39</group_seq><tl>4.898008</tl><biomass>0.00949518</biomass><ee>0</ee><pb>0.04</pb><qb>40.7</qb><other_mort>0.04</other_mort>
+</group>
+
+<group>
+<group_name>King scallop</group_name><group_seq>9</group_seq><tl>2</tl><biomass>0.5580956</biomass><ee>0.8</ee><pb>0.9</pb><qb>4.5</qb><other_mort>0.18</other_mort>
+</group>
+
+<group>
+<group_name>Meiofauna</group_name><group_seq>5</group_seq><tl>2.117247</tl><biomass>1.442847</biomass><ee>0.95</ee><pb>15</pb><qb>50</qb><other_mort>0.7499993</other_mort>
+</group>
+
+<group>
+<group_name>Meszooplankton and Macrozooplancton</group_name><group_seq>4</group_seq><tl>2.633916</tl><biomass>9.308527</biomass><ee>0.8</ee><pb>7</pb><qb>23.3</qb><other_mort>1.4</other_mort>
+</group>
+
+<group>
+<group_name>Microzooplankton</group_name><group_seq>3</group_seq><tl>2.055966</tl><biomass>5.026164</biomass><ee>0.8000001</ee><pb>45.28</pb><qb>120</qb><other_mort>9.055997</other_mort>
+</group>
+
+<group>
+<group_name>Phocidae</group_name><group_seq>38</group_seq><tl>4.835547</tl><biomass>0.000485401</biomass><ee>0</ee><pb>0.04</pb><qb>15.9</qb><other_mort>0.04</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplancton</group_name><group_seq>1</group_seq><tl>1</tl><biomass>15.607</biomass><ee>0.4417608</ee><pb>109</pb><qb>0</qb><other_mort>60.84807</other_mort>
+</group>
+
+<group>
+<group_name>Plunge and pursuit divers seabirds</group_name><group_seq>36</group_seq><tl>4.301919</tl><biomass>0.005365492</biomass><ee>0</ee><pb>0.28</pb><qb>58.67588</qb><other_mort>0.28</other_mort>
+</group>
+
+<group>
+<group_name>Suprabenthos</group_name><group_seq>6</group_seq><tl>2.671554</tl><biomass>2.5</biomass><ee>0.9500001</ee><pb>5.66</pb><qb>37.49914</qb><other_mort>0.2829994</other_mort>
+</group>
+
+<group>
+<group_name>Surface feeders seabirds</group_name><group_seq>35</group_seq><tl>4.327522</tl><biomass>0.000990601</biomass><ee>0</ee><pb>0.28</pb><qb>69.20349</qb><other_mort>0.28</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

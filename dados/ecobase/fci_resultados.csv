@@ -1,0 +1,47 @@
+model_id,model_name,ecosystem_type,country,n_groups,TST,tr_N,FCI,reference
+239,Central Gulf of California,channel/strait,Mexico,27,4009.95,27.5989,0.0217,"Arreguın-Sánchez F.,Arcos E.,Chávez E.A.(2002). Flows of biomass and structure i"
+242,Alto Golfo de California,continental shelf,Mexico,29,5571.47,30.6886,0.055023,"Morales-Zárate M.V.,Arreguın-Sánchez F.,López-Martınez J.,Lluch-Cota S.E.(2004)."
+246,Celestun,coastal lagoon,Mexico,16,5970.67,16.5098,0.030881,"Chávez E.A.,Garduño M.,Arreguı́n-Sánchez F.(1993). Trophic Dynamic Structure of "
+247,Celestun mangrove,coastal lagoon,Mexico,19,3571.34,19.5655,0.028905,"Vega-Cendejas M.E.,Arreguı́n-Sánchez F.(2001). Energy fluxes in a mangrove ecosy"
+252,Aleutian Islands,continental shelf,United States of America,40,4058.35,40.5022,0.0124,"Guénette S.,Heymans S.J.J.,Christensen V.,Trites A.W.(2006). Ecosystem models sh"
+2,"Alaska, Prince William Sound",bay/fjord,United States of America,19,24781.63,19.4293,0.022098,"Dalsgaard J.,Pauly D.,Okey T.A.(1997). Preliminary mass-balance model of Prince "
+323,Campeche,beach,Mexico,19,1656.05,19.0688,0.003607,"Vega-Cendejas M.E.,Arreguın-Sánchez F.,Hernández M.(1993). Trophic fluxes on the"
+335,Bay of Biscay,continental shelf,France,32,682661.7,32.4802,0.014785,"Lassalle G.,Gascuel D., Lobry J.,Pierce G.J.,Ridoux V.,Santos M.B.,Spitz J.,Niqu"
+403,Western Channel,channel/strait,"France,U.K. of Great Britain and Northern Ireland",52,4539.05,52.4491,0.008562,"Araújo J.N.,Mackinson S.,Ellis J.R.,Hart P.J.B.(2005). An Ecopath model of the w"
+405,Australia North West Shelf,continental shelf,Australia,37,15197.13,37.6296,0.016732,Bulman C.(2006). Trophic webs and modelling of Australia's North West Shelf NWSJ
+417,Baja California,continental shelf,Mexico,18,7239.56,18.5719,0.030792,"Cisneros-Montemayor A.M.,Christensen V.,Arreguín-Sánchez F.,Sumaila R.U.(2012). "
+433,BlackSea,continental shelf,Not affiliated,7,7735.0,7.1465,0.020502,Gucu A.C.(2002). Can Overfishing be Responsible for the Successful Establishment
+434,Black Sea,,Not affiliated,7,237670.81,7.152,0.021252,Gucu A.C.(2002). Can Overfishing be Responsible for the Successful Establishment
+447,Antarctic,open ocean,Antarctica,61,7392.91,61.341,0.005559,Hoover C.(2009). Ecosystem effects of climate change in the Antarctic Peninsula 
+465,Albatross Bay,bay/fjord,Australia,99,13269.74,99.2891,0.002912,"Okey T.A.(2006). A trophodynamic ecosystem model of Albatross Bay, Gulf of Carpe"
+473,Calvi Bay,bay/fjord,France,27,10017.37,27.605,0.021915,"Pinnegar J.K.,Polunin N.V.C.(2004). Predicting indirect effects of fishing in Me"
+478,British Columbia coast,continental shelf,Canada,53,7036.62,54.2556,0.023142,"Preikshot D.B.(2007). The influence of geographic scale, climate and trophic dyn"
+486,Cape Verde,continental shelf,Cape Verde,31,2735.13,31.0224,0.000723,"Stobberup K.A.,Ramos V.D.M.,Coelho M.L.(2004). Ecopath model of the Cape Verde c"
+567,Arachania,beach,Uruguay,9,8738.35,9.0023,0.000256,"Lercari D.,Bergamino L.,Defeo O.(2010). Trophic models in sandy beaches with con"
+568,Barra Del Chuy,beach,Uruguay,20,21544.99,20.0021,0.000105,"Lercari D.,Bergamino L.,Defeo O.(2010). Trophic models in sandy beaches with con"
+608,Central Baltic Sea,continental shelf,Not affiliated,22,3674.66,22.0468,0.002125,"Tomczak M.T.,Niiranen S.,Hjerne O.,Blenckner T.(2012). Ecosystem flow dynamics i"
+633,Bay of Biscay,continental shelf,France,37,6875.79,37.6191,0.016458,"Ainsworth C.,Feriss B.,Leblond E.,Guénette S.(2001). The Bay of Biscay, France: "
+634,Bay of Biscay,continental shelf,France,37,6861.98,37.6433,0.017088,"Ainsworth C.,Feriss B.,Leblond E.,Guénette S.(2001). The Bay of Biscay, France: "
+637,Central Chile,upwelling,Chile,21,32698.92,21.1944,0.009173,"Neira S.,Arancibia H.,Cubillos L.(2004). Comparative analysis of trophic structu"
+655,"Canada, Grand Banks of Newfoundland",open ocean,Canada,31,5215.69,31.1399,0.004494,Bundy A.(2002). Adaptation of a Newfoundland-Labrador Ecopath model for 1985-198
+682,Bolinao Coral Reef,coastal lagoon,Philippines,26,21179.1,26.3891,0.014746,"Aliño P.M.,McManus L.T.,McManus J.W.,Nañola Jr C.L.,Fortes M.D.,Trono Jr. G.C.,J"
+691,Black Sea,continental shelf,Not affiliated,9,490.48,9.1611,0.017587,"Akoglu E.,Salihoglu B.,Libralato S.,Oguz T.,Solidoro C.(2014). An indicator-base"
+692,Black Sea,continental shelf,Not affiliated,9,948.33,9.2176,0.02361,"Akoglu E.,Salihoglu B.,Libralato S.,Oguz T.,Solidoro C.(2014). An indicator-base"
+693,Black Sea,continental shelf,Not affiliated,10,814.08,10.1634,0.016074,"Akoglu E.,Salihoglu B.,Libralato S.,Oguz T.,Solidoro C.(2014). An indicator-base"
+728,Barnegat Bay,Estuary,United States,27,8859.75,27.2157,0.007927,"Vasslides, J.M., Townsend, H., Belton, T., Jensen, O.P., 2016. Modeling the effe"
+732,Celtic Sea-Biscay,continental shelf,France,38,5503.9,38.4967,0.012901,"Bentorcha A., Gascuel D., Guénette S., 2017, Aquatic Living Resources, 30: 7"
+733,Celtic Sea-Biscay,continental shelf,France,38,5483.61,38.5332,0.013838,"Bentorcha A., Gascuel D., Guénette S., 2017, Aquatic Living Resources, 30: 7"
+734,Celtic Sea,continental shelf,"France, UK, Irlande",48,6370.81,48.3717,0.007685,"Moullec F., Gascuel D., Bentorcha K., et al., 2017, Journal of Marine systems, 1"
+735,Celtic Sea,continental shelf,"France, UK, Irlande",48,7125.67,48.3928,0.008118,"Moullec F., Gascuel D., Bentorcha K., et al., 2017, Journal of Marine systems, 1"
+736,Bay of Biscay,continental shelf,France,43,5550.28,43.3339,0.007705,"Moullec F., Gascuel D., Bentorcha K., et al., 2017, Journal of Marine systems, 1"
+737,Bay of Biscay,continental shelf,France,43,5767.51,43.3621,0.00835,"Moullec F., Gascuel D., Bentorcha K., et al., 2017, Journal of Marine systems, 1"
+738,Azores,Open ocean,Portugal,45,2040.44,45.4831,0.010622,"Morato et al., 2016"
+752,Baie de Seine,Estuary,France,42,3038.26,42.412,0.009713,"Halouani, G., Villanueva, C.-M., Raoux, A., Dauvin, J.C., Ben Rais Lasram, F., F"
+754,Celtic Sea,continental shelf,France,54,3143.26,54.5565,0.010201,"Hernvann P-Y, Gascuel D, Grüss A, Druon J-N, Kopp D, Perez I, Piroddi C and Robe"
+760,Aegean Sea,Open ocean,Greece + Turkey,44,1195.23,44.5306,0.011915,Keramidas et al. 2022
+766,Cap de Creus MPA - whole,Beach,Spain,67,3415.44,67.1405,0.002093,"X. Corrales, D. Vilas, C. Piroddi, J. Steenbeek, J. Claudet, J. Lloret, A. Calò,"
+768,Apalachicola Bay,Estuary,United States,54,14525.59,53.0262,-0.018365,Allen 2022
+773,Carretas-Pereyra coastal lagoon system,coastal lagoon,Mexico,32,9134.13,31.5723,-0.013546,"López-Vila, J.M., Schmitter-Soto, J.J. & Velázquez-Velázquez, E. A Trophic Model"
+776,Apalachicola Bay,Estuary,United States,52,12487.59,50.2938,-0.033924,"Kira L. Allen, Kristy A. Lewis,Future impacts of reduced freshwater inflow and s"
+777,Burrard Inlet 1750-1980 CE,bay/fjord,Canada,52,2831.5,49.8252,-0.043649,"Efford, M. (2024). Archaeological investigations and ecological modelling into p"
+780,Bonifacio Straits Natural Reserve,marine-coastal,France,39,6449.26,38.1638,-0.02191,"Vanalderweireldt, L. et al. 2024."

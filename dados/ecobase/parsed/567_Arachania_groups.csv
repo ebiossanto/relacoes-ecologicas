@@ -1,0 +1,10 @@
+group_seq,group_name,biomass,biomass_habitat_area,habitat_area,pb,qb,ee,ge,respiration,biomass_accum,biomass_accum_rate,emigration,immigration,export,other_mort,gs,pp,vbk,b_hab_area_input,pb_input,ee_input,qb_input,detritus_import,emigration_rate,shadow_price,ge_input,diet_imp,diet_descr,taxon_descr,pedigree_assignment_descr
+1.0,Fishes,1.15792787,2.31585574,0.5,1.15638757,4.62766933,0.0,0.249885529,2.94779253,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.8422437148499556,,,
+4.0,Excirolana braziliensis,0.169440761,0.99671036,0.17,3.77890658,82.62095,0.00174167356,0.0457378738,10.5591841,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+3.0,Hemipodus olivieri,0.7094777,4.17339849,0.17,3.56784582,19.3254337,0.0545456447,0.184619188,8.437465,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+7.0,Zooplankton,2.580918,5.161836,0.5,114.6622,313.216858,0.008478202,0.366079271,350.775879,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+5.0,Emerita brasiliensis,4.483127,21.3482246,0.21,3.61498237,6.53510571,0.844599962,0.5531636,7.23174334,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+8.0,Phytoplankton,16.8376579,33.6753159,0.5,509.5485,0.0,0.08952875,-9999.0,0.0,0.0,0.0,0.0,0.0,0.0,-9999.0,0.0,1.0,0.0,true,true,false,false,0.0,0.0,0.0,false,0.0,,,
+2.0,Atlantorchestoidea brasiliensis,0.465096116,0.930192232,0.5,2.32620382,212.269348,0.063809365,0.0109587368,77.8986053,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+6.0,Donax hanleyanus,20.132473,95.86892,0.21,1.39627421,6.90059566,0.0376570225,0.20234111,83.0303955,0.0,0.0,0.0,0.0,0.0,-9999.0,0.2,0.0,0.0,true,true,false,true,0.0,0.0,0.0,false,0.0,,,
+9.0,Detritus,141.475,141.475,1.0,-9999.0,-9999.0,0.0684447661,-9999.0,0.0,0.0,0.0,0.0,0.0,8041.302,-9999.0,0.0,2.0,-1.0,true,false,true,false,0.0,0.0,0.0,false,0.0,,,

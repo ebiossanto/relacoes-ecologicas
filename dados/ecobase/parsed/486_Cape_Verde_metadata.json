@@ -1,0 +1,21 @@
+{
+  "model_number": "486",
+  "model_name": "Cape Verde",
+  "country": "Cape Verde",
+  "area": "5394",
+  "ecosystem_type": "continental shelf",
+  "currency_units": "WetWeight",
+  "currency_units_custom": "false",
+  "num_group": "31",
+  "num_digits": "3",
+  "model_year": "1981",
+  "model_period": "4",
+  "author": "Stobberup, K.A.",
+  "contact": "kstobberup@hotmail.com",
+  "url": "http://publications.oceans.ubc.ca/node/3798",
+  "depth_min": "0",
+  "depth_max": "200",
+  "reference": "Stobberup K.A.,Ramos V.D.M.,Coelho M.L.(2004). Ecopath model of the Cape Verde coastal ecosystem West African marine ecosystems: models and fisheries impacts. pp 39-56. In Palomares M.L.D.,Pauly D.,Palomares M.L.D.,Pauly D.,Palomares M.L.D.,Pauly D.",
+  "whole_food_web": "true",
+  "dissemination_allow": "true"
+}

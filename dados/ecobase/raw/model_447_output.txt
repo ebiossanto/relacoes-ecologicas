@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>447</model_number><model_name>Antarctic</model_name><country>Antarctica</country><area>916010</area><region>48</region><lme>61</lme><geographic_extent>BOX(-70.0264016496481 -69.9911189624469,-49.9990724985394 -59.9774543868925)</geographic_extent><ecosystem_type>open ocean</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 14/11/2008 3:53:27 PM; 18/11/2008 5:08:50 PM; 18/11/2008 5:12:25 PM; 19/11/2008 5:36:54 PM; 20/11/2008 1:49:35 PM; 2/28/2009 3:26:03 PM; 3/3/2009 10:04:37 PM; 4/15/2009 3:07:19 PM; 5/15/2009 4:57:29 PM; 5/19/2009 7:08:42 PM; 5/21/2009 8:32:24 PM; 5/22/2009 7:58:05 PM; 5/29/2009 7:21:46 PM; 6/1/2009 10:53:34 PM; 6/4/2009 6:07:32 PM; 6/8/2009 5:20:05 PM; 6/23/2009 9:29:12 PM; 6/26/2009 5:38:56 PM; 7/7/2009 5:02:32 PM; 7/8/2009 5:14:54 PM; 7/23/2009 2:31:45 PM; 7/30/2009 9:56:57 AM; 7/30/2009 10:42:15 AM</description><num_group>61</num_group><num_digits>3</num_digits><model_year>1970</model_year><model_period>1</model_period><author>Hoover, C.</author><contact>Carie.Hoover@dfo-mpo.gc.ca</contact><url>http://publications.oceans.ubc.ca/node/3766</url><reference>Hoover C.(2009). Ecosystem effects of climate change in the Antarctic Peninsula Ecopath 25 years conference proceedings: Extended abstracts. pp 96-97. In Palomares M.L.,Morissette L.,Cisneros-Montemayor A.,Varkey D.,Coll M.,Piroddi C.</reference><is_fitted>false</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Adelie Penguins</group_name><group_seq>17</group_seq><tl>3.480019</tl><biomass>0.034</biomass><ee>0.7933875</ee><pb>0.29</pb><qb>30</qb><other_mort>0.05991763</other_mort>
+</group>
+
+<group>
+<group_name>Antarctic Fur Seals</group_name><group_seq>6</group_seq><tl>3.663021</tl><biomass>0.0282</biomass><ee>0.8623952</ee><pb>0.175</pb><qb>25</qb><other_mort>0.02408084</other_mort>
+</group>
+
+<group>
+<group_name>Arthropod Crustecea</group_name><group_seq>40</group_seq><tl>2.421149</tl><biomass>3.613</biomass><ee>0.8882453</ee><pb>1.05</pb><qb>4.2</qb><other_mort>0.1173424</other_mort>
+</group>
+
+<group>
+<group_name>Arthropod Other</group_name><group_seq>41</group_seq><tl>2.93556</tl><biomass>1.01</biomass><ee>0.9805182</ee><pb>0.6158</pb><qb>3.326</qb><other_mort>0.01199688</other_mort>
+</group>
+
+<group>
+<group_name>Asteroidea</group_name><group_seq>46</group_seq><tl>2.34374</tl><biomass>1.778</biomass><ee>0.7735932</ee><pb>0.231</pb><qb>0.924</qb><other_mort>0.05229996</other_mort>
+</group>
+
+<group>
+<group_name>Blue Whales</group_name><group_seq>9</group_seq><tl>3.38034</tl><biomass>0.0005</biomass><ee>0.6830389</ee><pb>0.032209</pb><qb>3.53</qb><other_mort>0.010209</other_mort>
+</group>
+
+<group>
+<group_name>Brachiopoda</group_name><group_seq>37</group_seq><tl>2.26484</tl><biomass>0.0277</biomass><ee>0.5902001</ee><pb>0.898</pb><qb>4.5</qb><other_mort>0.3680003</other_mort>
+</group>
+
+<group>
+<group_name>Bryozoa</group_name><group_seq>38</group_seq><tl>2.1</tl><biomass>0.491</biomass><ee>0.9496056</ee><pb>0.475</pb><qb>1.75</qb><other_mort>0.02393735</other_mort>
+</group>
+
+<group>
+<group_name>Cephalopods</group_name><group_seq>19</group_seq><tl>3.392509</tl><biomass>2.49</biomass><ee>0.6529391</ee><pb>0.95</pb><qb>2</qb><other_mort>0.3297079</other_mort>
+</group>
+
+<group>
+<group_name>Champsocephalus gunnari</group_name><group_seq>29</group_seq><tl>3.355028</tl><biomass>0.29</biomass><ee>0.4754252</ee><pb>0.48</pb><qb>1.8</qb><other_mort>0.2517959</other_mort>
+</group>
+
+<group>
+<group_name>Chinstrap Penguins</group_name><group_seq>15</group_seq><tl>3.916533</tl><biomass>0.0053</biomass><ee>0.3925443</ee><pb>0.33</pb><qb>34</qb><other_mort>0.2004604</other_mort>
+</group>
+
+<group>
+<group_name>Cnidaria</group_name><group_seq>39</group_seq><tl>2.910569</tl><biomass>1.531</biomass><ee>0.9819329</ee><pb>0.25</pb><qb>1</qb><other_mort>0.00451678</other_mort>
+</group>
+
+<group>
+<group_name>Copepods</group_name><group_seq>55</group_seq><tl>2</tl><biomass>21.88</biomass><ee>0.9871156</ee><pb>16.56</pb><qb>90</qb><other_mort>0.2133653</other_mort>
+</group>
+
+<group>
+<group_name>Crabeater Seal</group_name><group_seq>5</group_seq><tl>3.386832</tl><biomass>0.164</biomass><ee>0.3628672</ee><pb>0.09</pb><qb>15.86</qb><other_mort>0.05734195</other_mort>
+</group>
+
+<group>
+<group_name>Crinoidea</group_name><group_seq>44</group_seq><tl>2.429012</tl><biomass>0.16375</biomass><ee>0.5231771</ee><pb>0.125</pb><qb>0.8</qb><other_mort>0.05960286</other_mort>
+</group>
+
+<group>
+<group_name>Cryptophytes</group_name><group_seq>54</group_seq><tl>1</tl><biomass>1.8</biomass><ee>0.7238246</ee><pb>75</pb><qb>0</qb><other_mort>20.71316</other_mort>
+</group>
+
+<group>
+<group_name>Deep demersals Large</group_name><group_seq>25</group_seq><tl>3.68651</tl><biomass>0.042</biomass><ee>0.8031226</ee><pb>0.29</pb><qb>2.18</qb><other_mort>0.05709443</other_mort>
+</group>
+
+<group>
+<group_name>Deep demersals Small</group_name><group_seq>26</group_seq><tl>3.688895</tl><biomass>0.08</biomass><ee>0.8202699</ee><pb>0.65</pb><qb>2.7</qb><other_mort>0.1168246</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>59</group_seq><tl>1</tl><biomass>3.43</biomass><ee>0.3536452</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-6462.901</other_mort>
+</group>
+
+<group>
+<group_name>Diatoms</group_name><group_seq>56</group_seq><tl>1</tl><biomass>17.41</biomass><ee>0.9950005</ee><pb>90.51</pb><qb>0</qb><other_mort>0.4525064</other_mort>
+</group>
+
+<group>
+<group_name>Echinoidea</group_name><group_seq>43</group_seq><tl>2.729668</tl><biomass>4.33</biomass><ee>0.7741891</ee><pb>0.116</pb><qb>0.464</qb><other_mort>0.02619407</other_mort>
+</group>
+
+<group>
+<group_name>Emperor penguins</group_name><group_seq>13</group_seq><tl>3.839728</tl><biomass>0.005</biomass><ee>0.93312</ee><pb>0.15</pb><qb>28.69</qb><other_mort>0.010032</other_mort>
+</group>
+
+<group>
+<group_name>Fin Whales</group_name><group_seq>10</group_seq><tl>3.313013</tl><biomass>0.003</biomass><ee>0.5238095</ee><pb>0.035</pb><qb>4.12</qb><other_mort>0.01666667</other_mort>
+</group>
+
+<group>
+<group_name>Flying birds</group_name><group_seq>18</group_seq><tl>3.673911</tl><biomass>0.19</biomass><ee>0.95</ee><pb>0.339875</pb><qb>14.88</qb><other_mort>0.01699376</other_mort>
+</group>
+
+<group>
+<group_name>Gentoo Penguins</group_name><group_seq>14</group_seq><tl>3.930616</tl><biomass>0.0065</biomass><ee>0.4031888</ee><pb>0.22</pb><qb>29</qb><other_mort>0.1312985</other_mort>
+</group>
+
+<group>
+<group_name>Hemichordata</group_name><group_seq>36</group_seq><tl>2</tl><biomass>0.045</biomass><ee>0.5344954</ee><pb>0.375</pb><qb>2</qb><other_mort>0.1745642</other_mort>
+</group>
+
+<group>
+<group_name>Holothuroidea</group_name><group_seq>47</group_seq><tl>2</tl><biomass>5.45</biomass><ee>0.9377676</ee><pb>0.3155</pb><qb>1.1</qb><other_mort>0.01963433</other_mort>
+</group>
+
+<group>
+<group_name>Humpback whales</group_name><group_seq>12</group_seq><tl>3.367931</tl><biomass>0.02</biomass><ee>0.9625001</ee><pb>0.04</pb><qb>4.12</qb><other_mort>0.001499996</other_mort>
+</group>
+
+<group>
+<group_name>Ice algae</group_name><group_seq>57</group_seq><tl>1</tl><biomass>26.69</biomass><ee>0.9621261</ee><pb>45</pb><qb>0</qb><other_mort>1.704327</other_mort>
+</group>
+
+<group>
+<group_name>Killer Whales</group_name><group_seq>1</group_seq><tl>4.508694</tl><biomass>0.001</biomass><ee>0</ee><pb>0.05</pb><qb>11</qb><other_mort>0.05</other_mort>
+</group>
+
+<group>
+<group_name>Krill Adult</group_name><group_seq>48</group_seq><tl>2.474142</tl><biomass>9.08</biomass><ee>0.7384128</ee><pb>1.5</pb><qb>33</qb><other_mort>0.3923808</other_mort>
+</group>
+
+<group>
+<group_name>Krill Juvenile</group_name><group_seq>50</group_seq><tl>2</tl><biomass>0.01254786</biomass><ee>0.7951792</ee><pb>2.5</pb><qb>356.1324</qb><other_mort>0.5120519</other_mort>
+</group>
+
+<group>
+<group_name>Krill Larvae</group_name><group_seq>51</group_seq><tl>2</tl><biomass>0.003239093</biomass><ee>0.461258</ee><pb>8</pb><qb>698.5059</qb><other_mort>4.309936</other_mort>
+</group>
+
+<group>
+<group_name>Krill Sub-adult</group_name><group_seq>49</group_seq><tl>2.222968</tl><biomass>25.89267</biomass><ee>0.8454175</ee><pb>0.9</pb><qb>51.64258</qb><other_mort>0.1391242</other_mort>
+</group>
+
+<group>
+<group_name>Large Nototheniidae</group_name><group_seq>22</group_seq><tl>3.337097</tl><biomass>0.59</biomass><ee>0.4522122</ee><pb>0.37</pb><qb>1.95</qb><other_mort>0.2026815</other_mort>
+</group>
+
+<group>
+<group_name>Leopard Seal</group_name><group_seq>2</group_seq><tl>4.110806</tl><biomass>0.00576</biomass><ee>0.6365741</ee><pb>0.12</pb><qb>8.1</qb><other_mort>0.04361111</other_mort>
+</group>
+
+<group>
+<group_name>Macaroni Penguin</group_name><group_seq>16</group_seq><tl>3.640941</tl><biomass>0.0135</biomass><ee>0.3727605</ee><pb>0.3</pb><qb>25</qb><other_mort>0.1881719</other_mort>
+</group>
+
+<group>
+<group_name>Macro-Zooplankton</group_name><group_seq>52</group_seq><tl>2.148401</tl><biomass>8.17</biomass><ee>0.8321974</ee><pb>9.2157</pb><qb>30.719</qb><other_mort>1.546418</other_mort>
+</group>
+
+<group>
+<group_name>Micro-Zooplankton</group_name><group_seq>53</group_seq><tl>2</tl><biomass>2.08</biomass><ee>0.9563152</ee><pb>27.0663</pb><qb>90.221</qb><other_mort>1.182387</other_mort>
+</group>
+
+<group>
+<group_name>Minke whales</group_name><group_seq>11</group_seq><tl>3.210632</tl><biomass>0.065</biomass><ee>0.9096155</ee><pb>0.064</pb><qb>6.34</qb><other_mort>0.005784611</other_mort>
+</group>
+
+<group>
+<group_name>Mollusca</group_name><group_seq>32</group_seq><tl>2.128699</tl><biomass>9.5</biomass><ee>0.5450198</ee><pb>0.639</pb><qb>2.556</qb><other_mort>0.2907324</other_mort>
+</group>
+
+<group>
+<group_name>Myctophids</group_name><group_seq>27</group_seq><tl>3.22724</tl><biomass>0.185</biomass><ee>0.8825969</ee><pb>1.35</pb><qb>3.73</qb><other_mort>0.1584942</other_mort>
+</group>
+
+<group>
+<group_name>Notothenia gibberifrons</group_name><group_seq>31</group_seq><tl>3.211947</tl><biomass>0.81</biomass><ee>0.6449984</ee><pb>0.41</pb><qb>1.55</qb><other_mort>0.1455506</other_mort>
+</group>
+
+<group>
+<group_name>Ophiuroidea</group_name><group_seq>45</group_seq><tl>2.482239</tl><biomass>6.76</biomass><ee>0.5507871</ee><pb>0.45</pb><qb>1.8</qb><other_mort>0.2021458</other_mort>
+</group>
+
+<group>
+<group_name>Other Icefish</group_name><group_seq>20</group_seq><tl>3.684828</tl><biomass>0.3369972</biomass><ee>0.7258976</ee><pb>0.38</pb><qb>1.57</qb><other_mort>0.1041589</other_mort>
+</group>
+
+<group>
+<group_name>Other Pelagics</group_name><group_seq>28</group_seq><tl>3.76812</tl><biomass>0.49</biomass><ee>0.837847</ee><pb>0.55</pb><qb>2.02</qb><other_mort>0.08918416</other_mort>
+</group>
+
+<group>
+<group_name>Other Phytoplankton</group_name><group_seq>58</group_seq><tl>1</tl><biomass>2.93</biomass><ee>0.9456573</ee><pb>86</pb><qb>0</qb><other_mort>4.673471</other_mort>
+</group>
+
+<group>
+<group_name>Pleuragramma antarcticum</group_name><group_seq>30</group_seq><tl>3.235408</tl><biomass>1.25</biomass><ee>0.6032425</ee><pb>1.1</pb><qb>3.55</qb><other_mort>0.4364333</other_mort>
+</group>
+
+<group>
+<group_name>Porifera</group_name><group_seq>35</group_seq><tl>2</tl><biomass>12.719</biomass><ee>0.8154893</ee><pb>0.159</pb><qb>0.795</qb><other_mort>0.0293372</other_mort>
+</group>
+
+<group>
+<group_name>Ross Seal</group_name><group_seq>3</group_seq><tl>4.110902</tl><biomass>0.0042</biomass><ee>0.8301833</ee><pb>0.13</pb><qb>15.3</qb><other_mort>0.02207617</other_mort>
+</group>
+
+<group>
+<group_name>Salps</group_name><group_seq>33</group_seq><tl>2.272968</tl><biomass>2.5</biomass><ee>0.2091535</ee><pb>3</pb><qb>12</qb><other_mort>2.37254</other_mort>
+</group>
+
+<group>
+<group_name>Shallow Demersals</group_name><group_seq>24</group_seq><tl>3.407746</tl><biomass>0.030776</biomass><ee>0.3620796</ee><pb>0.75</pb><qb>4.125</qb><other_mort>0.4784403</other_mort>
+</group>
+
+<group>
+<group_name>Small Nototheniidae</group_name><group_seq>23</group_seq><tl>3.344009</tl><biomass>0.341</biomass><ee>0.8732659</ee><pb>0.65</pb><qb>2.2</qb><other_mort>0.08237719</other_mort>
+</group>
+
+<group>
+<group_name>SOI</group_name><group_seq>60</group_seq><tl>1</tl><biomass>1</biomass><ee>-9999</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-99990000</other_mort>
+</group>
+
+<group>
+<group_name>Southern Elephant Seals</group_name><group_seq>7</group_seq><tl>4.236266</tl><biomass>0.006473214</biomass><ee>0.4368211</ee><pb>0.165</pb><qb>10.37</qb><other_mort>0.09292453</other_mort>
+</group>
+
+<group>
+<group_name>Sperm whales</group_name><group_seq>8</group_seq><tl>4.198884</tl><biomass>0.005</biomass><ee>0</ee><pb>0.034</pb><qb>7.33</qb><other_mort>0.034</other_mort>
+</group>
+
+<group>
+<group_name>SST</group_name><group_seq>61</group_seq><tl>1</tl><biomass>1</biomass><ee>-9999</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-99990000</other_mort>
+</group>
+
+<group>
+<group_name>Toothfish</group_name><group_seq>21</group_seq><tl>4.22789</tl><biomass>0.0462</biomass><ee>0.6269187</ee><pb>0.165</pb><qb>0.77</qb><other_mort>0.06155842</other_mort>
+</group>
+
+<group>
+<group_name>Urochordata</group_name><group_seq>34</group_seq><tl>2.13</tl><biomass>5.05</biomass><ee>0.5537611</ee><pb>0.234</pb><qb>1</qb><other_mort>0.1044199</other_mort>
+</group>
+
+<group>
+<group_name>Weddell Seal</group_name><group_seq>4</group_seq><tl>3.959561</tl><biomass>0.021</biomass><ee>0.6890309</ee><pb>0.17</pb><qb>13.88</qb><other_mort>0.05286475</other_mort>
+</group>
+
+<group>
+<group_name>Worms</group_name><group_seq>42</group_seq><tl>2.453582</tl><biomass>12</biomass><ee>0.8435867</ee><pb>0.7</pb><qb>3.2</qb><other_mort>0.1094893</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>2</model_number><model_name>Alaska, Prince William Sound</model_name><country>United States of America</country><area>8800</area><region>67</region><lme>2</lme><geographic_extent>BOX(-148.9176023451439 59.83269777144338,-145.3547634254975 61.38862915887341)</geographic_extent><ecosystem_type>bay/fjord</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>Created: 02-10-18 18:17:45; 02-10-18 18:18:08; 02-10-18 18:24:42; 02-10-18 19:16:55; 02-10-20 13:24:13; 06/06/2009 22:57:30</description><num_group>19</num_group><num_digits>3</num_digits><model_year>1980</model_year><model_period>9</model_period><author>Dalsgaard, J.</author><contact>jtd@aqua.dtu.dk</contact><url>http://publications.oceans.ubc.ca/node/3840</url><depth_mean>300</depth_mean><depth_min>0</depth_min><depth_max>800</depth_max><reference>Dalsgaard J.,Pauly D.,Okey T.A.(1997). Preliminary mass-balance model of Prince William Sound, Alaska, for the pre-spill period, 1980-1989 Fisheries Centre Research Reports</reference><is_fitted>false</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Birds</group_name><group_seq>14</group_seq><tl>4.084567</tl><biomass>0.021</biomass><ee>0</ee><pb>0.1</pb><qb>103</qb><other_mort>0.1</other_mort>
+</group>
+
+<group>
+<group_name>Demersal fish</group_name><group_seq>13</group_seq><tl>3.911304</tl><biomass>9.4</biomass><ee>0.9600918</ee><pb>1</pb><qb>4.24</qb><other_mort>0.03990817</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>19</group_seq><tl>1</tl><biomass>7</biomass><ee>0.9283835</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-716.0937</other_mort>
+</group>
+
+<group>
+<group_name>Epi. zoobenthos</group_name><group_seq>7</group_seq><tl>2.903821</tl><biomass>1.3</biomass><ee>0.9148769</ee><pb>2</pb><qb>10</qb><other_mort>0.1702462</other_mort>
+</group>
+
+<group>
+<group_name>Hatch. salmon fry</group_name><group_seq>9</group_seq><tl>3.1875</tl><biomass>0.009</biomass><ee>0.6299351</ee><pb>35.15</pb><qb>60</qb><other_mort>13.00778</other_mort>
+</group>
+
+<group>
+<group_name>Herring</group_name><group_seq>10</group_seq><tl>3.3</tl><biomass>8.107</biomass><ee>0.9542359</ee><pb>0.67</pb><qb>18</qb><other_mort>0.03066194</other_mort>
+</group>
+
+<group>
+<group_name>Inf. zoobenthos</group_name><group_seq>4</group_seq><tl>2.30303</tl><biomass>225</biomass><ee>0.6021542</ee><pb>0.6</pb><qb>23</qb><other_mort>0.2387075</other_mort>
+</group>
+
+<group>
+<group_name>Intertidal inv.</group_name><group_seq>5</group_seq><tl>2.511111</tl><biomass>6.24</biomass><ee>0.6662427</ee><pb>2</pb><qb>10</qb><other_mort>0.6675147</other_mort>
+</group>
+
+<group>
+<group_name>Macroalgae</group_name><group_seq>2</group_seq><tl>1</tl><biomass>400</biomass><ee>0.001472344</ee><pb>4.4</pb><qb>0</qb><other_mort>4.393522</other_mort>
+</group>
+
+<group>
+<group_name>Macrozooplankton</group_name><group_seq>6</group_seq><tl>2.75</tl><biomass>92</biomass><ee>0.9545958</ee><pb>1.35</pb><qb>10.5</qb><other_mort>0.06129567</other_mort>
+</group>
+
+<group>
+<group_name>Mesozooplankton</group_name><group_seq>3</group_seq><tl>2</tl><biomass>276</biomass><ee>0.9499308</ee><pb>9.3</pb><qb>30.99</qb><other_mort>0.4656437</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>1</group_seq><tl>1</tl><biomass>41.51137</biomass><ee>0.9</ee><pb>190</pb><qb>0</qb><other_mort>19</other_mort>
+</group>
+
+<group>
+<group_name>Pinnipeds</group_name><group_seq>18</group_seq><tl>4.549033</tl><biomass>0.3</biomass><ee>0.1866667</ee><pb>0.06</pb><qb>29.1</qb><other_mort>0.0488</other_mort>
+</group>
+
+<group>
+<group_name>Res. mammals</group_name><group_seq>17</group_seq><tl>4.413445</tl><biomass>0.095</biomass><ee>0.4421053</ee><pb>0.02</pb><qb>12.7</qb><other_mort>0.01115789</other_mort>
+</group>
+
+<group>
+<group_name>Salmon</group_name><group_seq>15</group_seq><tl>4.179128</tl><biomass>2.127387</biomass><ee>0.95</ee><pb>0.8</pb><qb>1</qb><other_mort>0.04000001</other_mort>
+</group>
+
+<group>
+<group_name>Sea otters</group_name><group_seq>12</group_seq><tl>3.30303</tl><biomass>0.017</biomass><ee>0.09995857</ee><pb>0.71</pb><qb>92</qb><other_mort>0.6390294</other_mort>
+</group>
+
+<group>
+<group_name>Small pelagics</group_name><group_seq>11</group_seq><tl>3.254856</tl><biomass>8.961789</biomass><ee>0.95</ee><pb>2</pb><qb>18</qb><other_mort>0.1</other_mort>
+</group>
+
+<group>
+<group_name>Trans. mammals</group_name><group_seq>16</group_seq><tl>3.98819</tl><biomass>0.28</biomass><ee>0</ee><pb>0.02</pb><qb>3</qb><other_mort>0.02</other_mort>
+</group>
+
+<group>
+<group_name>Wild salmon fry</group_name><group_seq>8</group_seq><tl>3.1875</tl><biomass>0.014</biomass><ee>0.7799608</ee><pb>18.25</pb><qb>40</qb><other_mort>4.015716</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

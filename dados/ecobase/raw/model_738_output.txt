@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>738</model_number><model_name>Azores</model_name><country>Portugal</country><area>954563.063</area><geographic_extent>BOX(-35.6540155369852 32.5202877175989,-20.5799123322429 43.1129007803908)</geographic_extent><ecosystem_type>Open ocean</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>Azores EEZ area ecosystem model 2013</description><num_group>45</num_group><num_digits>3</num_digits><model_year>1997</model_year><model_period>1</model_period><author>Telmo Alexandre Fernandes Morato Gomes</author><contact>t.morato@gmail.com</contact><url>http://journal.frontiersin.org/article/10.3389/fmars.2016.00245/full</url><doi>https://doi.org/10.3389/fmars.2016.00245</doi><temperature_mean>16</temperature_mean><temperature_min>3</temperature_min><temperature_max>24</temperature_max><depth_mean>1000</depth_mean><depth_min>0</depth_min><depth_max>5000</depth_max><reference>Morato et al., 2016</reference><is_fitted>false</is_fitted><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>false</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>true</environment_variability><ecosyst_functioning>true</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Algae</group_name><group_seq>2</group_seq><tl>1</tl><biomass>0.9072068</biomass><ee>0.01601173</ee><pb>4.34</pb><qb>0</qb><other_mort>4.270509</other_mort>
+</group>
+
+<group>
+<group_name>Bahtydemersal L</group_name><group_seq>24</group_seq><tl>4.390558</tl><biomass>0.000728799</biomass><ee>0.95</ee><pb>0.3526</pb><qb>3.526</qb><other_mort>0.01763001</other_mort>
+</group>
+
+<group>
+<group_name>Baleen whales</group_name><group_seq>43</group_seq><tl>3.493142</tl><biomass>0.0208</biomass><ee>0.4607827</ee><pb>0.06</pb><qb>5.56</qb><other_mort>0.03235304</other_mort>
+</group>
+
+<group>
+<group_name>Bathydemersal M</group_name><group_seq>23</group_seq><tl>3.827352</tl><biomass>0.004234271</biomass><ee>0.95</ee><pb>0.331</pb><qb>3.31</qb><other_mort>0.01655</other_mort>
+</group>
+
+<group>
+<group_name>Bathydemersal S</group_name><group_seq>22</group_seq><tl>3.290049</tl><biomass>0.9845141</biomass><ee>0.9499999</ee><pb>0.495</pb><qb>4.95</qb><other_mort>0.02475003</other_mort>
+</group>
+
+<group>
+<group_name>Bathypelagic</group_name><group_seq>18</group_seq><tl>3.895202</tl><biomass>0.676918</biomass><ee>0.95</ee><pb>0.437</pb><qb>4.896</qb><other_mort>0.02185</other_mort>
+</group>
+
+<group>
+<group_name>Benthic filter feeders</group_name><group_seq>8</group_seq><tl>2.05</tl><biomass>2.211518</biomass><ee>0.9499999</ee><pb>0.8</pb><qb>9</qb><other_mort>0.04000011</other_mort>
+</group>
+
+<group>
+<group_name>Benthic worms</group_name><group_seq>9</group_seq><tl>2.2</tl><biomass>1.181525</biomass><ee>0.9499999</ee><pb>2.28</pb><qb>11.4</qb><other_mort>0.1140002</other_mort>
+</group>
+
+<group>
+<group_name>Beryx decadactylus</group_name><group_seq>32</group_seq><tl>3.73179</tl><biomass>0.002860305</biomass><ee>0.95</ee><pb>0.262</pb><qb>2.743</qb><other_mort>0.0131</other_mort>
+</group>
+
+<group>
+<group_name>Beryx splendens</group_name><group_seq>31</group_seq><tl>3.745474</tl><biomass>0.002558345</biomass><ee>0.95</ee><pb>0.395</pb><qb>3.575</qb><other_mort>0.01975</other_mort>
+</group>
+
+<group>
+<group_name>Cephalopods</group_name><group_seq>6</group_seq><tl>3.723713</tl><biomass>0.3247279</biomass><ee>0.9499996</ee><pb>3.28</pb><qb>12.29</qb><other_mort>0.1640012</other_mort>
+</group>
+
+<group>
+<group_name>Conger conger</group_name><group_seq>26</group_seq><tl>4.613678</tl><biomass>0.00721531</biomass><ee>0.9499999</ee><pb>0.134</pb><qb>2.985</qb><other_mort>0.006700018</other_mort>
+</group>
+
+<group>
+<group_name>Crabs</group_name><group_seq>7</group_seq><tl>2.261602</tl><biomass>2.03179</biomass><ee>0.9500002</ee><pb>1.6</pb><qb>10</qb><other_mort>0.07999974</other_mort>
+</group>
+
+<group>
+<group_name>Demersal L</group_name><group_seq>21</group_seq><tl>4.317504</tl><biomass>0.005001885</biomass><ee>0.95</ee><pb>0.461</pb><qb>3.818</qb><other_mort>0.02304998</other_mort>
+</group>
+
+<group>
+<group_name>Demersal M</group_name><group_seq>20</group_seq><tl>3.831119</tl><biomass>0.02038649</biomass><ee>0.9499999</ee><pb>0.9326</pb><qb>4.663</qb><other_mort>0.04663012</other_mort>
+</group>
+
+<group>
+<group_name>Demersal S</group_name><group_seq>19</group_seq><tl>3.555289</tl><biomass>0.06718333</biomass><ee>0.9500002</ee><pb>2.2287</pb><qb>7.429</qb><other_mort>0.1114346</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>45</group_seq><tl>1</tl><biomass>1</biomass><ee>0.05377995</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-9461.254</other_mort>
+</group>
+
+<group>
+<group_name>Dolphins</group_name><group_seq>42</group_seq><tl>4.313039</tl><biomass>0.0019</biomass><ee>0.3825968</ee><pb>0.1</pb><qb>11.41</qb><other_mort>0.06174032</other_mort>
+</group>
+
+<group>
+<group_name>DW sharks</group_name><group_seq>37</group_seq><tl>4.533854</tl><biomass>0.003661806</biomass><ee>0.9499999</ee><pb>0.3566</pb><qb>3.566</qb><other_mort>0.01783005</other_mort>
+</group>
+
+<group>
+<group_name>H. dactylopterus</group_name><group_seq>25</group_seq><tl>4.091421</tl><biomass>0.02372152</biomass><ee>0.9500001</ee><pb>0.4566</pb><qb>4.566</qb><other_mort>0.02282995</other_mort>
+</group>
+
+<group>
+<group_name>Large Zooplankton</group_name><group_seq>4</group_seq><tl>2.578947</tl><biomass>3.50799</biomass><ee>0.9</ee><pb>4.78</pb><qb>15.5</qb><other_mort>0.4779998</other_mort>
+</group>
+
+<group>
+<group_name>Lepidopus caudatus</group_name><group_seq>35</group_seq><tl>4.322215</tl><biomass>0.04568135</biomass><ee>0.9500001</ee><pb>0.251</pb><qb>4.785</qb><other_mort>0.01254997</other_mort>
+</group>
+
+<group>
+<group_name>Mesopelagics</group_name><group_seq>17</group_seq><tl>3.349783</tl><biomass>0.9782622</biomass><ee>0.9500001</ee><pb>2.586</pb><qb>8.62</qb><other_mort>0.1292997</other_mort>
+</group>
+
+<group>
+<group_name>Mora moro</group_name><group_seq>34</group_seq><tl>4.267467</tl><biomass>0.001168937</biomass><ee>0.95</ee><pb>0.17</pb><qb>2.685176</qb><other_mort>0.008499992</other_mort>
+</group>
+
+<group>
+<group_name>Other benthos</group_name><group_seq>10</group_seq><tl>2.173737</tl><biomass>1.060406</biomass><ee>0.9500002</ee><pb>3</pb><qb>10</qb><other_mort>0.1499993</other_mort>
+</group>
+
+<group>
+<group_name>Pagellus bogaraveo</group_name><group_seq>33</group_seq><tl>4.038429</tl><biomass>0.0172572</biomass><ee>0.95</ee><pb>0.305</pb><qb>4.677</qb><other_mort>0.01524999</other_mort>
+</group>
+
+<group>
+<group_name>Pagrus pagrus</group_name><group_seq>30</group_seq><tl>3.394701</tl><biomass>0.001304881</biomass><ee>0.95</ee><pb>0.316</pb><qb>4.733</qb><other_mort>0.01579999</other_mort>
+</group>
+
+<group>
+<group_name>Pelagic L</group_name><group_seq>16</group_seq><tl>4.468569</tl><biomass>0.000923865</biomass><ee>0.95</ee><pb>0.727</pb><qb>2.496</qb><other_mort>0.03634996</other_mort>
+</group>
+
+<group>
+<group_name>Pelagic M</group_name><group_seq>15</group_seq><tl>3.85952</tl><biomass>0.1230501</biomass><ee>0.9499999</ee><pb>0.866</pb><qb>4.33</qb><other_mort>0.04330011</other_mort>
+</group>
+
+<group>
+<group_name>Pelagic S</group_name><group_seq>14</group_seq><tl>2.98674</tl><biomass>0.5172131</biomass><ee>0.9499999</ee><pb>2.8422</pb><qb>9.474</qb><other_mort>0.1421104</other_mort>
+</group>
+
+<group>
+<group_name>Pelagic sharks</group_name><group_seq>38</group_seq><tl>4.299002</tl><biomass>0.04932551</biomass><ee>0.95</ee><pb>0.2678</pb><qb>2.678</qb><other_mort>0.01338999</other_mort>
+</group>
+
+<group>
+<group_name>Phycis phycis</group_name><group_seq>29</group_seq><tl>4.076852</tl><biomass>0.005888023</biomass><ee>0.9500002</ee><pb>0.219</pb><qb>4.501</qb><other_mort>0.01094996</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>1</group_seq><tl>1</tl><biomass>2.9</biomass><ee>0.1205418</ee><pb>576.2858</pb><qb>0</qb><other_mort>506.8193</other_mort>
+</group>
+
+<group>
+<group_name>Pontinus kuhlii</group_name><group_seq>27</group_seq><tl>4.001593</tl><biomass>0.001004383</biomass><ee>0.95</ee><pb>0.25</pb><qb>3.615</qb><other_mort>0.0125</other_mort>
+</group>
+
+<group>
+<group_name>Raja clavata</group_name><group_seq>28</group_seq><tl>4.245266</tl><biomass>0.0009787475</biomass><ee>0.9499999</ee><pb>0.286</pb><qb>4.104</qb><other_mort>0.01430002</other_mort>
+</group>
+
+<group>
+<group_name>Rays and other sharks</group_name><group_seq>36</group_seq><tl>4.157196</tl><biomass>0.002876075</biomass><ee>0.9499999</ee><pb>0.3126</pb><qb>3.126</qb><other_mort>0.01563004</other_mort>
+</group>
+
+<group>
+<group_name>Seabirds</group_name><group_seq>41</group_seq><tl>4.154614</tl><biomass>0.0001</biomass><ee>0.2300227</ee><pb>0.25</pb><qb>84.39</qb><other_mort>0.1924943</other_mort>
+</group>
+
+<group>
+<group_name>Shallow water L</group_name><group_seq>13</group_seq><tl>3.570887</tl><biomass>0.002534316</biomass><ee>0.95</ee><pb>0.4423</pb><qb>4.423</qb><other_mort>0.02211501</other_mort>
+</group>
+
+<group>
+<group_name>Shallow water M</group_name><group_seq>12</group_seq><tl>3.277833</tl><biomass>0.01956572</biomass><ee>0.9500001</ee><pb>1.26</pb><qb>6.3</qb><other_mort>0.06299987</other_mort>
+</group>
+
+<group>
+<group_name>Shallow water S</group_name><group_seq>11</group_seq><tl>3.157662</tl><biomass>0.01657226</biomass><ee>0.9499999</ee><pb>2.4924</pb><qb>8.308</qb><other_mort>0.1246203</other_mort>
+</group>
+
+<group>
+<group_name>Shrimp</group_name><group_seq>5</group_seq><tl>2.769737</tl><biomass>2.297059</biomass><ee>0.9500001</ee><pb>1.45</pb><qb>9.667</qb><other_mort>0.07249985</other_mort>
+</group>
+
+<group>
+<group_name>Small Zooplankton</group_name><group_seq>3</group_seq><tl>2</tl><biomass>4.520091</biomass><ee>0.8999999</ee><pb>11.21</pb><qb>43.29</qb><other_mort>1.121002</other_mort>
+</group>
+
+<group>
+<group_name>Toothed whales</group_name><group_seq>44</group_seq><tl>4.636644</tl><biomass>0.056</biomass><ee>0.1356046</ee><pb>0.02</pb><qb>10.27</qb><other_mort>0.01728791</other_mort>
+</group>
+
+<group>
+<group_name>Tunas</group_name><group_seq>39</group_seq><tl>4.09221</tl><biomass>0.08856507</biomass><ee>0.95</ee><pb>0.364</pb><qb>3.027</qb><other_mort>0.01819998</other_mort>
+</group>
+
+<group>
+<group_name>Turtles</group_name><group_seq>40</group_seq><tl>3.628937</tl><biomass>0.04038977</biomass><ee>0.95</ee><pb>0.15</pb><qb>3.5</qb><other_mort>0.007499993</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

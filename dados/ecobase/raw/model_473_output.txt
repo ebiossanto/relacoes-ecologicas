@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>473</model_number><model_name>Calvi Bay</model_name><country>France</country><area>22</area><region>37</region><lme>26</lme><geographic_extent>BOX(8.69308 42.5339,8.821139 42.59964)</geographic_extent><ecosystem_type>bay/fjord</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 26/03/01 17:49:53</description><num_group>27</num_group><num_digits>3</num_digits><model_year>1998</model_year><model_period>1</model_period><author>Pinnegar, J.K.</author><contact>john.pinnegar@cefas.co.uk</contact><url>http://www.sciencedirect.com/science/article/pii/S0304380003003727</url><temperature_min>13</temperature_min><temperature_max>26</temperature_max><reference>Pinnegar J.K.,Polunin N.V.C.(2004). Predicting indirect effects of fishing in Mediterranean rocky littoral communities using a dynamic simulation model Ecological Modelling. pp 249-267</reference><is_fitted>false</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Amphipods</group_name><group_seq>22</group_seq><tl>2.081227</tl><biomass>21.40137</biomass><ee>0.9500001</ee><pb>9</pb><qb>21.744</qb><other_mort>0.449999</other_mort>
+</group>
+
+<group>
+<group_name>Blennies</group_name><group_seq>10</group_seq><tl>2.805149</tl><biomass>0.6173874</biomass><ee>0.9499999</ee><pb>0.605</pb><qb>13.171</qb><other_mort>0.03025004</other_mort>
+</group>
+
+<group>
+<group_name>Cephalopods</group_name><group_seq>1</group_seq><tl>3.549302</tl><biomass>6.678</biomass><ee>0.9459264</ee><pb>0.891</pb><qb>5.176</qb><other_mort>0.0481796</other_mort>
+</group>
+
+<group>
+<group_name>Decapods</group_name><group_seq>23</group_seq><tl>2.947457</tl><biomass>24.63</biomass><ee>0.6291854</ee><pb>4.7225</pb><qb>18.89</qb><other_mort>1.751172</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>27</group_seq><tl>1</tl><biomass>230.85</biomass><ee>0.9647834</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-352.1305</other_mort>
+</group>
+
+<group>
+<group_name>D. puntazzo</group_name><group_seq>8</group_seq><tl>3.05776</tl><biomass>0.64</biomass><ee>0.06431847</ee><pb>0.475</pb><qb>5.761</qb><other_mort>0.4444487</other_mort>
+</group>
+
+<group>
+<group_name>Echinoderms</group_name><group_seq>20</group_seq><tl>2.068856</tl><biomass>64.426</biomass><ee>0.7786621</ee><pb>0.693</pb><qb>2.772</qb><other_mort>0.1533872</other_mort>
+</group>
+
+<group>
+<group_name>Gastropods</group_name><group_seq>25</group_seq><tl>2.376948</tl><biomass>76.38921</biomass><ee>0.9499999</ee><pb>1.913</pb><qb>10.71</qb><other_mort>0.09565014</other_mort>
+</group>
+
+<group>
+<group_name>Herb. Fish</group_name><group_seq>11</group_seq><tl>2.053972</tl><biomass>4.74</biomass><ee>0.03951597</ee><pb>0.78</pb><qb>12.025</qb><other_mort>0.7491775</other_mort>
+</group>
+
+<group>
+<group_name>Inv. Feeders 1</group_name><group_seq>5</group_seq><tl>3.218238</tl><biomass>12.38527</biomass><ee>0.95</ee><pb>0.514</pb><qb>6.251</qb><other_mort>0.02570001</other_mort>
+</group>
+
+<group>
+<group_name>Inv. Feeders 2</group_name><group_seq>6</group_seq><tl>3.221471</tl><biomass>2.9</biomass><ee>0.1005768</ee><pb>0.391</pb><qb>5.366</qb><other_mort>0.3516745</other_mort>
+</group>
+
+<group>
+<group_name>Inv. Feeders 3</group_name><group_seq>7</group_seq><tl>3.487448</tl><biomass>7.472</biomass><ee>0.3117127</ee><pb>0.756</pb><qb>7.149</qb><other_mort>0.5203452</other_mort>
+</group>
+
+<group>
+<group_name>Inv. Feeders 4</group_name><group_seq>9</group_seq><tl>2.891517</tl><biomass>0.036</biomass><ee>0.9877219</ee><pb>1.828</pb><qb>7.377</qb><other_mort>0.02244433</other_mort>
+</group>
+
+<group>
+<group_name>Macroalgae</group_name><group_seq>26</group_seq><tl>1</tl><biomass>970.7448</biomass><ee>0.95</ee><pb>1.573</pb><qb>0</qb><other_mort>0.07864992</other_mort>
+</group>
+
+<group>
+<group_name>Macro-Plankton</group_name><group_seq>16</group_seq><tl>3.340327</tl><biomass>0.745</biomass><ee>0.675846</ee><pb>25</pb><qb>70</qb><other_mort>8.10385</other_mort>
+</group>
+
+<group>
+<group_name>M-carnivores</group_name><group_seq>4</group_seq><tl>4.074933</tl><biomass>2.312</biomass><ee>0.3846957</ee><pb>0.762</pb><qb>5.735</qb><other_mort>0.4688619</other_mort>
+</group>
+
+<group>
+<group_name>Mugil spp.</group_name><group_seq>13</group_seq><tl>2.491865</tl><biomass>0.153</biomass><ee>0.9921233</ee><pb>0.624</pb><qb>8.587</qb><other_mort>0.004915057</other_mort>
+</group>
+
+<group>
+<group_name>Ot. Crustacea</group_name><group_seq>21</group_seq><tl>2.051014</tl><biomass>10.002</biomass><ee>0.833849</ee><pb>20.21</pb><qb>92.595</qb><other_mort>3.357911</other_mort>
+</group>
+
+<group>
+<group_name>Pel. Bacteria</group_name><group_seq>14</group_seq><tl>2</tl><biomass>0.8756016</biomass><ee>0.95</ee><pb>284.8</pb><qb>1898.73</qb><other_mort>14.24</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>18</group_seq><tl>1</tl><biomass>5.374933</biomass><ee>0.95</ee><pb>112.65</pb><qb>0</qb><other_mort>5.632502</other_mort>
+</group>
+
+<group>
+<group_name>Piscivores</group_name><group_seq>3</group_seq><tl>4.247642</tl><biomass>1.922</biomass><ee>0.3789777</ee><pb>0.729</pb><qb>4.887</qb><other_mort>0.4527253</other_mort>
+</group>
+
+<group>
+<group_name>Plankt. Fish</group_name><group_seq>12</group_seq><tl>3.54182</tl><biomass>15.401</biomass><ee>0.1691417</ee><pb>0.937</pb><qb>10.284</qb><other_mort>0.7785142</other_mort>
+</group>
+
+<group>
+<group_name>Polychaetes</group_name><group_seq>24</group_seq><tl>2.359165</tl><biomass>62.339</biomass><ee>0.9244769</ee><pb>3.36</pb><qb>19.26</qb><other_mort>0.2537577</other_mort>
+</group>
+
+<group>
+<group_name>Protozoa</group_name><group_seq>17</group_seq><tl>2.368421</tl><biomass>1.427665</biomass><ee>0.9900001</ee><pb>150</pb><qb>300</qb><other_mort>1.49999</other_mort>
+</group>
+
+<group>
+<group_name>Sea Birds</group_name><group_seq>2</group_seq><tl>4.241663</tl><biomass>0.009</biomass><ee>0</ee><pb>5.4</pb><qb>80</qb><other_mort>5.4</other_mort>
+</group>
+
+<group>
+<group_name>Susp. Feeders</group_name><group_seq>19</group_seq><tl>2.465778</tl><biomass>70</biomass><ee>0.7102973</ee><pb>2.5</pb><qb>10</qb><other_mort>0.7242566</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton</group_name><group_seq>15</group_seq><tl>2.471389</tl><biomass>3.262908</biomass><ee>0.9499999</ee><pb>50</pb><qb>170</qb><other_mort>2.500004</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>608</model_number><model_name>Central Baltic Sea</model_name><country>Not affiliated</country><area>240000</area><region>27</region><lme>23</lme><geographic_extent>BOX(13.0000000197708 53.0000000065027,29.043941120919396 60.68000027097009)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 4/18/2011 11:07:00 AM</description><num_group>22</num_group><num_digits>3</num_digits><model_year>1974</model_year><model_period>0</model_period><author>Tomczak et al. 2012</author><contact>maciej.tomczak@su.se
+</contact><url>http://www.sciencedirect.com/science/article/pii/S0304380011006028</url><temperature_mean>8</temperature_mean><depth_mean>55</depth_mean><depth_min>20</depth_min><depth_max>459</depth_max><reference>Tomczak M.T.,Niiranen S.,Hjerne O.,Blenckner T.(2012). Ecosystem flow dynamics in the Baltic Proper—Using a multi-trophic dataset as a basis for food–web modelling Ecological Modelling. pp 123-147</reference><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Acartia sp</group_name><group_seq>6</group_seq><tl>2.2</tl><biomass>1.35</biomass><ee>0.3548731</ee><pb>25</pb><qb>83</qb><other_mort>16.12817</other_mort>
+</group>
+
+<group>
+<group_name>Ad. Cod</group_name><group_seq>19</group_seq><tl>4.073453</tl><biomass>0.4900004</biomass><ee>0.828726</ee><pb>0.92</pb><qb>3.499998</qb><other_mort>0.1575721</other_mort>
+</group>
+
+<group>
+<group_name>Ad. Herring</group_name><group_seq>15</group_seq><tl>3.349454</tl><biomass>5.619421</biomass><ee>0.6658361</ee><pb>0.416</pb><qb>2.000001</qb><other_mort>0.1390122</other_mort>
+</group>
+
+<group>
+<group_name>Ad. Sprat</group_name><group_seq>13</group_seq><tl>3.232119</tl><biomass>4.213161</biomass><ee>0.7637836</ee><pb>0.6</pb><qb>4.75</qb><other_mort>0.1417299</other_mort>
+</group>
+
+<group>
+<group_name>Cod 0 / Cod 1</group_name><group_seq>17</group_seq><tl>3.376983</tl><biomass>0.2700938</biomass><ee>0.8572822</ee><pb>0.9</pb><qb>11.20516</qb><other_mort>0.128446</other_mort>
+</group>
+
+<group>
+<group_name>Cod 2 / Cod 3</group_name><group_seq>18</group_seq><tl>3.854481</tl><biomass>1.019499</biomass><ee>0.4372948</ee><pb>0.62</pb><qb>5.336923</qb><other_mort>0.3488773</other_mort>
+</group>
+
+<group>
+<group_name>Cod larvae</group_name><group_seq>16</group_seq><tl>3.28</tl><biomass>0.001605562</biomass><ee>0.9588072</ee><pb>13</pb><qb>74.70763</qb><other_mort>0.5355068</other_mort>
+</group>
+
+<group>
+<group_name>Cyanobacteria</group_name><group_seq>1</group_seq><tl>1</tl><biomass>3.4</biomass><ee>0.07401931</ee><pb>160</pb><qb>0</qb><other_mort>148.1569</other_mort>
+</group>
+
+<group>
+<group_name>Detritus-sediment</group_name><group_seq>22</group_seq><tl>1</tl><biomass>4651.17</biomass><ee>0.8782173</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-1217.705</other_mort>
+</group>
+
+<group>
+<group_name>Detritus-water column</group_name><group_seq>21</group_seq><tl>1</tl><biomass>3255.81</biomass><ee>0.6537597</ee><pb>0.9308605</pb><qb>0.7205</qb><other_mort>0.3223015</other_mort>
+</group>
+
+<group>
+<group_name>Herring 0 / Herring 1 / Herring</group_name><group_seq>14</group_seq><tl>3.321479</tl><biomass>3.974136</biomass><ee>0.2969002</ee><pb>1.9455</pb><qb>4.849757</qb><other_mort>1.367881</other_mort>
+</group>
+
+<group>
+<group_name>macrozoobenthos</group_name><group_seq>11</group_seq><tl>2.097938</tl><biomass>27.3</biomass><ee>0.250419</ee><pb>1.92</pb><qb>11.1</qb><other_mort>1.439196</other_mort>
+</group>
+
+<group>
+<group_name>meiozoobenthos</group_name><group_seq>10</group_seq><tl>2</tl><biomass>4.8</biomass><ee>0.6650779</ee><pb>6.17</pb><qb>31.16667</qb><other_mort>2.066469</other_mort>
+</group>
+
+<group>
+<group_name>microzooplankton</group_name><group_seq>4</group_seq><tl>2</tl><biomass>3.1</biomass><ee>0.4970939</ee><pb>110</pb><qb>275</qb><other_mort>55.31968</other_mort>
+</group>
+
+<group>
+<group_name>Mysids</group_name><group_seq>9</group_seq><tl>2.538889</tl><biomass>2.035218</biomass><ee>0.75</ee><pb>7.3</pb><qb>15</qb><other_mort>1.825</other_mort>
+</group>
+
+<group>
+<group_name>other mesozooplankton</group_name><group_seq>8</group_seq><tl>2.2</tl><biomass>4</biomass><ee>0.07658757</ee><pb>30</pb><qb>100</qb><other_mort>27.70237</other_mort>
+</group>
+
+<group>
+<group_name>other phytoplankton</group_name><group_seq>3</group_seq><tl>1</tl><biomass>4.5</biomass><ee>0.9922333</ee><pb>135</pb><qb>0</qb><other_mort>1.0485</other_mort>
+</group>
+
+<group>
+<group_name>Pseudocalanus sp.</group_name><group_seq>7</group_seq><tl>2.3</tl><biomass>4.39</biomass><ee>0.5064299</ee><pb>8</pb><qb>27</qb><other_mort>3.948561</other_mort>
+</group>
+
+<group>
+<group_name>Seals</group_name><group_seq>20</group_seq><tl>4.584839</tl><biomass>0.0006</biomass><ee>0</ee><pb>0.1</pb><qb>12.77</qb><other_mort>0.1</other_mort>
+</group>
+
+<group>
+<group_name>Sprat 0 / Sprat 1</group_name><group_seq>12</group_seq><tl>3.220081</tl><biomass>0.9224485</biomass><ee>0.6070927</ee><pb>1.98</pb><qb>10.99217</qb><other_mort>0.7779564</other_mort>
+</group>
+
+<group>
+<group_name>spring phytoplankton</group_name><group_seq>2</group_seq><tl>1</tl><biomass>2.8</biomass><ee>0.5157776</ee><pb>117</pb><qb>0</qb><other_mort>56.65401</other_mort>
+</group>
+
+<group>
+<group_name>Temora sp</group_name><group_seq>5</group_seq><tl>2.2</tl><biomass>1.9</biomass><ee>0.4625805</ee><pb>26</pb><qb>83</qb><other_mort>13.97291</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

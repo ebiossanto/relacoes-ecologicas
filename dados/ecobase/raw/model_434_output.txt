@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>434</model_number><model_name>Black Sea</model_name><country>Not affiliated</country><area>1</area><geographic_extent>BOX(27.250671382455 40.6509695827695,41.9668866909385 47.373429193582)</geographic_extent><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 27/03/2010 12:15:08; 27/03/2010 12:18:00; 27/03/2010 12:18:46</description><num_group>7</num_group><num_digits>3</num_digits><model_year>1980</model_year><model_period>1</model_period><author>Gucu, A.</author><contact>gucu@ims.metu.edu.tr</contact><url>http://www.sciencedirect.com/science/article/pii/S0272771400906577</url><reference>Gucu A.C.(2002). Can Overfishing be Responsible for the Successful Establishment of Mnemiopsis leidyi in the Black Sea? Estuarine, Coastal and Shelf Science. pp 439-451</reference><is_fitted>false</is_fitted><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>false</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Demersals</group_name><group_seq>3</group_seq><tl>3.111111</tl><biomass>0.351</biomass><ee>0.7594734</ee><pb>2.1</pb><qb>12</qb><other_mort>0.5051057</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>7</group_seq><tl>1</tl><biomass>200</biomass><ee>0.5921581</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-4078.011</other_mort>
+</group>
+
+<group>
+<group_name>Gelatinous organisms</group_name><group_seq>4</group_seq><tl>2.5</tl><biomass>952</biomass><ee>0</ee><pb>10</pb><qb>39.2</qb><other_mort>10</other_mort>
+</group>
+
+<group>
+<group_name>Large pelagics</group_name><group_seq>1</group_seq><tl>4.018518</tl><biomass>0.05816993</biomass><ee>0.9</ee><pb>1.7</pb><qb>8.7</qb><other_mort>0.17</other_mort>
+</group>
+
+<group>
+<group_name>Mesozooplankton</group_name><group_seq>5</group_seq><tl>2</tl><biomass>648.2976</biomass><ee>0.9</ee><pb>32</pb><qb>137</qb><other_mort>3.200001</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>6</group_seq><tl>1</tl><biomass>340</biomass><ee>0.4316735</ee><pb>328</pb><qb>0</qb><other_mort>186.4111</other_mort>
+</group>
+
+<group>
+<group_name>Small pelagic fish</group_name><group_seq>2</group_seq><tl>3</tl><biomass>1.214163</biomass><ee>0.9</ee><pb>3</pb><qb>9</qb><other_mort>0.3000001</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

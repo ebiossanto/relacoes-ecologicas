@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>728</model_number><model_name>Barnegat Bay</model_name><country>United States</country><area>279</area><geographic_extent>BOX(-74.34 39.5,-74.09 40.06)</geographic_extent><ecosystem_type>Estuary</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>This model uses diet data from 1979 Manahawkin study for fish diets.  Barnegat Bay specific biomass are included where found, otherwise biomass is calculated by the program using EEs taken from other models.  Commercial and recreational landings are for 1981. ***Landings are species specific rather than fleet specific**** OCNGS removals are based on impingement and entrainment.  See Vasslides et al 2016 for sources for all input parameters/</description><num_group>27</num_group><num_digits>3</num_digits><model_year>1981</model_year><model_period>1</model_period><author>Jim Vasslides</author><contact>jvasslides@ocean.edu</contact><doi>https://doi.org/10.1007/s12237-016-0151-8</doi><temperature_mean>0</temperature_mean><temperature_min>0</temperature_min><temperature_max>0</temperature_max><depth_mean>1.5</depth_mean><depth_min>0</depth_min><depth_max>0</depth_max><reference>Vasslides, J.M., Townsend, H., Belton, T., Jensen, O.P., 2016. Modeling the effects of a power plant</reference><comments_objectives>The effects of power generation stations on aquatic habitats</comments_objectives><is_fitted>true</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>false</whole_food_web><fisheries>false</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>true</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>true</other_impact_assessment><comments_objectives>The effects of power generation stations on aquatic habitats</comments_objectives><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Amphipods</group_name><group_seq>16</group_seq><tl>2</tl><biomass>3.323004</biomass><ee>0.9</ee><pb>3.8</pb><qb>19</qb><other_mort>0.3800001</other_mort>
+</group>
+
+<group>
+<group_name>Atlantic Croaker</group_name><group_seq>9</group_seq><tl>3.225633</tl><biomass>0.1797899</biomass><ee>0.9</ee><pb>0.916</pb><qb>4.2</qb><other_mort>0.09160002</other_mort>
+</group>
+
+<group>
+<group_name>Atlantic Menhaden</group_name><group_seq>11</group_seq><tl>2.779727</tl><biomass>12.42741</biomass><ee>0.9499999</ee><pb>0.5</pb><qb>31.42</qb><other_mort>0.02500004</other_mort>
+</group>
+
+<group>
+<group_name>Atlantic silversides</group_name><group_seq>8</group_seq><tl>3.159084</tl><biomass>4.461261</biomass><ee>0.95</ee><pb>0.8</pb><qb>4</qb><other_mort>0.04000001</other_mort>
+</group>
+
+<group>
+<group_name>Bay anchovy</group_name><group_seq>14</group_seq><tl>3.41504</tl><biomass>4.86</biomass><ee>0.8390257</ee><pb>3</pb><qb>9.7</qb><other_mort>0.482923</other_mort>
+</group>
+
+<group>
+<group_name>Benthic algae</group_name><group_seq>24</group_seq><tl>1</tl><biomass>3.532623</biomass><ee>0.8999999</ee><pb>80</pb><qb>0</qb><other_mort>8.000007</other_mort>
+</group>
+
+<group>
+<group_name>Benthic infauna/epifauna</group_name><group_seq>15</group_seq><tl>2.102041</tl><biomass>77.42549</biomass><ee>0.8999999</ee><pb>2</pb><qb>10</qb><other_mort>0.2000002</other_mort>
+</group>
+
+<group>
+<group_name>Blue crabs</group_name><group_seq>17</group_seq><tl>2.938192</tl><biomass>6.256972</biomass><ee>0.95</ee><pb>1.21</pb><qb>4</qb><other_mort>0.06050001</other_mort>
+</group>
+
+<group>
+<group_name>Bluefish</group_name><group_seq>6</group_seq><tl>3.855807</tl><biomass>2.732983</biomass><ee>0.95</ee><pb>0.52</pb><qb>3.1</qb><other_mort>0.02600001</other_mort>
+</group>
+
+<group>
+<group_name>Copepods</group_name><group_seq>20</group_seq><tl>2.72</tl><biomass>12.4849</biomass><ee>0.9499999</ee><pb>25</pb><qb>83.33333</qb><other_mort>1.250002</other_mort>
+</group>
+
+<group>
+<group_name>Ctenophores</group_name><group_seq>23</group_seq><tl>3.47952</tl><biomass>5.29</biomass><ee>0.04227053</ee><pb>16.2</pb><qb>35</qb><other_mort>15.51522</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>27</group_seq><tl>1</tl><biomass>1</biomass><ee>0.1317724</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-8681.407</other_mort>
+</group>
+
+<group>
+<group_name>Hard clams</group_name><group_seq>18</group_seq><tl>2</tl><biomass>26.18</biomass><ee>0.6292655</ee><pb>0.5</pb><qb>5.1</qb><other_mort>0.1853673</other_mort>
+</group>
+
+<group>
+<group_name>Microzooplankton</group_name><group_seq>21</group_seq><tl>2</tl><biomass>6.694112</biomass><ee>0.95</ee><pb>140</pb><qb>350</qb><other_mort>7.000002</other_mort>
+</group>
+
+<group>
+<group_name>Mummichog</group_name><group_seq>13</group_seq><tl>2.78333</tl><biomass>3.464921</biomass><ee>0.95</ee><pb>1.2</pb><qb>3.65</qb><other_mort>0.06000002</other_mort>
+</group>
+
+<group>
+<group_name>Non-piscivorous seabirds</group_name><group_seq>2</group_seq><tl>2.739208</tl><biomass>0.121</biomass><ee>0</ee><pb>0.511</pb><qb>120</qb><other_mort>0.511</other_mort>
+</group>
+
+<group>
+<group_name>Oyster</group_name><group_seq>19</group_seq><tl>2</tl><biomass>0.001</biomass><ee>0</ee><pb>0.63</pb><qb>2</qb><other_mort>0.63</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplantkon</group_name><group_seq>25</group_seq><tl>1</tl><biomass>21.27254</biomass><ee>0.95</ee><pb>160</pb><qb>0</qb><other_mort>8.000002</other_mort>
+</group>
+
+<group>
+<group_name>Piscivorous seabirds</group_name><group_seq>1</group_seq><tl>4.217512</tl><biomass>0.25</biomass><ee>0</ee><pb>0.163</pb><qb>120</qb><other_mort>0.163</other_mort>
+</group>
+
+<group>
+<group_name>River herring</group_name><group_seq>12</group_seq><tl>3.394388</tl><biomass>1.180491</biomass><ee>0.95</ee><pb>0.75</pb><qb>8.4</qb><other_mort>0.03750001</other_mort>
+</group>
+
+<group>
+<group_name>SAV</group_name><group_seq>26</group_seq><tl>1</tl><biomass>5.82</biomass><ee>0.3168661</ee><pb>5.11</pb><qb>0</qb><other_mort>3.490814</other_mort>
+</group>
+
+<group>
+<group_name>Sea nettles</group_name><group_seq>22</group_seq><tl>4.15628</tl><biomass>0.345</biomass><ee>0</ee><pb>13</pb><qb>20</qb><other_mort>13</other_mort>
+</group>
+
+<group>
+<group_name>Spot</group_name><group_seq>10</group_seq><tl>3.177539</tl><biomass>0.5610008</biomass><ee>0.9</ee><pb>0.9</pb><qb>6.2</qb><other_mort>0.08999997</other_mort>
+</group>
+
+<group>
+<group_name>Striped bass</group_name><group_seq>4</group_seq><tl>4.191588</tl><biomass>1.383361</biomass><ee>0.9</ee><pb>0.4</pb><qb>2.4</qb><other_mort>0.04000001</other_mort>
+</group>
+
+<group>
+<group_name>Summer flounder</group_name><group_seq>5</group_seq><tl>3.955335</tl><biomass>2.300436</biomass><ee>0.95</ee><pb>0.52</pb><qb>2.6</qb><other_mort>0.02600001</other_mort>
+</group>
+
+<group>
+<group_name>Weakfish</group_name><group_seq>3</group_seq><tl>3.898003</tl><biomass>3.969288</biomass><ee>0.95</ee><pb>0.26</pb><qb>3</qb><other_mort>0.013</other_mort>
+</group>
+
+<group>
+<group_name>Winter flounder</group_name><group_seq>7</group_seq><tl>3.092062</tl><biomass>4.66109</biomass><ee>0.95</ee><pb>0.52</pb><qb>3.4</qb><other_mort>0.02599997</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>568</model_number><model_name>Barra Del Chuy</model_name><country>Uruguay</country><area>7</area><region>41</region><lme>14</lme><geographic_extent>BOX(-53.41745973573796 -33.78998487981771,-53.36086383079704 -33.74319832781867)</geographic_extent><ecosystem_type>beach</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 06/07/2009 03:18:13 p.m.; 06/07/2009 03:26:59 p.m.; 06/07/2009 04:53:41 p.m.</description><num_group>20</num_group><num_digits>3</num_digits><model_year>1992</model_year><model_period>15</model_period><author>Lercari, D.</author><contact>lercari@fcien.edu.uy</contact><url>http://www.sciencedirect.com/science/article/pii/S0304380010004229</url><temperature_mean>19</temperature_mean><temperature_min>13</temperature_min><temperature_max>26</temperature_max><depth_mean>0.5</depth_mean><depth_min>0</depth_min><depth_max>3</depth_max><reference>Lercari D.,Bergamino L.,Defeo O.(2010). Trophic models in sandy beaches with contrasting morphodynamics: comparing ecosystem structure and biomass flow Ecological Modelling. pp 2751-2759</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Atlantorchestoidea brasiliensis</group_name><group_seq>8</group_seq><tl>0</tl><biomass>0.2388753</biomass><ee>-9999</ee><pb>2.32296</pb><qb>121.0274</qb><other_mort>23229.6</other_mort>
+</group>
+
+<group>
+<group_name>Birds</group_name><group_seq>1</group_seq><tl>0</tl><biomass>0.03798914</biomass><ee>-9999</ee><pb>0.2066796</pb><qb>97.50336</qb><other_mort>2066.795</other_mort>
+</group>
+
+<group>
+<group_name>Buccinanops duartei</group_name><group_seq>5</group_seq><tl>0</tl><biomass>0.8352828</biomass><ee>-9999</ee><pb>0.8121963</pb><qb>2.668496</qb><other_mort>8121.963</other_mort>
+</group>
+
+<group>
+<group_name>Carabide</group_name><group_seq>6</group_seq><tl>0</tl><biomass>0.00670696</biomass><ee>-9999</ee><pb>9.589039</pb><qb>225.0074</qb><other_mort>95890.39</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>20</group_seq><tl>0</tl><biomass>597</biomass><ee>0.06844477</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-9314.621</other_mort>
+</group>
+
+<group>
+<group_name>Donax hanleyanus</group_name><group_seq>17</group_seq><tl>0</tl><biomass>14.44357</biomass><ee>-9999</ee><pb>1.407515</pb><qb>7.169905</qb><other_mort>14075.15</other_mort>
+</group>
+
+<group>
+<group_name>Emerita brasiliensis</group_name><group_seq>16</group_seq><tl>0</tl><biomass>18.18204</biomass><ee>-9999</ee><pb>2.764535</pb><qb>15.5813</qb><other_mort>27645.35</other_mort>
+</group>
+
+<group>
+<group_name>Euzonus furciferus</group_name><group_seq>10</group_seq><tl>0</tl><biomass>0.1539286</biomass><ee>-9999</ee><pb>2.020486</pb><qb>77.01009</qb><other_mort>20204.86</other_mort>
+</group>
+
+<group>
+<group_name>Excirolana armata</group_name><group_seq>14</group_seq><tl>0</tl><biomass>0.5470098</biomass><ee>-9999</ee><pb>2.392909</pb><qb>183.9487</qb><other_mort>23929.09</other_mort>
+</group>
+
+<group>
+<group_name>Excirolana braziliensis</group_name><group_seq>13</group_seq><tl>0</tl><biomass>0.02806397</biomass><ee>-9999</ee><pb>0.9534342</pb><qb>172.0715</qb><other_mort>9534.343</other_mort>
+</group>
+
+<group>
+<group_name>Fishes</group_name><group_seq>2</group_seq><tl>0</tl><biomass>1.22096</biomass><ee>-9999</ee><pb>1.130643</pb><qb>5.058371</qb><other_mort>11306.43</other_mort>
+</group>
+
+<group>
+<group_name>Hemipodus olivieri</group_name><group_seq>11</group_seq><tl>0</tl><biomass>0.1783813</biomass><ee>-9999</ee><pb>4.037094</pb><qb>71.74828</qb><other_mort>40370.94</other_mort>
+</group>
+
+<group>
+<group_name>Macrochiridiotea giambiagiae</group_name><group_seq>9</group_seq><tl>0</tl><biomass>0.004264042</biomass><ee>-9999</ee><pb>9.240435</pb><qb>293.9275</qb><other_mort>92404.34</other_mort>
+</group>
+
+<group>
+<group_name>Mesodesma mactroides</group_name><group_seq>15</group_seq><tl>0</tl><biomass>3.730049</biomass><ee>-9999</ee><pb>2.802453</pb><qb>8.117287</qb><other_mort>28024.53</other_mort>
+</group>
+
+<group>
+<group_name>Olivancillaria vesica auricularia</group_name><group_seq>3</group_seq><tl>0</tl><biomass>5.075613</biomass><ee>-9999</ee><pb>0.5442894</pb><qb>1.274342</qb><other_mort>5442.894</other_mort>
+</group>
+
+<group>
+<group_name>Olivella formicacorsii</group_name><group_seq>4</group_seq><tl>0</tl><biomass>0.2046373</biomass><ee>-9999</ee><pb>1.896883</pb><qb>9.567156</qb><other_mort>18968.83</other_mort>
+</group>
+
+<group>
+<group_name>Phoxocephalopsis sp.</group_name><group_seq>7</group_seq><tl>0</tl><biomass>0.003363511</biomass><ee>-9999</ee><pb>9.903913</pb><qb>454.9475</qb><other_mort>99039.13</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>19</group_seq><tl>0</tl><biomass>43.35648</biomass><ee>-9999</ee><pb>462.1162</pb><qb>-9999</qb><other_mort>4621163</other_mort>
+</group>
+
+<group>
+<group_name>Scolelepis gaucha</group_name><group_seq>12</group_seq><tl>0</tl><biomass>0.005050597</biomass><ee>-9999</ee><pb>5.739995</pb><qb>108.5548</qb><other_mort>57399.95</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton</group_name><group_seq>18</group_seq><tl>0</tl><biomass>2.583103</biomass><ee>-9999</ee><pb>115.7514</pb><qb>353.3233</qb><other_mort>1157514</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

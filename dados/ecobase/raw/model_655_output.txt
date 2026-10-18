@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>655</model_number><model_name>Canada, Grand Banks of Newfoundland</model_name><country>Canada</country><area>367542</area><region>21</region><lme>9</lme><geographic_extent>BOX(-60.774192810058594 46,-42 55.33333206176758)</geographic_extent><ecosystem_type>open ocean</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>Alida Bundy This is the 1985-1987 2J3KLNO (3rd balance)  model re-parameterised for 2J3KL. Whales are reduced to 60% of the 2J3KLNO biomass.; 9/12/00 7:48:33 PM; 9/12/00 7:49:21 PM; 9/12/00 9:17:03 PM; 9/13/00 6:26:09 PM; 9/14/00 1:07:49 PM; 9/22/00 10:15:46 AM; 09-Apr-01 9:49:02; 21-Jun-01 16:28:38; 29-Jun-01 13:39:07; 02-04-10 15:27:14; 02-04-11 16:55:49; 02-05-07 16:55:28; 02-05-08 11:39:53; 7/2/02 8:46:01 PM; 7/3/02 10:37:31 AM; 6/22/2010 2:55:32 PM; 6/22/2010 2:59:37 PM</description><num_group>31</num_group><num_digits>3</num_digits><model_year>1985</model_year><model_period>3</model_period><author>Bundy, A.</author><contact>alida.bundy@dfo-mpo.gc.ca</contact><url>http://publications.oceans.ubc.ca/node/3816</url><depth_min>0</depth_min><depth_max>1000</depth_max><reference>Bundy A.(2002). Adaptation of a Newfoundland-Labrador Ecopath model for 1985-1987 in statistical area 2J3KLNO to the area 2J3KL Information supporting past and present ecosystem models of Northern British Columbia and the Newfoundland shelf. pp 13-21. In Pitcher T.,Vasconcellos M.,Heymans S.J.J.,Brignall C.,Haggan N.</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Aplaice&amp;gt;35cm</group_name><group_seq>9</group_seq><tl>3.669149</tl><biomass>0.883</biomass><ee>0.1458741</ee><pb>0.538</pb><qb>2</qb><other_mort>0.4595197</other_mort>
+</group>
+
+<group>
+<group_name>Aplaice&amp;lt;=35cm</group_name><group_seq>10</group_seq><tl>3.671784</tl><biomass>0.742</biomass><ee>0.3679333</ee><pb>0.625</pb><qb>3.736</qb><other_mort>0.3950417</other_mort>
+</group>
+
+<group>
+<group_name>Arctic cod</group_name><group_seq>18</group_seq><tl>3.408005</tl><biomass>4.031297</biomass><ee>0.9500001</ee><pb>0.395</pb><qb>2.633333</qb><other_mort>0.01974996</other_mort>
+</group>
+
+<group>
+<group_name>Capelin</group_name><group_seq>16</group_seq><tl>3.266746</tl><biomass>16.09664</biomass><ee>0.9499999</ee><pb>1.145</pb><qb>4.3</qb><other_mort>0.05725008</other_mort>
+</group>
+
+<group>
+<group_name>Cod &amp;gt; 35cm</group_name><group_seq>5</group_seq><tl>4.167813</tl><biomass>2.572434</biomass><ee>0.4820343</ee><pb>0.651</pb><qb>2.2</qb><other_mort>0.3371957</other_mort>
+</group>
+
+<group>
+<group_name>Cod &amp;lt;= 35 cm</group_name><group_seq>6</group_seq><tl>3.863275</tl><biomass>0.363</biomass><ee>0.9302716</ee><pb>1.185</pb><qb>6.09</qb><other_mort>0.08262812</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>31</group_seq><tl>1</tl><biomass>389</biomass><ee>0.3813606</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-6185.776</other_mort>
+</group>
+
+<group>
+<group_name>Echinoderms</group_name><group_seq>24</group_seq><tl>2</tl><biomass>70.6</biomass><ee>0.1090169</ee><pb>0.6</pb><qb>6.666667</qb><other_mort>0.5345899</other_mort>
+</group>
+
+<group>
+<group_name>Flounders</group_name><group_seq>11</group_seq><tl>3.048878</tl><biomass>0.4580293</biomass><ee>0.9500001</ee><pb>0.351</pb><qb>2.34</qb><other_mort>0.01754996</other_mort>
+</group>
+
+<group>
+<group_name>G.halibut&amp;gt;40cm</group_name><group_seq>7</group_seq><tl>4.523108</tl><biomass>0.469</biomass><ee>0.7726107</ee><pb>0.296</pb><qb>1.478</qb><other_mort>0.06730724</other_mort>
+</group>
+
+<group>
+<group_name>G.halibut&amp;lt;=40cm</group_name><group_seq>8</group_seq><tl>4.249532</tl><biomass>0.811</biomass><ee>0.9154084</ee><pb>0.972</pb><qb>4.743</qb><other_mort>0.08222307</other_mort>
+</group>
+
+<group>
+<group_name>Harp Seals</group_name><group_seq>2</group_seq><tl>4.402321</tl><biomass>0.24819</biomass><ee>0.04747272</ee><pb>0.102</pb><qb>17.412</qb><other_mort>0.09715778</other_mort>
+</group>
+
+<group>
+<group_name>Hooded Seals</group_name><group_seq>3</group_seq><tl>4.729763</tl><biomass>0.04574747</biomass><ee>0.04840935</ee><pb>0.109</pb><qb>13.1</qb><other_mort>0.1037234</other_mort>
+</group>
+
+<group>
+<group_name>Large Crustacea</group_name><group_seq>23</group_seq><tl>2.929593</tl><biomass>1.988373</biomass><ee>0.95</ee><pb>0.382</pb><qb>4.42</qb><other_mort>0.01909998</other_mort>
+</group>
+
+<group>
+<group_name>L.Dem.Feeders</group_name><group_seq>14</group_seq><tl>3.27896</tl><biomass>1.020452</biomass><ee>0.1732493</ee><pb>0.235</pb><qb>1.566667</qb><other_mort>0.1942864</other_mort>
+</group>
+
+<group>
+<group_name>L.Pel.Feeders</group_name><group_seq>19</group_seq><tl>4.240046</tl><biomass>0.02421198</biomass><ee>0.95</ee><pb>0.4</pb><qb>3.333</qb><other_mort>0.02000001</other_mort>
+</group>
+
+<group>
+<group_name>L.Zooplankton</group_name><group_seq>28</group_seq><tl>2.557895</tl><biomass>23.33403</biomass><ee>0.95</ee><pb>3.433</pb><qb>19.5</qb><other_mort>0.1716498</other_mort>
+</group>
+
+<group>
+<group_name>Molluscs</group_name><group_seq>25</group_seq><tl>2</tl><biomass>16.4</biomass><ee>0.216733</ee><pb>0.57</pb><qb>6.333333</qb><other_mort>0.4464622</other_mort>
+</group>
+
+<group>
+<group_name>O.Benthic Inver</group_name><group_seq>27</group_seq><tl>2</tl><biomass>2.7</biomass><ee>0.8710395</ee><pb>2.5</pb><qb>12.5</qb><other_mort>0.3224012</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>30</group_seq><tl>1</tl><biomass>27.25</biomass><ee>0.4035506</ee><pb>103.6</pb><qb>0</qb><other_mort>61.79216</other_mort>
+</group>
+
+<group>
+<group_name>Pisc. SPF</group_name><group_seq>20</group_seq><tl>4.129254</tl><biomass>0.9929989</biomass><ee>0.9499999</ee><pb>0.6</pb><qb>4</qb><other_mort>0.03000004</other_mort>
+</group>
+
+<group>
+<group_name>Plankt. SPF</group_name><group_seq>21</group_seq><tl>3.296147</tl><biomass>3.417525</biomass><ee>0.95</ee><pb>0.5</pb><qb>3.333333</qb><other_mort>0.02500001</other_mort>
+</group>
+
+<group>
+<group_name>Polychaetes</group_name><group_seq>26</group_seq><tl>2</tl><biomass>8.8</biomass><ee>0.2921191</ee><pb>2</pb><qb>22.22222</qb><other_mort>1.415762</other_mort>
+</group>
+
+<group>
+<group_name>Redfish</group_name><group_seq>13</group_seq><tl>3.664089</tl><biomass>1.733877</biomass><ee>0.95</ee><pb>0.303</pb><qb>2</qb><other_mort>0.01515</other_mort>
+</group>
+
+<group>
+<group_name>Sand lance</group_name><group_seq>17</group_seq><tl>3.195263</tl><biomass>1.721967</biomass><ee>0.9499999</ee><pb>1.15</pb><qb>7.666666</qb><other_mort>0.05750008</other_mort>
+</group>
+
+<group>
+<group_name>S.Dem.Feeders</group_name><group_seq>15</group_seq><tl>3.110977</tl><biomass>2.209716</biomass><ee>0.95</ee><pb>0.4</pb><qb>2.666667</qb><other_mort>0.01999998</other_mort>
+</group>
+
+<group>
+<group_name>Seabirds</group_name><group_seq>4</group_seq><tl>4.196623</tl><biomass>0.012</biomass><ee>0.3333333</ee><pb>0.25</pb><qb>54.75</qb><other_mort>0.1666667</other_mort>
+</group>
+
+<group>
+<group_name>Shrimp</group_name><group_seq>22</group_seq><tl>2.456947</tl><biomass>0.9975682</biomass><ee>0.95</ee><pb>1.45</pb><qb>9.666667</qb><other_mort>0.07249993</other_mort>
+</group>
+
+<group>
+<group_name>Skates</group_name><group_seq>12</group_seq><tl>4.086603</tl><biomass>0.15</biomass><ee>0.3247375</ee><pb>0.305</pb><qb>2.878</qb><other_mort>0.2059551</other_mort>
+</group>
+
+<group>
+<group_name>S.Zooplankton</group_name><group_seq>29</group_seq><tl>2</tl><biomass>34.64604</biomass><ee>0.95</ee><pb>8.4</pb><qb>28</qb><other_mort>0.4200001</other_mort>
+</group>
+
+<group>
+<group_name>Whales</group_name><group_seq>1</group_seq><tl>4.109456</tl><biomass>0.146</biomass><ee>0</ee><pb>0.1</pb><qb>11.742</qb><other_mort>0.1</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

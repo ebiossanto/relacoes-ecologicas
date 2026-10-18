@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>335</model_number><model_name>Bay of Biscay</model_name><country>France</country><area>102585</area><region>27</region><lme>24</lme><geographic_extent>BOX(-8.00000002711554 43.00000048879973,-0.000000024534419 48.000000002443535)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>kgC/km²</currency_units><currency_units_custom>true</currency_units_custom><description>Ewe Model of Bay of Biscay</description><num_group>32</num_group><num_digits>3</num_digits><model_year>1994</model_year><model_period>11</model_period><author> Lassalle, G.</author><contact>geraldine.lassalle@irstea.fr</contact><doi>https://doi.org/10.1093/icesjms/fss049</doi><depth_min>30</depth_min><depth_max>150</depth_max><reference>Lassalle G.,Gascuel D., Lobry J.,Pierce G.J.,Ridoux V.,Santos M.B.,Spitz J.,Niquil N.(2012). An ecosystem approach for the assessment of fisheries impacts on marine top predators: the Bay of Biscay case study ICES Journal of Marine Science: Journal du Conseil. pp 925-938</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Anchovy</group_name><group_seq>14</group_seq><tl>3.672149</tl><biomass>55.75</biomass><ee>0.8250254</ee><pb>1.82</pb><qb>8.684</qb><other_mort>0.3184538</other_mort>
+</group>
+
+<group>
+<group_name>Bacteria</group_name><group_seq>28</group_seq><tl>2</tl><biomass>394</biomass><ee>0.8105389</ee><pb>115</pb><qb>328.5714</qb><other_mort>21.78802</other_mort>
+</group>
+
+<group>
+<group_name>Benthic cephalopods</group_name><group_seq>17</group_seq><tl>3.702318</tl><biomass>10.3893</biomass><ee>0.95</ee><pb>2.75</pb><qb>7</qb><other_mort>0.1374999</other_mort>
+</group>
+
+<group>
+<group_name>Benthic meiofauna</group_name><group_seq>23</group_seq><tl>2</tl><biomass>100</biomass><ee>0.9206889</ee><pb>10</pb><qb>50</qb><other_mort>0.7931113</other_mort>
+</group>
+
+<group>
+<group_name>Benthivorous demersal fish</group_name><group_seq>11</group_seq><tl>3.412134</tl><biomass>28.97</biomass><ee>0.9492524</ee><pb>0.876</pb><qb>5.51</qb><other_mort>0.04445492</other_mort>
+</group>
+
+<group>
+<group_name>Bottlenose dolphins</group_name><group_seq>4</group_seq><tl>5.179442</tl><biomass>2.18</biomass><ee>0</ee><pb>0.08</pb><qb>21.67</qb><other_mort>0.08</other_mort>
+</group>
+
+<group>
+<group_name>Carnivorous benthic invertebrates</group_name><group_seq>19</group_seq><tl>3.232126</tl><biomass>116.75</biomass><ee>0.9988735</ee><pb>2.3</pb><qb>11.5</qb><other_mort>0.002590877</other_mort>
+</group>
+
+<group>
+<group_name>Common dolphins</group_name><group_seq>5</group_seq><tl>4.610451</tl><biomass>1.443</biomass><ee>0.8749135</ee><pb>0.08</pb><qb>26.115</qb><other_mort>0.01000692</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>32</group_seq><tl>1</tl><biomass>2800</biomass><ee>0.9732586</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-267.3871</other_mort>
+</group>
+
+<group>
+<group_name>Discards</group_name><group_seq>31</group_seq><tl>1</tl><biomass>46.67</biomass><ee>0.7314811</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-2684.921</other_mort>
+</group>
+
+<group>
+<group_name>Harbour porpoises</group_name><group_seq>7</group_seq><tl>4.684972</tl><biomass>0.117</biomass><ee>0.8333333</ee><pb>0.08</pb><qb>40.69</qb><other_mort>0.01333333</other_mort>
+</group>
+
+<group>
+<group_name>Horse mackerel</group_name><group_seq>13</group_seq><tl>3.689636</tl><biomass>262.21</biomass><ee>0.9868945</ee><pb>0.513</pb><qb>4</qb><other_mort>0.006723097</other_mort>
+</group>
+
+<group>
+<group_name>Large phytoplankton</group_name><group_seq>29</group_seq><tl>1</tl><biomass>1046</biomass><ee>0.8512368</ee><pb>119</pb><qb>0</qb><other_mort>17.70282</other_mort>
+</group>
+
+<group>
+<group_name>Long-finned pilot whales</group_name><group_seq>6</group_seq><tl>4.640738</tl><biomass>0.829</biomass><ee>0</ee><pb>0.05</pb><qb>10.34</qb><other_mort>0.05</other_mort>
+</group>
+
+<group>
+<group_name>Mackerel</group_name><group_seq>12</group_seq><tl>3.733909</tl><biomass>145.93</biomass><ee>0.9778748</ee><pb>0.7952</pb><qb>4.4</qb><other_mort>0.01759395</other_mort>
+</group>
+
+<group>
+<group_name>Macrozooplankton</group_name><group_seq>25</group_seq><tl>2.569847</tl><biomass>120</biomass><ee>0.9499999</ee><pb>6.134261</pb><qb>38</qb><other_mort>0.3067135</other_mort>
+</group>
+
+<group>
+<group_name>Mesozooplankton</group_name><group_seq>26</group_seq><tl>2.672149</tl><biomass>638</biomass><ee>0.95</ee><pb>13.26904</pb><qb>80</qb><other_mort>0.663452</other_mort>
+</group>
+
+<group>
+<group_name>Microzooplankton</group_name><group_seq>27</group_seq><tl>2.177083</tl><biomass>894</biomass><ee>0.95</ee><pb>44.9128</pb><qb>316</qb><other_mort>2.24564</other_mort>
+</group>
+
+<group>
+<group_name>Necrophagous benthic invertebrates</group_name><group_seq>20</group_seq><tl>2</tl><biomass>16.97</biomass><ee>0.9084748</ee><pb>1.53</pb><qb>15.3</qb><other_mort>0.1400335</other_mort>
+</group>
+
+<group>
+<group_name>Pelagic cephalopods</group_name><group_seq>18</group_seq><tl>4.444243</tl><biomass>14.10884</biomass><ee>0.95</ee><pb>3.2</pb><qb>7.5</qb><other_mort>0.16</other_mort>
+</group>
+
+<group>
+<group_name>Piscivorous and benthivorous demersal fish</group_name><group_seq>9</group_seq><tl>4.011747</tl><biomass>130.02</biomass><ee>0.9806854</ee><pb>0.657</pb><qb>3.42</qb><other_mort>0.01268972</other_mort>
+</group>
+
+<group>
+<group_name>Piscivorous demersal fish</group_name><group_seq>8</group_seq><tl>4.660261</tl><biomass>48.45</biomass><ee>0.9906813</ee><pb>0.6305</pb><qb>2.0284</qb><other_mort>0.005875446</other_mort>
+</group>
+
+<group>
+<group_name>Pursuit divers seabirds</group_name><group_seq>1</group_seq><tl>4.361209</tl><biomass>0.268</biomass><ee>0</ee><pb>0.09</pb><qb>57.66</qb><other_mort>0.09</other_mort>
+</group>
+
+<group>
+<group_name>Sardine</group_name><group_seq>15</group_seq><tl>3.443657</tl><biomass>184.23</biomass><ee>0.7873797</ee><pb>0.68</pb><qb>8.965</qb><other_mort>0.1445818</other_mort>
+</group>
+
+<group>
+<group_name>Small phytoplankton</group_name><group_seq>30</group_seq><tl>1</tl><biomass>448</biomass><ee>0.7516959</ee><pb>151</pb><qb>0</qb><other_mort>37.49392</other_mort>
+</group>
+
+<group>
+<group_name>Sprat</group_name><group_seq>16</group_seq><tl>3.672149</tl><biomass>49.78</biomass><ee>0.6788746</ee><pb>1.34</pb><qb>11.59</qb><other_mort>0.430308</other_mort>
+</group>
+
+<group>
+<group_name>Striped dolphins</group_name><group_seq>3</group_seq><tl>4.725789</tl><biomass>0.585</biomass><ee>0</ee><pb>0.08</pb><qb>20.797</qb><other_mort>0.08</other_mort>
+</group>
+
+<group>
+<group_name>Sub-surface deposit feeders invertebrates</group_name><group_seq>21</group_seq><tl>2.34</tl><biomass>234.83</biomass><ee>0.8343228</ee><pb>1.6</pb><qb>8</qb><other_mort>0.2650836</other_mort>
+</group>
+
+<group>
+<group_name>Suprabenthic invertebrates</group_name><group_seq>24</group_seq><tl>2.142462</tl><biomass>38</biomass><ee>0.9359182</ee><pb>20</pb><qb>100</qb><other_mort>1.281637</other_mort>
+</group>
+
+<group>
+<group_name>Suprabenthivorous demersal fish</group_name><group_seq>10</group_seq><tl>3.488678</tl><biomass>311.2</biomass><ee>0.764603</ee><pb>0.55</pb><qb>5.3</qb><other_mort>0.1294683</other_mort>
+</group>
+
+<group>
+<group_name>Surface feeders seabirds</group_name><group_seq>2</group_seq><tl>3.722513</tl><biomass>0.073</biomass><ee>0</ee><pb>0.09</pb><qb>69.955</qb><other_mort>0.09</other_mort>
+</group>
+
+<group>
+<group_name>Surface suspension and deposit feeders inv</group_name><group_seq>22</group_seq><tl>2</tl><biomass>223.93</biomass><ee>0.8914592</ee><pb>2.8</pb><qb>14</qb><other_mort>0.3039142</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

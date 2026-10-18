@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>634</model_number><model_name>Bay of Biscay</model_name><country>France</country><area>96587</area><region>27</region><lme>24</lme><geographic_extent>BOX(-7.97840162507826 43.4130962922917,-0.494956364117968 48.0017991170639)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>; 5/23/01 12:04:38 PM; 5/23/01 1:53:49 PM; 5/23/01 2:53:28 PM; 5/23/01 5:00:44 PM; 5/23/01 5:22:18 PM; 5/23/01 6:17:04 PM; 5/23/01 6:52:36 PM; 5/23/01 7:12:46 PM; 5/23/01 7:46:40 PM; 5/24/01 3:42:23 PM; 5/24/01 8:05:53 PM; 5/24/01 8:23:38 PM; 5/25/01 1:57:00 PM; 5/25/01 7:18:10 PM</description><num_group>37</num_group><num_digits>3</num_digits><model_year>1998</model_year><model_period>1</model_period><author>Ainsworth, C.H.</author><contact>ainsworth@usf.edu</contact><url>http://publications.oceans.ubc.ca/node/3821</url><temperature_mean>13.9</temperature_mean><depth_min>0</depth_min><depth_max>1440</depth_max><reference>Ainsworth C.,Feriss B.,Leblond E.,Guénette S.(2001). The Bay of Biscay, France: 1998 and 1970 models Fisheries Impacts on North Atlantic Ecosystems: Models and Analyses. pp 271-313. In Guénette S.,Christensen V.,Pauly D.,Guénette S.,Christensen V.,Pauly D.,Guénette S.,Christensen V.,Pauly D.,Guénette S.,Christensen V.,Pauly D.</reference><is_fitted>false</is_fitted><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><fisheries>true</fisheries><aquaculture>false</aquaculture><environment_variability>false</environment_variability><ecosyst_functioning>false</ecosyst_functioning><pollution>false</pollution><other_impact_assessment>false</other_impact_assessment><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Anchovy</group_name><group_seq>7</group_seq><tl>3.16432</tl><biomass>0.7</biomass><ee>0.9644528</ee><pb>0.911</pb><qb>8.683852</qb><other_mort>0.0323835</other_mort>
+</group>
+
+<group>
+<group_name>Baleen Whales</group_name><group_seq>35</group_seq><tl>3.382451</tl><biomass>0.054</biomass><ee>0.1174758</ee><pb>0.179</pb><qb>4.777</qb><other_mort>0.1579718</other_mort>
+</group>
+
+<group>
+<group_name>Benthic Infauna</group_name><group_seq>32</group_seq><tl>3.033212</tl><biomass>32</biomass><ee>0.9278128</ee><pb>2.5</pb><qb>12.5</qb><other_mort>0.1804681</other_mort>
+</group>
+
+<group>
+<group_name>Birds</group_name><group_seq>33</group_seq><tl>3.824115</tl><biomass>0.009</biomass><ee>0.5052952</ee><pb>0.25</pb><qb>79.1847</qb><other_mort>0.1236762</other_mort>
+</group>
+
+<group>
+<group_name>Cephalopods</group_name><group_seq>27</group_seq><tl>3.48252</tl><biomass>2.420417</biomass><ee>0.95</ee><pb>2.5</pb><qb>8</qb><other_mort>0.1249999</other_mort>
+</group>
+
+<group>
+<group_name>Crabs</group_name><group_seq>23</group_seq><tl>2.614384</tl><biomass>4.2</biomass><ee>0.9541133</ee><pb>0.9</pb><qb>5.283</qb><other_mort>0.04129802</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>37</group_seq><tl>1</tl><biomass>50</biomass><ee>0.5011243</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-4988.258</other_mort>
+</group>
+
+<group>
+<group_name>Echinoderms</group_name><group_seq>28</group_seq><tl>2.622243</tl><biomass>22</biomass><ee>0.8604819</ee><pb>0.64889</pb><qb>4.703</qb><other_mort>0.09053189</other_mort>
+</group>
+
+<group>
+<group_name>Extra Large Demersal High Troph</group_name><group_seq>11</group_seq><tl>3.624279</tl><biomass>0.409</biomass><ee>0.9339174</ee><pb>0.45</pb><qb>3.779</qb><other_mort>0.02973717</other_mort>
+</group>
+
+<group>
+<group_name>Extra Large Demersal Low Troph</group_name><group_seq>12</group_seq><tl>3.355511</tl><biomass>0.3058636</biomass><ee>0.9499999</ee><pb>0.412</pb><qb>3.147</qb><other_mort>0.02060003</other_mort>
+</group>
+
+<group>
+<group_name>Extra Large Pelagic</group_name><group_seq>4</group_seq><tl>4.07013</tl><biomass>0.2334528</biomass><ee>0.95</ee><pb>0.124</pb><qb>2.491855</qb><other_mort>0.006200002</other_mort>
+</group>
+
+<group>
+<group_name>Large Deepwater</group_name><group_seq>1</group_seq><tl>3.865731</tl><biomass>0.401</biomass><ee>0.9809973</ee><pb>0.26781</pb><qb>3.532418</qb><other_mort>0.005089107</other_mort>
+</group>
+
+<group>
+<group_name>Large Demersal</group_name><group_seq>13</group_seq><tl>3.640723</tl><biomass>0.3</biomass><ee>0.9707347</ee><pb>0.443</pb><qb>4.917</qb><other_mort>0.01296452</other_mort>
+</group>
+
+<group>
+<group_name>Large Pelagic</group_name><group_seq>5</group_seq><tl>3.519048</tl><biomass>0.908</biomass><ee>0.8081839</ee><pb>0.476</pb><qb>5.033</qb><other_mort>0.09130446</other_mort>
+</group>
+
+<group>
+<group_name>Large Sharks</group_name><group_seq>21</group_seq><tl>4.042474</tl><biomass>0.48</biomass><ee>0.9905824</ee><pb>0.13</pb><qb>2.379</qb><other_mort>0.001224287</other_mort>
+</group>
+
+<group>
+<group_name>Medium (Big end) Demersal  High Troph</group_name><group_seq>14</group_seq><tl>3.168228</tl><biomass>0.9338486</biomass><ee>0.9499999</ee><pb>0.7</pb><qb>6.08</qb><other_mort>0.03500005</other_mort>
+</group>
+
+<group>
+<group_name>Medium Deepwater</group_name><group_seq>2</group_seq><tl>3.392471</tl><biomass>0.7438793</biomass><ee>0.9499999</ee><pb>0.502</pb><qb>6.513</qb><other_mort>0.02510003</other_mort>
+</group>
+
+<group>
+<group_name>Medium Pelagic</group_name><group_seq>6</group_seq><tl>3.470775</tl><biomass>0.6546688</biomass><ee>0.95</ee><pb>0.541</pb><qb>6.503</qb><other_mort>0.02705001</other_mort>
+</group>
+
+<group>
+<group_name>Medium (Small end) Demersal</group_name><group_seq>15</group_seq><tl>3.361995</tl><biomass>0.7708032</biomass><ee>0.96</ee><pb>1.23855</pb><qb>8.257</qb><other_mort>0.04954195</other_mort>
+</group>
+
+<group>
+<group_name>Molluscs</group_name><group_seq>26</group_seq><tl>2.14224</tl><biomass>42.1</biomass><ee>0.9342001</ee><pb>0.6</pb><qb>6.3</qb><other_mort>0.03947994</other_mort>
+</group>
+
+<group>
+<group_name>Primary Producers</group_name><group_seq>36</group_seq><tl>1</tl><biomass>28.86</biomass><ee>0.9785385</ee><pb>93.1</pb><qb>0</qb><other_mort>1.99807</other_mort>
+</group>
+
+<group>
+<group_name>Rays/Skates</group_name><group_seq>19</group_seq><tl>3.540406</tl><biomass>0.528</biomass><ee>0.9291553</ee><pb>0.231</pb><qb>3.612</qb><other_mort>0.01636511</other_mort>
+</group>
+
+<group>
+<group_name>Really Small Demersal High Troph</group_name><group_seq>17</group_seq><tl>3.370052</tl><biomass>1.449433</biomass><ee>0.9499999</ee><pb>1.344</pb><qb>11.24</qb><other_mort>0.06720018</other_mort>
+</group>
+
+<group>
+<group_name>Really Small Demersal Low Troph</group_name><group_seq>18</group_seq><tl>2.4</tl><biomass>1.5</biomass><ee>0.9972074</ee><pb>1.88581</pb><qb>11.30125</qb><other_mort>0.005266307</other_mort>
+</group>
+
+<group>
+<group_name>Sardine</group_name><group_seq>10</group_seq><tl>3</tl><biomass>0.3213611</biomass><ee>0.978581</ee><pb>0.95136</pb><qb>8.964849</qb><other_mort>0.02037717</other_mort>
+</group>
+
+<group>
+<group_name>Shrimps/Prawns</group_name><group_seq>24</group_seq><tl>2.33244</tl><biomass>10</biomass><ee>0.8093796</ee><pb>1.45</pb><qb>9.667</qb><other_mort>0.2763996</other_mort>
+</group>
+
+<group>
+<group_name>Small Deepwater</group_name><group_seq>3</group_seq><tl>2.538499</tl><biomass>5.702357</biomass><ee>0.95</ee><pb>1.537</pb><qb>12.646</qb><other_mort>0.07685001</other_mort>
+</group>
+
+<group>
+<group_name>Small Demersal</group_name><group_seq>16</group_seq><tl>3.342362</tl><biomass>0.9862766</biomass><ee>0.9499999</ee><pb>1.2</pb><qb>8.625933</qb><other_mort>0.06000016</other_mort>
+</group>
+
+<group>
+<group_name>Small Pelagic High Troph</group_name><group_seq>8</group_seq><tl>3.070648</tl><biomass>1</biomass><ee>0.5237177</ee><pb>2.146</pb><qb>10.14963</qb><other_mort>1.022102</other_mort>
+</group>
+
+<group>
+<group_name>Small Pelagic Low Troph</group_name><group_seq>9</group_seq><tl>2.75</tl><biomass>1</biomass><ee>0.9095032</ee><pb>0.94</pb><qb>10.994</qb><other_mort>0.08506697</other_mort>
+</group>
+
+<group>
+<group_name>Small Sharks</group_name><group_seq>20</group_seq><tl>3.882042</tl><biomass>0.41</biomass><ee>0.9657443</ee><pb>0.39</pb><qb>4.305403</qb><other_mort>0.01335974</other_mort>
+</group>
+
+<group>
+<group_name>Sponges/Epibenthic</group_name><group_seq>29</group_seq><tl>2.320879</tl><biomass>22.13682</biomass><ee>0.95</ee><pb>2.7</pb><qb>9</qb><other_mort>0.135</other_mort>
+</group>
+
+<group>
+<group_name>Toothed Cetaceans</group_name><group_seq>34</group_seq><tl>4.148738</tl><biomass>0.15</biomass><ee>0.6296519</ee><pb>0.2</pb><qb>11.693</qb><other_mort>0.07406962</other_mort>
+</group>
+
+<group>
+<group_name>Tuna-like fish</group_name><group_seq>22</group_seq><tl>4.072222</tl><biomass>0.2</biomass><ee>0.876165</ee><pb>0.34796</pb><qb>2.598952</qb><other_mort>0.04308964</other_mort>
+</group>
+
+<group>
+<group_name>Worms</group_name><group_seq>25</group_seq><tl>2.061385</tl><biomass>20</biomass><ee>0.7488047</ee><pb>2.28</pb><qb>22.2</qb><other_mort>0.5727252</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton Large</group_name><group_seq>30</group_seq><tl>2.123574</tl><biomass>18.343</biomass><ee>0.5713982</ee><pb>5</pb><qb>28.4167</qb><other_mort>2.143009</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton Small</group_name><group_seq>31</group_seq><tl>2</tl><biomass>32</biomass><ee>0.8252364</ee><pb>18</pb><qb>60</qb><other_mort>3.145744</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>693</model_number><model_name>Black Sea</model_name><country>Not affiliated</country><area>150000</area><region>37</region><lme>62</lme><geographic_extent>BOX(27.02224425486676 40.43602482883371,42.57539714013102 47.09996151840733)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>Carbon</currency_units><currency_units_custom>false</currency_units_custom><description>No description</description><num_group>10</num_group><num_digits>3</num_digits><model_year>1988</model_year><model_period>6</model_period><author>Akoglu, E.</author><contact>ekin@ims.metu.edu.tr</contact><url>http://www.sciencedirect.com/science/article/pii/S0924796314000396</url><depth_min>0</depth_min><depth_max>150</depth_max><reference>Akoglu E.,Salihoglu B.,Libralato S.,Oguz T.,Solidoro C.(2014). An indicator-based evaluation of Black Sea food web dynamics during 1960-2000 Journal of Marine Systems. pp 113-125</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Aurelia</group_name><group_seq>5</group_seq><tl>2.5</tl><biomass>0.112</biomass><ee>0</ee><pb>11</pb><qb>29.2</qb><other_mort>11</other_mort>
+</group>
+
+<group>
+<group_name>Demersal fish</group_name><group_seq>3</group_seq><tl>3.111111</tl><biomass>0.121</biomass><ee>0.7907906</ee><pb>0.63</pb><qb>1.5</qb><other_mort>0.1318019</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>10</group_seq><tl>1</tl><biomass>80</biomass><ee>0.1833899</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-8165.284</other_mort>
+</group>
+
+<group>
+<group_name>Dolphins</group_name><group_seq>1</group_seq><tl>4.015555</tl><biomass>0.00999001</biomass><ee>0.286</ee><pb>0.35</pb><qb>19</qb><other_mort>0.2499</other_mort>
+</group>
+
+<group>
+<group_name>Mnemiopsis</group_name><group_seq>6</group_seq><tl>2.5</tl><biomass>0.821</biomass><ee>0</ee><pb>11</pb><qb>29.2</qb><other_mort>11</other_mort>
+</group>
+
+<group>
+<group_name>Noctiluca</group_name><group_seq>8</group_seq><tl>2.15</tl><biomass>0.736</biomass><ee>0</ee><pb>7.3</pb><qb>36.2</qb><other_mort>7.3</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>9</group_seq><tl>1</tl><biomass>1.95</biomass><ee>0.2299591</ee><pb>291</pb><qb>0</qb><other_mort>224.0819</other_mort>
+</group>
+
+<group>
+<group_name>Piscivorous fish</group_name><group_seq>2</group_seq><tl>4</tl><biomass>0.03151951</biomass><ee>0.9949999</ee><pb>0.55</pb><qb>5</qb><other_mort>0.00275003</other_mort>
+</group>
+
+<group>
+<group_name>Small pelagic fish</group_name><group_seq>4</group_seq><tl>3</tl><biomass>0.538</biomass><ee>0.6182314</ee><pb>1.5</pb><qb>11</qb><other_mort>0.5726529</other_mort>
+</group>
+
+<group>
+<group_name>Zooplankton</group_name><group_seq>7</group_seq><tl>2</tl><biomass>0.54</biomass><ee>0.9921119</ee><pb>44</pb><qb>345</qb><other_mort>0.3470755</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

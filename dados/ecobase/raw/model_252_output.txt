@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>252</model_number><model_name>Aleutian Islands</model_name><country>United States of America</country><area>56936</area><region>61_67</region><lme>65</lme><geographic_extent>BOX(170 50,190 54)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>WetWeight</currency_units><currency_units_custom>false</currency_units_custom><description>orca 80% based on Sylvie 16%; 21/02/2005 16:26:14; 21-Feb-2005 22:50:06; 22-Feb-2005 10:31:11; 03-Mar-2005 17:07:57; 03-Mar-2005 17:45:14</description><num_group>40</num_group><num_digits>3</num_digits><model_year>1963</model_year><model_period>0</model_period><author>Guénette, S.</author><contact>sylvie.guenette@gmail.com</contact><url>http://www.nrcresearchpress.com/doi/abs/10.1139/f06-136</url><depth_min>0</depth_min><depth_max>500</depth_max><reference>Guénette S.,Heymans S.J.J.,Christensen V.,Trites A.W.(2006). Ecosystem models show combined effects of fishing, predation, competition, and ocean productivity on Steller sea lions (Eumetopias jubatus) in Alaska Canadian Journal of Fisheries and Aquatic Sciences. pp 2495-2517</reference><ecosim>true</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Adult pollock</group_name><group_seq>20</group_seq><tl>3.647342</tl><biomass>6.078</biomass><ee>0.9983971</ee><pb>0.304</pb><qb>2</qb><other_mort>0.000487278</other_mort>
+</group>
+
+<group>
+<group_name>Arrowtooth</group_name><group_seq>26</group_seq><tl>4.184537</tl><biomass>0.5</biomass><ee>0.6026939</ee><pb>0.3</pb><qb>2</qb><other_mort>0.1191918</other_mort>
+</group>
+
+<group>
+<group_name>Atka mackerel</group_name><group_seq>16</group_seq><tl>3.500804</tl><biomass>13.5</biomass><ee>0.9984608</ee><pb>0.34</pb><qb>1.7</qb><other_mort>0.0005233383</other_mort>
+</group>
+
+<group>
+<group_name>Baleen whales</group_name><group_seq>3</group_seq><tl>3.835288</tl><biomass>0.145</biomass><ee>0.3126868</ee><pb>0.099</pb><qb>6.99</qb><other_mort>0.06804401</other_mort>
+</group>
+
+<group>
+<group_name>Benthic inverts</group_name><group_seq>33</group_seq><tl>2.008065</tl><biomass>26.20839</biomass><ee>0.9499999</ee><pb>2.529</pb><qb>8.43</qb><other_mort>0.1264502</other_mort>
+</group>
+
+<group>
+<group_name>Birds</group_name><group_seq>10</group_seq><tl>4.361458</tl><biomass>0.001772559</biomass><ee>0.95</ee><pb>0.113</pb><qb>65.35</qb><other_mort>0.005649995</other_mort>
+</group>
+
+<group>
+<group_name>Cephalopods</group_name><group_seq>35</group_seq><tl>3.532561</tl><biomass>2.092692</biomass><ee>0.9500001</ee><pb>2.94</pb><qb>7.16</qb><other_mort>0.1469997</other_mort>
+</group>
+
+<group>
+<group_name>Deep L</group_name><group_seq>30</group_seq><tl>3.855744</tl><biomass>0.4859936</biomass><ee>0.95</ee><pb>0.4</pb><qb>2</qb><other_mort>0.01999998</other_mort>
+</group>
+
+<group>
+<group_name>Dem S M</group_name><group_seq>28</group_seq><tl>3.379329</tl><biomass>5.073482</biomass><ee>0.9500001</ee><pb>0.6</pb><qb>3</qb><other_mort>0.02999994</other_mort>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>40</group_seq><tl>1</tl><biomass>1</biomass><ee>0.2660808</ee><pb>-9999</pb><qb>-9999</qb><other_mort>-7338.458</other_mort>
+</group>
+
+<group>
+<group_name>Epiben carnivores</group_name><group_seq>34</group_seq><tl>2.981369</tl><biomass>8.117768</biomass><ee>0.9500001</ee><pb>1.283</pb><qb>5</qb><other_mort>0.06414986</other_mort>
+</group>
+
+<group>
+<group_name>Flatfish</group_name><group_seq>27</group_seq><tl>3.633986</tl><biomass>2.82835</biomass><ee>0.5</ee><pb>0.188</pb><qb>1.72</qb><other_mort>0.094</other_mort>
+</group>
+
+<group>
+<group_name>Halibut</group_name><group_seq>25</group_seq><tl>4.263958</tl><biomass>0.3965813</biomass><ee>0.9</ee><pb>0.19</pb><qb>1.266667</qb><other_mort>0.019</other_mort>
+</group>
+
+<group>
+<group_name>Herring</group_name><group_seq>18</group_seq><tl>3.442207</tl><biomass>2.771043</biomass><ee>0.95</ee><pb>0.16</pb><qb>0.97</qb><other_mort>0.008000001</other_mort>
+</group>
+
+<group>
+<group_name>Juvenile pollock</group_name><group_seq>19</group_seq><tl>3.328788</tl><biomass>0.6740001</biomass><ee>0.7817853</ee><pb>1.2</pb><qb>4.679925</qb><other_mort>0.2618576</other_mort>
+</group>
+
+<group>
+<group_name>Large pelagics</group_name><group_seq>14</group_seq><tl>3.721203</tl><biomass>0.003959394</biomass><ee>0.95</ee><pb>0.22</pb><qb>1.47</qb><other_mort>0.01099999</other_mort>
+</group>
+
+<group>
+<group_name>Large pred demersals</group_name><group_seq>29</group_seq><tl>3.72596</tl><biomass>3.262282</biomass><ee>0.95</ee><pb>0.4</pb><qb>2</qb><other_mort>0.02000001</other_mort>
+</group>
+
+<group>
+<group_name>Large zooplankton</group_name><group_seq>36</group_seq><tl>2.453163</tl><biomass>14.07699</biomass><ee>0.9500001</ee><pb>5.87</pb><qb>16</qb><other_mort>0.2934994</other_mort>
+</group>
+
+<group>
+<group_name>Macrophytes</group_name><group_seq>39</group_seq><tl>1</tl><biomass>12.99484</biomass><ee>0.09999999</ee><pb>8.12</pb><qb>0</qb><other_mort>7.308</other_mort>
+</group>
+
+<group>
+<group_name>Myctophids</group_name><group_seq>31</group_seq><tl>3.349887</tl><biomass>7.604677</biomass><ee>0.95</ee><pb>0.8</pb><qb>3.65</qb><other_mort>0.03999996</other_mort>
+</group>
+
+<group>
+<group_name>Pacific cod</group_name><group_seq>24</group_seq><tl>3.983627</tl><biomass>2.4</biomass><ee>0.5499027</ee><pb>0.37</pb><qb>2.28</qb><other_mort>0.166536</other_mort>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>38</group_seq><tl>1</tl><biomass>17.186</biomass><ee>0.3687382</ee><pb>129.555</pb><qb>0</qb><other_mort>81.78311</other_mort>
+</group>
+
+<group>
+<group_name>POP</group_name><group_seq>21</group_seq><tl>3.213176</tl><biomass>1.109</biomass><ee>0.9454116</ee><pb>0.068</pb><qb>0.68</qb><other_mort>0.00371201</other_mort>
+</group>
+
+<group>
+<group_name>Rockfish</group_name><group_seq>22</group_seq><tl>3.45776</tl><biomass>1.231454</biomass><ee>0.9499999</ee><pb>0.1</pb><qb>1</qb><other_mort>0.005000013</other_mort>
+</group>
+
+<group>
+<group_name>Sablefish</group_name><group_seq>23</group_seq><tl>3.549059</tl><biomass>1.799</biomass><ee>0.490956</ee><pb>0.106</pb><qb>1.03</qb><other_mort>0.05395866</other_mort>
+</group>
+
+<group>
+<group_name>Salmon</group_name><group_seq>13</group_seq><tl>3.018291</tl><biomass>1.162496</biomass><ee>0.5</ee><pb>1.168</pb><qb>4.33</qb><other_mort>0.584</other_mort>
+</group>
+
+<group>
+<group_name>Sandlance</group_name><group_seq>17</group_seq><tl>3.307847</tl><biomass>0.7785101</biomass><ee>0.95</ee><pb>0.8</pb><qb>3.65</qb><other_mort>0.03999996</other_mort>
+</group>
+
+<group>
+<group_name>Sea otters</group_name><group_seq>9</group_seq><tl>3.550611</tl><biomass>0.004</biomass><ee>0.4352392</ee><pb>0.117</pb><qb>86.4</qb><other_mort>0.06607702</other_mort>
+</group>
+
+<group>
+<group_name>Shark and skates</group_name><group_seq>12</group_seq><tl>4.028444</tl><biomass>2.6</biomass><ee>0.1466159</ee><pb>0.159</pb><qb>0.795</qb><other_mort>0.1356881</other_mort>
+</group>
+
+<group>
+<group_name>Shark mammal eater</group_name><group_seq>11</group_seq><tl>4.750166</tl><biomass>0.05</biomass><ee>0.4306073</ee><pb>0.125</pb><qb>0.625</qb><other_mort>0.07117409</other_mort>
+</group>
+
+<group>
+<group_name>Shrimps</group_name><group_seq>32</group_seq><tl>2.693859</tl><biomass>3.222902</biomass><ee>0.95</ee><pb>2.04</pb><qb>10.2</qb><other_mort>0.102</other_mort>
+</group>
+
+<group>
+<group_name>Small mammals</group_name><group_seq>8</group_seq><tl>4.455353</tl><biomass>0.022</biomass><ee>0.2873617</ee><pb>0.2</pb><qb>22.741</qb><other_mort>0.1425277</other_mort>
+</group>
+
+<group>
+<group_name>Small pelagics</group_name><group_seq>15</group_seq><tl>3.307847</tl><biomass>2.723228</biomass><ee>0.9499999</ee><pb>0.8</pb><qb>3.65</qb><other_mort>0.04000006</other_mort>
+</group>
+
+<group>
+<group_name>Small zooplankton</group_name><group_seq>37</group_seq><tl>2.111111</tl><biomass>9.404567</biomass><ee>0.95</ee><pb>23.73</pb><qb>112.42</qb><other_mort>1.1865</other_mort>
+</group>
+
+<group>
+<group_name>SSL Adults</group_name><group_seq>7</group_seq><tl>4.486216</tl><biomass>0.1479014</biomass><ee>0.1131966</ee><pb>0.174</pb><qb>25.55</qb><other_mort>0.1543038</other_mort>
+</group>
+
+<group>
+<group_name>SSL embryo</group_name><group_seq>4</group_seq><tl>1</tl><biomass>5.080883e-05</biomass><ee>0</ee><pb>0.0202</pb><qb>220.7861</qb><other_mort>0.0202</other_mort>
+</group>
+
+<group>
+<group_name>SSL juveniles</group_name><group_seq>6</group_seq><tl>4.486197</tl><biomass>0.03012763</biomass><ee>0.5235639</ee><pb>0.241</pb><qb>39.56215</qb><other_mort>0.1148211</other_mort>
+</group>
+
+<group>
+<group_name>SSL pups</group_name><group_seq>5</group_seq><tl>1</tl><biomass>0.002018051</biomass><ee>0.6774301</ee><pb>0.521</pb><qb>83.41293</qb><other_mort>0.1680589</other_mort>
+</group>
+
+<group>
+<group_name>Toothed whales</group_name><group_seq>2</group_seq><tl>4.377506</tl><biomass>0.013</biomass><ee>0.9469182</ee><pb>0.036</pb><qb>11.073</qb><other_mort>0.001910945</other_mort>
+</group>
+
+<group>
+<group_name>Transient orca</group_name><group_seq>1</group_seq><tl>5.097132</tl><biomass>0.0006</biomass><ee>0</ee><pb>0.025</pb><qb>10.83</qb><other_mort>0.025</other_mort>
+</group>
+</group_descr>
+</EcoBaseModel>

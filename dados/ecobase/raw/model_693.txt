@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EcoBaseModel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<model_descr><model_number>693</model_number><model_name>Black Sea</model_name><country>Not affiliated</country><area>150000</area><region>37</region><lme>62</lme><geographic_extent>BOX(27.02224425486676 40.43602482883371,42.57539714013102 47.09996151840733)</geographic_extent><ecosystem_type>continental shelf</ecosystem_type><currency_units>Carbon</currency_units><currency_units_custom>false</currency_units_custom><description>No description</description><num_group>10</num_group><num_digits>3</num_digits><model_year>1988</model_year><model_period>6</model_period><author>Akoglu, E.</author><contact>ekin@ims.metu.edu.tr</contact><url>http://www.sciencedirect.com/science/article/pii/S0924796314000396</url><depth_min>0</depth_min><depth_max>150</depth_max><reference>Akoglu E.,Salihoglu B.,Libralato S.,Oguz T.,Solidoro C.(2014). An indicator-based evaluation of Black Sea food web dynamics during 1960-2000 Journal of Marine Systems. pp 113-125</reference><ecosim>false</ecosim><ecospace>false</ecospace><whole_food_web>true</whole_food_web><dissemination_allow>true</dissemination_allow></model_descr>
+<group_descr>
+<group>
+<group_name>Small pelagic fish</group_name><group_seq>4</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>0.538</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>0.538</biomass><vbk>0.3</vbk><pb>1.5</pb><pb_input>true</pb_input><ee>0.618231356</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>11</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>3.92739987</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0.17</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.13636364</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>7</prey_seq><proportion>1</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Demersal fish</group_name><group_seq>3</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>0.121</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>0.121</biomass><vbk>0.3</vbk><pb>0.63</pb><pb_input>true</pb_input><ee>0.7907906</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>1.5</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>0.06897001</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0.0241</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.42</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>3</prey_seq><proportion>0.1</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>10</prey_seq><proportion>0.35</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>4</prey_seq><proportion>0.35</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>7</prey_seq><proportion>0.2</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Phytoplankton</group_name><group_seq>9</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>1.95</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>1.95</biomass><vbk>0.3</vbk><pb>291</pb><pb_input>true</pb_input><ee>0.2299591</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>0</qb><qb_input>false</qb_input><pp>1</pp><detritus_import>0</detritus_import><respiration>0</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0</export><gs>0</gs><shadow_price>0</shadow_price><ge>-9999</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0</proportion><detritus_fate>1</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Piscivorous fish</group_name><group_seq>2</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>-9999</biomass_habitat_area><b_hab_area_input>false</b_hab_area_input><biomass>0.03151951</biomass><vbk>0.3</vbk><pb>0.55</pb><pb_input>true</pb_input><ee>0.995</ee><ee_input>true</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>5</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>0.1087423</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0.0163</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.11</ge><ge_input>false</ge_input><diet_imp>0.4</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>4</prey_seq><proportion>0.6</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Zooplankton</group_name><group_seq>7</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>0.54</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>0.54</biomass><vbk>0.3</vbk><pb>44</pb><pb_input>true</pb_input><ee>0.9921119</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>345</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>125.28</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.127536237</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0.4</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>9</prey_seq><proportion>0.6</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Dolphins</group_name><group_seq>1</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>-9999</biomass_habitat_area><b_hab_area_input>false</b_hab_area_input><biomass>0.00999001</biomass><vbk>0.3</vbk><pb>0.35</pb><pb_input>true</pb_input><ee>0.286</ee><ee_input>true</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>19</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>0.148351654</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0.001</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.018421052</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>3</prey_seq><proportion>0.095</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>10</prey_seq><proportion>0</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>2</prey_seq><proportion>0.005</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>4</prey_seq><proportion>0.9</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Aurelia</group_name><group_seq>5</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>0.112</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>0.112</biomass><vbk>0.3</vbk><pb>11</pb><pb_input>true</pb_input><ee>0</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>29.2</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>1.38432026</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.376712322</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0.4</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>9</prey_seq><proportion>0.1</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>7</prey_seq><proportion>0.5</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Mnemiopsis</group_name><group_seq>6</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>0.821</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>0.821</biomass><vbk>0.3</vbk><pb>11</pb><pb_input>true</pb_input><ee>0</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>29.2</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>10.14756</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.376712322</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0.4</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>9</prey_seq><proportion>0.1</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>7</prey_seq><proportion>0.5</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Detritus</group_name><group_seq>10</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>80</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>80</biomass><vbk>-1</vbk><pb>-9999</pb><pb_input>false</pb_input><ee>0</ee><ee_input>true</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>-9999</qb><qb_input>false</qb_input><pp>2</pp><detritus_import>0</detritus_import><respiration>0</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>410.294556</export><gs>0</gs><shadow_price>0</shadow_price><ge>-9999</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr/>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+
+<group>
+<group_name>Noctiluca</group_name><group_seq>8</group_seq><habitat_area>1</habitat_area><biomass_habitat_area>0.736</biomass_habitat_area><b_hab_area_input>true</b_hab_area_input><biomass>0.736</biomass><vbk>0.3</vbk><pb>7.3</pb><pb_input>true</pb_input><ee>0</ee><ee_input>false</ee_input><biomass_accum>0</biomass_accum><biomass_accum_rate>0</biomass_accum_rate><qb>36.2</qb><qb_input>true</qb_input><pp>0</pp><detritus_import>0</detritus_import><respiration>15.9417591</respiration><immigration>0</immigration><emigration>0</emigration><emigration_rate>0</emigration_rate><other_mort>-9999</other_mort><export>0</export><gs>0.2</gs><shadow_price>0</shadow_price><ge>0.201657459</ge><ge_input>false</ge_input><diet_imp>0</diet_imp>
+
+<diet_descr>
+<diet><prey_seq>10</prey_seq><proportion>0.25</proportion><detritus_fate>1</detritus_fate></diet>
+<diet><prey_seq>9</prey_seq><proportion>0.6</proportion><detritus_fate>0</detritus_fate></diet>
+<diet><prey_seq>7</prey_seq><proportion>0.15</proportion><detritus_fate>0</detritus_fate></diet>
+</diet_descr>
+
+
+<taxon_descr/>
+
+
+<pedigree_assignment_descr/>
+</group>
+</group_descr><stanza_descr></stanza_descr>
+<pedigree_descr><pedigree><pedigree_seq>1</pedigree_seq><variable>QBInput</variable><pedigree_name>Estimated by Ecopath</pedigree_name><description> </description><index_value>0</index_value><conf_interv>80</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>2</pedigree_seq><variable>QBInput</variable><pedigree_name>Guesstimate</pedigree_name><description> </description><index_value>0.1</index_value><conf_interv>70</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>3</pedigree_seq><variable>QBInput</variable><pedigree_name>From other model</pedigree_name><description> </description><index_value>0.2</index_value><conf_interv>60</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>4</pedigree_seq><variable>QBInput</variable><pedigree_name>Empirical relationship</pedigree_name><description> </description><index_value>0.5</index_value><conf_interv>50</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>5</pedigree_seq><variable>QBInput</variable><pedigree_name>Similar species, similar system, low precision</pedigree_name><description> </description><index_value>0.6</index_value><conf_interv>40</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>6</pedigree_seq><variable>QBInput</variable><pedigree_name>Similar species, same system, low precision</pedigree_name><description> </description><index_value>0.7</index_value><conf_interv>30</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>7</pedigree_seq><variable>QBInput</variable><pedigree_name>Same species, similar system, high precision</pedigree_name><description> </description><index_value>0.8</index_value><conf_interv>20</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>8</pedigree_seq><variable>QBInput</variable><pedigree_name>Same species, same system, high precision</pedigree_name><description> </description><index_value>1</index_value><conf_interv>10</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>9</pedigree_seq><variable>PBInput</variable><pedigree_name>Estimated by Ecopath</pedigree_name><description> </description><index_value>0</index_value><conf_interv>80</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>10</pedigree_seq><variable>PBInput</variable><pedigree_name>Guesstimate</pedigree_name><description> </description><index_value>0.1</index_value><conf_interv>70</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>11</pedigree_seq><variable>PBInput</variable><pedigree_name>From other model</pedigree_name><description> </description><index_value>0.2</index_value><conf_interv>60</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>12</pedigree_seq><variable>PBInput</variable><pedigree_name>Empirical relationship</pedigree_name><description> </description><index_value>0.5</index_value><conf_interv>50</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>13</pedigree_seq><variable>PBInput</variable><pedigree_name>Similar species, similar system, low precision</pedigree_name><description> </description><index_value>0.6</index_value><conf_interv>40</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>14</pedigree_seq><variable>PBInput</variable><pedigree_name>Similar species, same system, low precision</pedigree_name><description> </description><index_value>0.7</index_value><conf_interv>30</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>15</pedigree_seq><variable>PBInput</variable><pedigree_name>Same species, similar system, high precision</pedigree_name><description> </description><index_value>0.8</index_value><conf_interv>20</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>16</pedigree_seq><variable>PBInput</variable><pedigree_name>Same species, same system, high precision</pedigree_name><description> </description><index_value>1</index_value><conf_interv>10</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>17</pedigree_seq><variable>BiomassAreaInput</variable><pedigree_name>Estimated by Ecopath</pedigree_name><description> </description><index_value>0</index_value><conf_interv>80</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>18</pedigree_seq><variable>BiomassAreaInput</variable><pedigree_name>From other model</pedigree_name><description> </description><index_value>0</index_value><conf_interv>80</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>19</pedigree_seq><variable>BiomassAreaInput</variable><pedigree_name>Guesstimate</pedigree_name><description> </description><index_value>0</index_value><conf_interv>80</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>20</pedigree_seq><variable>BiomassAreaInput</variable><pedigree_name>Approximate or indirect method</pedigree_name><description>May include methods like remote sensing, etc.</description><index_value>0.4</index_value><conf_interv>50</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>21</pedigree_seq><variable>BiomassAreaInput</variable><pedigree_name>Sampling/locally, low precision</pedigree_name><description> </description><index_value>0.7</index_value><conf_interv>30</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+<pedigree><pedigree_seq>22</pedigree_seq><variable>BiomassAreaInput</variable><pedigree_name>Sampling/locally, high precision</pedigree_name><description> </description><index_value>1</index_value><conf_interv>10</conf_interv><estimated>false</estimated><pedigree_color>0</pedigree_color></pedigree>
+
+</pedigree_descr><fleet_descr>
+<fleet>
+<fleet_name>Fleet1</fleet_name><fleet_seq>1</fleet_seq><fixed_cost>0</fixed_cost><sailing_cost>40</sailing_cost><variable_cost>40</variable_cost>
+<catch_descr><catch> <group_seq>5</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>5</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>3</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>3</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>3</group_seq><catch_value>0.0241</catch_value><catch_type>total landings</catch_type></catch><catch> <group_seq>10</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>10</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>1</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>1</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>1</group_seq><catch_value>0.001</catch_value><catch_type>total landings</catch_type></catch><catch> <group_seq>6</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>6</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>8</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>8</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>9</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>9</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>2</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>2</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>2</group_seq><catch_value>0.0163</catch_value><catch_type>total landings</catch_type></catch><catch> <group_seq>4</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>4</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch><catch> <group_seq>4</group_seq><catch_value>0.17</catch_value><catch_type>total landings</catch_type></catch><catch> <group_seq>7</group_seq><catch_value>1</catch_value><catch_type>market</catch_type></catch><catch> <group_seq>7</group_seq><catch_value>1</catch_value><catch_type>prop mort</catch_type></catch></catch_descr>
+     <discard_fate_descr><discard_fate> <group_seq>1</group_seq><amount>1</amount></discard_fate></discard_fate_descr>
+         </fleet>
+</fleet_descr>
+</EcoBaseModel>
