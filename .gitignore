@@ -11,5 +11,11 @@ desktop.ini
 *.tmp
 *.log
 
-# Large binary artifacts (keep source zips in corpus/ but not here)
-# (corpus zips are tracked intentionally)
+# Large binary/data files (kept locally, not in git)
+dados/biotime/raw/*.zip
+dados/biotime/raw/extracted/
+dados/biotime/raw/raw_data*
+*.csv.bak
+
+# Large data files (> 100MB)
+*.zip

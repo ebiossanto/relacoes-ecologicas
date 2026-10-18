@@ -150,6 +150,13 @@
 - **Verificação:** 46/46 modelos parseados; FCI e P_use calculados para todos; protocolo consistente.
 - **Commit:** (este commit).
 
+### 18/10/2026 · agente principal · BioTIME — séries temporais de biodiversidade
+- **O que:** download do BioTIME 2.0 (metadados 2,43 MB + raw data 183,75 MB ZIP / 1,46 GB CSV, ~12M registros). Documentação em `dados/biotime/README.md`. Adicionado ao .gitignore (muito grande para git).
+- **Por quê:** o usuário pediu dados reais de estudos validados. BioTIME fornece séries temporais para Q14 (monotonicidade) e validação de P_use em séries temporais.
+- **Arquivos tocados:** `dados/biotime/`, `dados/README.md`, `.gitignore`.
+- **Verificação:** metadata.csv baixado e verificado (198 estudos). raw_data.zip baixado e extraído com sucesso.
+- **Commit:** (este commit).
+
 ## Pendências conhecidas (ver CONTINUIDADE.md)
 
 - `lib_rede.py` não criada (necessária para E2/E3/E4).

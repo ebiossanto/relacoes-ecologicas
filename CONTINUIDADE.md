@@ -107,7 +107,11 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · E3 e E4 executados
+### 18/10/2026 · agente principal · BioTIME baixado
+- Metadados (2,43 MB) + raw data (183,75 MB ZIP / 1,46 GB CSV, ~12M registros).
+- Documentação: `dados/biotime/README.md`.
+- Raw data não versionado no git (muito grande) — documentado como baixável.
+- Próximo: E2 (saturação S) com EN09/EN10 ou dados BioTIME. Dados terrestres (Kluane) pendente.
 - E4: `dados/ecobase/e4_lump.py` + resultados. 45 modelos, lumpability violada em 44/45, ΔHid < 0 em 6/45, d_traj médio = 0,715.
 - E3: `dados/ecobase/e3_tau.py` + resultados (10 modelos). Racional converge em 8/10; exponencial/potência estáveis em 9/10 (ρ<1); 1 modelo instável.
 - Próximo: E2 (saturação S) — depende de EN16/EN10; fallback EN09. Dados terrestres e séries temporais (Kluane, BioTIME, LTER).

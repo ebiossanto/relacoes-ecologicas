@@ -41,13 +41,21 @@ dados/
 **Total:** 35 modelos, 1243 grupos, 11434 entradas de dieta.
 **Citação obrigatória:** Colleter et al. (2013, 2015) + referência original de cada modelo usado.
 
-### 2. (Futuras) BioTIME — séries temporais de biodiversidade
-**Fonte:** https://biotime.st-andrews.ac.uk/
-**Tipo:** séries temporais de abundância/riqueza por local.
-**Uso planejado:** Q14 (monotonicidade dA/dt, dTST/dt, dEx/dt).
-**Status:** não baixado ainda (download requer aceite de licença por estudo).
+### 2. BioTIME — Séries temporais de biodiversidade (46 modelos → 12M registros)
+
+**Fonte:** https://biotime.st-andrews.ac.uk/ (Dornelas et al. 2025, Global Ecol. Biogeogr.)
+**Tipo:** séries temporais de abundância/biomassa por espécie em locais monitorados.
+**Registros:** ~12 milhões (198 estudos, 3 realms: marinho, terrestre, dulcícola).
+**Licença:** varia por estudo (CC0, CC-BY, ODC-By, ODbL, PDDL).
+**Dados locais:** metadados (2,43 MB) + raw data (183,75 MB ZIP, 1,46 GB CSV) — não versionado no git (muito grande).
+**Uso planejado:** Q14 (monotonicidade dA/dt, dTST/dt, dEx/dt); validação de P_use em séries temporais.
+**Documentação:** `dados/biotime/README.md`.
 
 ### 3. (Futuras) LTER — dados de ecossistemas de longo prazo
+**Fonte:** https://lternet.edu/ e https://portal.edirepository.org/
+**Tipo:** séries temporais de biomassa, fluxos, clima em sítios LTER.
+**Uso planejado:** Q14 (monotonicidade), validação de P_use em séries temporais.
+**Status:** não baixado ainda.
 **Fonte:** https://lternet.edu/ e https://portal.edirepository.org/
 **Tipo:** séries temporais de biomassa, fluxos, clima em sítios LTER.
 **Uso planejado:** Q14 (monotonicidade), validação de P_use em séries temporais.
