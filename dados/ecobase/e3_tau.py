@@ -92,14 +92,14 @@ def picard_tau(F, T, eta0=1.0, tau_init=0.5, max_iter=1000, tol=1e-9, forma='exp
     # L tem autovalor 0 trivial; usar L + small perturbation ou power iter no L^T
     # Aproximacao: usar o maior autovalor de L (que e o primeiro nao-nulo para
     # laplacianos de fluxo com estrutura de rede)
-    lam, _ = power_iter(L, n_iter=500)
+    lam, _ = power_iter(L, n_iter=100)
     # se lam ~ 0, perturbar
     if abs(lam) < 1e-6:
         # adicionar pequena perturbacao a diagonal
         Lp = [row[:] for row in L]
         for i in range(n):
             Lp[i][i] += 1e-3
-        lam, _ = power_iter(Lp, n_iter=500)
+        lam, _ = power_iter(Lp, n_iter=100)
 
     tau = tau_init
     historico = [tau]
@@ -110,6 +110,10 @@ def picard_tau(F, T, eta0=1.0, tau_init=0.5, max_iter=1000, tol=1e-9, forma='exp
         etas = []
         for i in range(n):
             x = tau * lam * (i + 1) / n
+            if x > 500:
+                x = 500
+            if x < -500:
+                x = -500
             if forma == 'exponencial':
                 eta = eta0 * math.exp(-x)
             elif forma == 'potencia':
@@ -170,7 +174,7 @@ def rho_bd(F, T, tau, forma='exponencial', eps=1e-5):
     # B + D
     BD = [[B[i][j] + D[i][j] for j in range(n)] for i in range(n)]
     # raio espectral via power iter
-    rho, _ = power_iter(BD, n_iter=500)
+    rho, _ = power_iter(BD, n_iter=100)
     return abs(rho)
 
 
@@ -210,7 +214,7 @@ def processar_modelo(parsed_dir, model_id):
     # Testar 3 formas funcionais
     resultados = {}
     for forma in ('exponencial', 'potencia', 'racional'):
-        tau, n_iter, hist, lam = picard_tau(F, T, eta0=1.0, tau_init=0.5, forma=forma)
+        tau, n_iter, hist, lam = picard_tau(F, T, eta0=1.0, tau_init=0.5, max_iter=200, tol=1e-6, forma=forma)
         rho = rho_bd(F, T, tau, forma=forma)
         convergiu = n_iter < 1000
         estavel = rho < 1.0

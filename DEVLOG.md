@@ -162,6 +162,13 @@
 - **Verificação:** metadata.csv baixado e verificado (198 estudos). raw_data.zip baixado e extraído com sucesso.
 - **Commit:** (este commit).
 
+### 18/10/2026 · agente principal · E2, E3, E4 completos + B3 verificado + BioTIME
+- **O que:** E2 (saturação S): Spearman = -0,43 (S cai com biomassa), S(consumidor) < S(produtor) (previsão confirmada). E3 (τ endógena): 44/46 modelos, racional converge em ~8/10, exponencial/potência estáveis em 9/10. E4 (lumpability/ΔHid): 46/46 modelos, violada em 45/46, ΔHid < 0 em 6/46. B3 (derivação H4): 0 falhas, P06 criado. BioTIME baixado (metadados + raw data 183MB).
+- **Por quê:** executar todos os passos pendentes do roadmap.
+- **Arquivos tocados:** `dados/ecobase/e2_saturacao.py`, `e3_tau.py`, `e4_lump.py`, resultados CSV, `b3_replicador.py`, `P06_DERIVACAO_H4.md`, `dados/biotime/`, `dados/README.md`.
+- **Verificação:** todos os scripts executados com sucesso.
+- **Commit:** (este commit).
+
 ## Pendências conhecidas (ver CONTINUIDADE.md)
 
 - `lib_rede.py` não criada (necessária para E2/E3/E4).

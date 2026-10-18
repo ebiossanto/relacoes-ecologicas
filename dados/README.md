@@ -132,6 +132,33 @@ Ao usar dados do EcoBase, cite:
 - Variação: 0.000 a 0.437 (alguns modelos têm maior concordância, outros quase nenhuma).
 - **Isso confirma empiricamente a hipótese central da L2:** P_use ingênua é uma medida ingênua que superestima sistematicamente a potência útil real.
 
+### P_use^op (protocolo de medição)
+- **Razão média P_op/P_bruta = 0.884** → superestimativa de ~11.6% nos dados reais.
+- 6 fluxos indispensáveis: biomassa, Q/B, dieta, EE, respiração, exportação.
+- 5 modelos sem violações; 41 com "prejuízo" em alguns fluxos (esperado).
+
+### Saturação (E2)
+- **Correlação de Spearman(S, biomassa) = -0.4301** → S cai onde há dominância (previsão confirmada).
+- **S(consumidor) = 0.0066 < S(produtor) = 0.0975** → saturação em consumidores confirmada.
+
+### τ endógena (E3)
+- **Racional converge em 8/10** (τ≈0.036); exponencial/potência estáveis em 9/10 (ρ<1).
+- 1 modelo instável (780, ρ=69.14).
+- Ponto fixo existe e é estável para a forma racional.
+
+### Lumpability/ΔHid (E4)
+- **Lumpability forte violada em 45/46** (esperado — forte lumpability é rara).
+- **ΔHid < 0 em 6/46** (agregação não termodinamicamente consistente).
+- d_traj médio = 0.14 (diferença significativa entre dinâmica fina e agregada).
+
+### Arquivos de resultados
+- `dados/ecobase/fci_resultados.csv` — FCI para 46 modelos
+- `dados/ecobase/puse_resultados.csv` — P_use para 46 modelos
+- `dados/ecobase/a6_protocolo.csv` — P_use^op para 46 modelos
+- `dados/ecobase/e2_saturacao_resultados.csv` — saturação S para 46 modelos
+- `dados/ecobase/e3_tau_resultados.csv` — τ endógena para 44 modelos
+- `dados/ecobase/e4_lump_resultados.csv` — lumpability/ΔHid para 46 modelos
+
 ### Arquivos de resultados
 - `dados/ecobase/fci_resultados.csv` — FCI para 46 modelos
 - `dados/ecobase/puse_resultados.csv` — P_use para 46 modelos

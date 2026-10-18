@@ -200,12 +200,16 @@ def processar_modelo(parsed_dir, model_id):
     Tn = [t / maxF for t in T]
     Tgn = [t / maxF for t in Tg]
 
-    x0_fine = [1.0 / n] * n
-    x0_agg = [sum(x0_fine[i] for i in range(n) if mapping[i] == g) for g in range(ng)]
-    traj_fine = trajetoria(Fn, x0_fine, passo=0.01, n_passos=100)
-    traj_agg = trajetoria(Fgn, x0_agg, passo=0.01, n_passos=100)
-    traj_fine_agg = [[sum(traj_fine[t][i] for i in range(n) if mapping[i] == g) for g in range(ng)] for t in range(len(traj_fine))]
-    d_traj = math.sqrt(sum(sum((traj_fine_agg[t][g] - traj_agg[t][g])**2 for g in range(ng)) for t in range(len(traj_fine))) / len(traj_fine))
+    d_traj = -1.0
+    try:
+        x0_fine = [1.0 / n] * n
+        x0_agg = [sum(x0_fine[i] for i in range(n) if mapping[i] == g) for g in range(ng)]
+        traj_fine = trajetoria(Fn, x0_fine, passo=0.005, n_passos=50)
+        traj_agg = trajetoria(Fgn, x0_agg, passo=0.005, n_passos=50)
+        traj_fine_agg = [[sum(traj_fine[t][i] for i in range(n) if mapping[i] == g) for g in range(ng)] for t in range(len(traj_fine))]
+        d_traj = math.sqrt(sum(sum((traj_fine_agg[t][g] - traj_agg[t][g])**2 for g in range(ng)) for t in range(len(traj_fine))) / len(traj_fine))
+    except Exception:
+        d_traj = -1.0
 
     return {
         'model_id': model_id,

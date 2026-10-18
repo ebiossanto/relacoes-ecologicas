@@ -107,7 +107,13 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · B3 concluído — derivacao de H4
+### 18/10/2026 · agente principal · Todos os experimentos executados
+- E2: Spearman = -0,43 (S cai com biomassa), S(consumidor) < S(produtor) (previsão confirmada).
+- E3: 44/46 modelos, racional converge em ~8/10, exponencial/potência estáveis em 9/10.
+- E4: 46/46 modelos, lumpability violada em 45/46, ΔHid < 0 em 6/46.
+- B3: 0 falhas. P06 criado. L2-M2 avançado.
+- BioTIME: metadados + raw data baixados.
+- Próximo: B6 (extensão P03), C1-C4 (fronteira de validade), dados terrestres.
 - Código: `b3_replicador.py` (0 falhas). P06 criado (P06_DERIVACAO_H4.md).
 - Teorema B1: homogeneidade -> Teorema 5 recuperado.
 - Teorema B2: condicao de falha do MPP demonstrada com contraexemplo numerico.
