@@ -97,8 +97,12 @@
 - **Verificação:** código reexecutado com 0 falhas após cada correção.
 - **Commit:** baseline.
 
-### 18/10/2026 · agente principal · Organização da linha L2 (desenvolvimento ativo)
-- **O que:** criação de `L2_PLANO_DESENVOLVIMENTO.md` — documento de desenvolvimento da linha mais promissora (L2 — Fundamentos), com objetivo, escopo, entregáveis, marcos com critérios de aceitação, to-do ordenado por dependência (Fases A–D), resumo em linguagem simples dos resultados de E1 e E5, e próximo passo concreto (A4: definição formal de $P_{use}^{op}$).
+### 18/10/2026 · agente principal · A4 — Definição formal de P_use^op (P05)
+- **O que:** criação de `P05_DEFINICAO_PUSE_OPERACIONAL.md` — definição operacional de potência útil com restrições (cone tangente + simplex + balanço de energia + não-negatividade + manutenção paga), funcional ecoenergético completo (OTRA-V §5.2), dinâmica projetada (§5.3), protocolo de medição e verificação dos cinco contrarrequisitos. A fórmula ingênua é o caso particular com todas as restrições removidas.
+- **Por quê:** fechar o marco L2-M1 (definição operacional de P_use), atacando o gargalo central do programa.
+- **Arquivos tocados:** `P05_DEFINICAO_PUSE_OPERACIONAL.md`, `L2_PLANO_DESENVOLVIMENTO.md` (A4 marcado concluído; A5 como próximo passo).
+- **Verificação:** documento consistente com `otra.md` §§5.2, 5.3, 7 e com os resultados de E1.
+- **Commit:** (este commit).
 - **Por quê:** o usuário pediu para começar o desenvolvimento organizando a primeira linha de pesquisa, com objetivo e lista de afazeres, retornando resumo em linguagem simples a cada passo.
 - **Arquivos tocados:** `L2_PLANO_DESENVOLVIMENTO.md`, `DEVLOG.md`, `CONTINUIDADE.md`.
 - **Verificação:** documento consistente com P02 (marcos L2-M1..M4, Q1–Q3, corolários C1–C3); to-do reflete o estado real (E1 e E5 concluídos).

@@ -48,9 +48,9 @@ Sem L2, nenhuma das demais linhas (L1, L3, L4, L5) tem fundamento: se $P_{use}$ 
 - [x] **A1** Reproduzir FCI=0,230769 e α*=1,333333 (regressão vs P04) — `e1_puse.py` E1.1 ✓
 - [x] **A2** Quantificar superestimativa de P_use vs potência líquida — `e1_puse.py` E1.3 ✓
 - [x] **A3** Demonstrar violação dos contrarrequisitos de `otra.md` §3.3 — `e1_puse.py` E1.2 ✓
-- [ ] **A4** Propor definição formal $P_{use}^{op}$ com restrições (cone tangente + simplex + balanço de energia) — derivar de `otra.md` §9B
-- [ ] **A5** Verificar que $P_{use}^{op}$ sobrevive aos 5 contra-exemplos (simulação)
-- [ ] **A6** Protocolo de medição: quais fluxos observáveis são necessários
+- [x] **A4** Propor definição formal $P_{use}^{op}$ com restrições (cone tangente + simplex + balanço de energia) — `P05_DEFINICAO_PUSE_OPERACIONAL.md` ✓
+- [ ] **A5** Verificar que $P_{use}^{op}$ sobrevive aos 5 contra-exemplos (simulação, ≥ 3 parametrizações)
+- [ ] **A6** Protocolo de medição: quais fluxos observáveis são necessários (validar com dados reais ou simulados)
 
 ### Fase B — Derivação de H4 (L2-M2)
 - [ ] **B1** Ler `otra.md` §7 e extrair o esboço da derivação
@@ -90,15 +90,32 @@ Sem L2, nenhuma das demais linhas (L1, L3, L4, L5) tem fundamento: se $P_{use}$ 
 
 **Conclusão:** a ordem de redução importa quando há aproximação. Isso é relevante para L4 (agregação controlada) e reforça a necessidade de quantificar o erro (ΔHid).
 
+## 7.3 A4 — Definição formal de $P_{use}^{op}$ (P05)
+
+**O que foi feito:**
+Propusemos a definição operacional de potência útil com restrições, documentada em `P05_DEFINICAO_PUSE_OPERACIONAL.md`:
+
+- **$P_{use}^{op}$** = soma das potências capturadas, multiplicada por indicadores que bloqueiam automaticamente as violações (captura > oferta, estoque abaixo da manutenção).
+- **Restrições explícitas:** cone tangente (projeção do gradiente), simplex de alocações (soma ≤ 1), balanço de energia (captura ≤ oferta), não-negatividade, manutenção paga.
+- **Potência líquida** $P_{net} = (e\alpha x_1 - r_2)x_2$ — o que realmente sobra após pagar manutenção.
+- **Funcional completo** $\mathcal J = P_{use}^{op} - C_{maint} - C_{adapt} - \mu R_{bal} + \rho \mathcal R$ (de OTRA-V §5.2).
+- **Protocolo de medição:** quais fluxos observáveis são necessários (estoques, taxas de transferência, eficiências, oferta máxima, manutenção, alocações).
+
+**Conclusão:** a fórmula ingênua $P_{use}=e\alpha x_1x_2$ é o caso particular de $P_{use}^{op}$ com **todas as restrições removidas**. É por isso que ela superestima. A definição proposta bloqueia os cinco contrarrequisitos por construção (projeção no cone tangente antes de aplicar o gradiente).
+
+**Próximo:** verificar numericamente (A5) que $P_{use}^{op}$ sobrevive aos cinco contrarrequisitos em ≥ 3 parametrizações.
+
 ## 8. Próximo passo concreto
 
-**A4 — Propor a definição formal $P_{use}^{op}$ com restrições.**
+**A5 — Implementar $P_{use}^{op}$ em Python (stdlib) e verificar os cinco contrarrequisitos.**
 
-- Derivar de `otra.md` §9B (cone tangente, simplex de alocações, balanço de energia).
-- Documentar quais restrições são necessárias e por quê.
-- Implementar em Python (stdlib) e testar contra os 5 contra-exemplos (A5).
+- Implementar as restrições (cone tangente, simplex, balanço de energia, não-negatividade, manutenção paga) como projeções no gradiente.
+- Simular para ≥ 3 parametrizações e verificar que nenhum dos cinco contrarrequisitos ocorre.
+- Comparar com a fórmula ingênua (E1) para quantificar a melhoria.
 
-**Estimativa:** 3–5 dias. Dependências: nenhuma (já temos E1 e E5 como base).
+**Estimativa:** 3–5 dias. Dependências: P05 (definição) — concluída.
+
+> **A6** (protocolo de medição) pode ser feito em paralelo, validando a tabela §3 de P05 com dados simulados.
 
 ---
 

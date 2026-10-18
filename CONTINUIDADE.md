@@ -107,7 +107,10 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · Início do desenvolvimento da linha L2
+### 18/10/2026 · agente principal · A4 concluído — definição formal de P_use^op
+- Documento: `P05_DEFINICAO_PUSE_OPERACIONAL.md` (definição operacional com restrições, funcional completo, protocolo de medição).
+- A4 marcado concluído no `L2_PLANO_DESENVOLVIMENTO.md`; próximo passo A5 (verificação numérica dos 5 contrarrequisitos, ≥ 3 parametrizações).
+- Marcos: L2-M1 avançado (definição proposta; falta verificação).
 - Linha ativa: **L2 — Fundamentos** (mais promissora, fundação de todas as demais).
 - Plano de desenvolvimento: `L2_PLANO_DESENVOLVIMENTO.md` (objetivo, marcos, to-do A–D, próximo passo A4).
 - Próximo passo: **A4** — definição formal de $P_{use}^{op}$ com restrições (cone tangente + simplex + balanço de energia), derivada de `otra.md` §9B. Estimativa 3–5 dias.
