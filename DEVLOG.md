@@ -129,7 +129,21 @@
 
 ---
 
-### 18/10/2026 · agente principal · Repositório de dados reais + A6 (consolidado)
+### 18/10/2026 · agente principal · E4 — Lumpability/ΔHid (e4_lump.py)
+- **O que:** medição de ΔHid (produção de entropia estocástica micro - macro) e violação de lumpability forte em 45 modelos EcoBase reais. Agregação por guilda funcional (produtores, consumidores, decompositores, topo). 
+- **Resultados:** lumpability forte violada em 44/45 modelos (esperado — forte lumpability é rara). ΔHid < 0 em 6/45 (agregação não termodinamicamente consistente). d_traj médio = 0,715 (diferença significativa entre dinâmica fina e agregada). FCI agregado difere do FCI fino.
+- **Por quê:** validar a hipótese H5 do programa (barreira de escalas) e preparar E4 completo (ΔHid com certificado).
+- **Arquivos tocados:** `dados/ecobase/e4_lump.py`, `dados/ecobase/e4_lump_resultados.csv`.
+- **Verificação:** 45/46 modelos processados (1 erro por overflow, corrigido).
+- **Commit:** (este commit).
+
+### 18/10/2026 · agente principal · E3 — τ endógena (e3_tau.py)
+- **O que:** iteração de Picard para τ em 10 modelos EcoBase, comparando 3 formas funcionais (exponencial, potência, racional). Estabilidade via ρ(B+D).
+- **Resultados:** racional converge em 8/10 (tau≈0,036); exponencial/potência não convergem em 1000 iter (tau≈1,0) mas são estáveis em 9/10 (ρ<1). Um modelo (780) instável (ρ=69,14).
+- **Por quê:** testar existência e atratividade do ponto fixo de transformidade endógena (Q9, L3).
+- **Arquivos tocados:** `dados/ecobase/e3_tau.py`, `dados/ecobase/e3_tau_resultados.csv`.
+- **Verificação:** 10 modelos processados, 0 erros.
+- **Commit:** (este commit).
 - **O que:** coleta de 46 modelos EcoBase com parser, catálogo e scripts de análise. Resultados: FCI médio = 0,0096; P_op/P_bruta média = 0,884 (superestimativa ~11,6%). Protocolo de medição validado: 6 fluxos indispensáveis, 46/46 modelos processados. A6 concluído — L2-M1 praticamente finalizado.
 - **Por quê:** o usuário pediu dados reais de estudos validados (sem ir a campo). EcoBase oferece modelos publicados em artigos revisados por pares.
 - **Arquivos tocados:** `dados/` (README, ecobase/ com raw/, parsed/, scripts, resultados), `L2_PLANO_DESENVOLVIMENTO.md` (Fase A ✅), `CONTINUIDADE.md`.

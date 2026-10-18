@@ -1,0 +1,31 @@
+model_id,model_name,n_groups,forma,tau_star,n_iter,convergiu,lambda_lap,rho_BD,estavel
+2,"Alaska, Prince William Sound",19,exponencial,1.0,1000,False,7098.444,0.097361,True
+2,"Alaska, Prince William Sound",19,potencia,0.999084,1000,False,7098.444,0.097272,True
+2,"Alaska, Prince William Sound",19,racional,0.016325,843,True,7098.444,0.086953,True
+239,Central Gulf of California,27,exponencial,1.0,1000,False,1562.040363,0.130563,True
+239,Central Gulf of California,27,potencia,0.952816,1000,False,1562.040363,0.150066,True
+239,Central Gulf of California,27,racional,0.061588,173,True,1562.040363,0.088048,True
+403,Western Channel,52,exponencial,1.0,1000,False,2850.013634,0.09264,True
+403,Western Channel,52,potencia,0.994281,1000,False,2850.013634,0.09257,True
+403,Western Channel,52,racional,0.037913,365,True,2850.013634,0.070698,True
+405,Australia North West Shelf,37,exponencial,1.0,1000,False,8438.048627,0.136888,True
+405,Australia North West Shelf,37,potencia,0.999444,1000,False,8438.048627,0.14394,True
+405,Australia North West Shelf,37,racional,0.014177,1000,False,8438.048627,0.08461,True
+417,Baja California,18,exponencial,1.0,1000,False,2730.47461,0.160732,True
+417,Baja California,18,potencia,0.996363,1000,False,2730.47461,0.180528,True
+417,Baja California,18,racional,0.027305,403,True,2730.47461,0.101023,True
+433,BlackSea,7,exponencial,1.0,1000,False,2760.688706,0.083109,True
+433,BlackSea,7,potencia,0.997526,1000,False,2760.688706,0.091445,True
+433,BlackSea,7,racional,0.026774,535,True,2760.688706,0.039907,True
+473,Calvi Bay,27,exponencial,1.0,1000,False,3020.464734,0.158787,True
+473,Calvi Bay,27,potencia,0.988531,1000,False,3020.464734,0.163279,True
+473,Calvi Bay,27,racional,0.035454,251,True,3020.464734,0.130194,True
+637,Central Chile,21,exponencial,1.0,1000,False,12491.05872,0.090845,True
+637,Central Chile,21,potencia,0.997058,1000,False,12491.05872,0.103052,True
+637,Central Chile,21,racional,0.020047,544,True,12491.05872,0.030692,True
+760,Aegean Sea,44,exponencial,0.999989,1000,False,364.047798,0.126493,True
+760,Aegean Sea,44,potencia,0.864062,1000,False,364.047798,0.125924,True
+760,Aegean Sea,44,racional,0.115163,96,True,364.047798,0.095536,True
+780,Bonifacio Straits Natural Reserve,39,exponencial,1.0,1000,False,103875.00745,69.140246,False
+780,Bonifacio Straits Natural Reserve,39,potencia,0.999965,1000,False,103875.00745,44.208283,False
+780,Bonifacio Straits Natural Reserve,39,racional,0.003482,1000,False,103875.00745,55.145227,False

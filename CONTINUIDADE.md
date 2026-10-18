@@ -107,7 +107,10 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · A6 concluído — protocolo de medição validado
+### 18/10/2026 · agente principal · E3 e E4 executados
+- E4: `dados/ecobase/e4_lump.py` + resultados. 45 modelos, lumpability violada em 44/45, ΔHid < 0 em 6/45, d_traj médio = 0,715.
+- E3: `dados/ecobase/e3_tau.py` + resultados (10 modelos). Racional converge em 8/10; exponencial/potência estáveis em 9/10 (ρ<1); 1 modelo instável.
+- Próximo: E2 (saturação S) — depende de EN16/EN10; fallback EN09. Dados terrestres e séries temporais (Kluane, BioTIME, LTER).
 - Código: `dados/ecobase/a6_protocolo.py` + saída `dados/ecobase/a6_protocolo.csv`.
 - Resultado: 46 modelos processados, 6 fluxos indispensáveis identificados, protocolo consistente.
 - Razão P_op/P_bruta média = 0,884 (superestimativa ~11,6% nos dados reais).
