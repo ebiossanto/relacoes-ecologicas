@@ -97,12 +97,12 @@
 - **Verificação:** código reexecutado com 0 falhas após cada correção.
 - **Commit:** baseline.
 
-### 2026-10-18 · agente principal · Inicialização do repositório git + documentos de desenvolvimento/continuidade
-- **O que:** `git init` no diretório do projeto; criação de `DEVLOG.md` e `CONTINUIDADE.md` (documentos vivos, append-only).
-- **Por quê:** rastreabilidade de passos; handoff entre sessões.
-- **Arquivos tocados:** `.git/`, `.gitignore`, `DEVLOG.md`, `CONTINUIDADE.md`.
-- **Verificação:** `git status` limpo após commit baseline.
-- **Commit:** baseline.
+### 18/10/2026 · agente principal · Criação do repositório GitHub
+- **O que:** repositório privado `ebiossanto/relacoes-ecologicas` criado e push do commit baseline `5210753` (64 arquivos).
+- **Por quê:** versionamento remoto, backup e continuidade entre máquinas/sessões.
+- **Arquivos tocados:** remote `origin` configurado; `CONTINUIDADE.md` (§1 e §7) atualizado.
+- **Verificação:** `git status` limpo; `gh repo view` confirma visibility=PRIVATE, defaultBranch=master, URL=https://github.com/ebiossanto/relacoes-ecologicas.
+- **Commit:** (este commit) + push origin/master.
 
 ---
 

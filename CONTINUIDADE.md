@@ -16,7 +16,7 @@
 - **Experimentos executados (semana 1):**
   - `e5_q13.py` → 0 falhas — Q13 confirmada neste modelo.
   - `e1_puse.py` → 0 falhas — P_use ingênua superestima; contrarrequisitos quantificados.
-- **Repositório git** inicializado (commit baseline).
+- **Repositório git** inicializado (commit baseline `5210753`) e **publicado no GitHub**: https://github.com/ebiossanto/relacoes-ecologicas (privado, branch master).
 - **Agentes de pesquisa** (`biblio-profundo`, `fome-ideador`) criados e registrados em `~/.config/opencode/opencode.json`.
 
 ### O que falta (próxima semana do roadmap)
@@ -107,7 +107,10 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · Handoff inicial
+### 18/10/2026 · agente principal · Publicação no GitHub
+- Repositório privado criado: https://github.com/ebiossanto/relacoes-ecologicas (branch master).
+- Commit baseline `5210753` publicado; working tree limpo.
+- Próximo passo inalterado: `lib_rede.py` (semana 2 do roadmap).
 - Entregue: P00–P04, pesquisa bibliográfica (R01–R04, docs/research/), ideação (docs/ideas/), E1 e E5 executados (0 falhas), correções de honestidade, repositório git inicializado, DEVLOG.md e CONTINUIDADE.md.
 - Próximo passo: `lib_rede.py` (semana 2 do roadmap).
 - Arquivos de referência para retomada: este arquivo (§2) + `DEVLOG.md` (últimas entradas) + `docs/ideas/06-ROADMAP_RAPIDO.md`.
