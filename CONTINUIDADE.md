@@ -107,7 +107,11 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · Publicação no GitHub
+### 18/10/2026 · agente principal · Início do desenvolvimento da linha L2
+- Linha ativa: **L2 — Fundamentos** (mais promissora, fundação de todas as demais).
+- Plano de desenvolvimento: `L2_PLANO_DESENVOLVIMENTO.md` (objetivo, marcos, to-do A–D, próximo passo A4).
+- Próximo passo: **A4** — definição formal de $P_{use}^{op}$ com restrições (cone tangente + simplex + balanço de energia), derivada de `otra.md` §9B. Estimativa 3–5 dias.
+- Marcos atingidos: E1 e E5 (0 falhas). L2-M1 avançado (falta definição com restrições).
 - Repositório privado criado: https://github.com/ebiossanto/relacoes-ecologicas (branch master).
 - Commit baseline `5210753` publicado; working tree limpo.
 - Próximo passo inalterado: `lib_rede.py` (semana 2 do roadmap).

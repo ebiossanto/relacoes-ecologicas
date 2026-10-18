@@ -97,8 +97,12 @@
 - **Verificação:** código reexecutado com 0 falhas após cada correção.
 - **Commit:** baseline.
 
-### 18/10/2026 · agente principal · Criação do repositório GitHub
-- **O que:** repositório privado `ebiossanto/relacoes-ecologicas` criado e push do commit baseline `5210753` (64 arquivos).
+### 18/10/2026 · agente principal · Organização da linha L2 (desenvolvimento ativo)
+- **O que:** criação de `L2_PLANO_DESENVOLVIMENTO.md` — documento de desenvolvimento da linha mais promissora (L2 — Fundamentos), com objetivo, escopo, entregáveis, marcos com critérios de aceitação, to-do ordenado por dependência (Fases A–D), resumo em linguagem simples dos resultados de E1 e E5, e próximo passo concreto (A4: definição formal de $P_{use}^{op}$).
+- **Por quê:** o usuário pediu para começar o desenvolvimento organizando a primeira linha de pesquisa, com objetivo e lista de afazeres, retornando resumo em linguagem simples a cada passo.
+- **Arquivos tocados:** `L2_PLANO_DESENVOLVIMENTO.md`, `DEVLOG.md`, `CONTINUIDADE.md`.
+- **Verificação:** documento consistente com P02 (marcos L2-M1..M4, Q1–Q3, corolários C1–C3); to-do reflete o estado real (E1 e E5 concluídos).
+- **Commit:** (este commit).
 - **Por quê:** versionamento remoto, backup e continuidade entre máquinas/sessões.
 - **Arquivos tocados:** remote `origin` configurado; `CONTINUIDADE.md` (§1 e §7) atualizado.
 - **Verificação:** `git status` limpo; `gh repo view` confirma visibility=PRIVATE, defaultBranch=master, URL=https://github.com/ebiossanto/relacoes-ecologicas.
