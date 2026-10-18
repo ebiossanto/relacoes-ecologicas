@@ -107,7 +107,12 @@
 
 ## 7. Histórico de handoffs (append-only)
 
-### 18/10/2026 · agente principal · BioTIME baixado
+### 18/10/2026 · agente principal · B3 concluído — derivacao de H4
+- Código: `b3_replicador.py` (0 falhas). P06 criado (P06_DERIVACAO_H4.md).
+- Teorema B1: homogeneidade -> Teorema 5 recuperado.
+- Teorema B2: condicao de falha do MPP demonstrada com contraexemplo numerico.
+- L2-M2: avançado (B1-B5 concluídos; B6 pendente).
+- Próximo: B6 (extender P03) ou C1-C4 (fronteira de validade). E3/E4 completo. E2 (saturação). Dados terrestres.
 - Metadados (2,43 MB) + raw data (183,75 MB ZIP / 1,46 GB CSV, ~12M registros).
 - Documentação: `dados/biotime/README.md`.
 - Raw data não versionado no git (muito grande) — documentado como baixável.

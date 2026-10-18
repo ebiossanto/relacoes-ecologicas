@@ -150,7 +150,12 @@
 - **Verificação:** 46/46 modelos parseados; FCI e P_use calculados para todos; protocolo consistente.
 - **Commit:** (este commit).
 
-### 18/10/2026 · agente principal · BioTIME — séries temporais de biodiversidade
+### 18/10/2026 · agente principal · B3 — Derivação de H4 (b3_replicador.py)
+- **O que:** implementação e verificação dos Teoremas B1 e B2 de P06. Teorema B1: homogeneidade recupera Teorema 5 (Fisher-Odum). Teorema B2: condição de falha do MPP com contraexemplo numérico explícito. Simulação: MPP falha sob heterogeneidade, válido sob homogeneidade.
+- **Por quê:** fechar B1-B5 da Fase B (derivação de H4, marco L2-M2).
+- **Arquivos tocados:** `b3_replicador.py`, `P06_DERIVACAO_H4.md`, `L2_PLANO_DESENVOLVIMENTO.md` (B1-B5 concluídos).
+- **Verificação:** 0 falhas; Teorema B1 e B2 verificados numericamente.
+- **Commit:** (este commit).
 - **O que:** download do BioTIME 2.0 (metadados 2,43 MB + raw data 183,75 MB ZIP / 1,46 GB CSV, ~12M registros). Documentação em `dados/biotime/README.md`. Adicionado ao .gitignore (muito grande para git).
 - **Por quê:** o usuário pediu dados reais de estudos validados. BioTIME fornece séries temporais para Q14 (monotonicidade) e validação de P_use em séries temporais.
 - **Arquivos tocados:** `dados/biotime/`, `dados/README.md`, `.gitignore`.

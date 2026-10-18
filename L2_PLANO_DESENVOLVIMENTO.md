@@ -38,7 +38,7 @@ Sem L2, nenhuma das demais linhas (L1, L3, L4, L5) tem fundamento: se $P_{use}$ 
 | Marco | Prazo | Resultado | Critério de aceitação | Status |
 |-------|-------|-----------|----------------------|--------|
 | **L2-M1** | mês 1 | Definição operacional de $P_{use}$ | Sobrevive aos 5 contra-exemplos de `otra.md` §3 sem nenhum ocorrer | ✅ Concluído (P05 + A5 + A6: definição, verificação e protocolo validados em 46 redes reais) |
-| **L2-M2** | mês 2 | Derivação do replicador | Teorema 5 recuperado como caso particular; condição de falha com contraexemplo numérico | ⏳ |
+| **L2-M2** | mês 2 | Derivação do replicador | Teorema 5 recuperado como caso particular; condição de falha com contraexemplo numérico | 🟡 B1-B5 concluídos (P06 + b3_replicador.py, 0 falhas); B6 pendente |
 | **L2-M3** | mês 3 | Fronteira de validade | Desigualdade em termos medíveis; verificada em ≥ 3 parametrizações | ⏳ |
 | **L2-M4** | mês 4 | Nota técnica fechada | Todos os resultados rotulados (teorema/proposição/numérico/conjectura); zero numérico descrito como prova | ⏳ |
 
@@ -52,12 +52,12 @@ Sem L2, nenhuma das demais linhas (L1, L3, L4, L5) tem fundamento: se $P_{use}$ 
 - [x] **A5** Verificar que $P_{use}^{op}$ sobrevive aos 5 contrarrequisitos — `a5_puse_op.py` ✓ (4 parametrizações, 4000 passos, 0 violações)
 - [ ] **A6** Protocolo de medição: validar tabela §3 de P05 com dados simulados ou reais
 
-### Fase B — Derivação de H4 (L2-M2)
-- [ ] **B1** Ler `otra.md` §7 e extrair o esboço da derivação
-- [ ] **B2** Formalizar balanços de massa-energia com competição (modelo R, C, D)
-- [ ] **B3** Derivar replicador $\dot z_k = z_k(\eta_k P_k/c_k - m_k - C(Z))$ a partir dos balanços
-- [ ] **B4** Identificar condições de falha (contraexemplo numérico explícito)
-- [ ] **B5** Verificar que Teorema 5 é caso particular (η, c, m homogêneos)
+### Fase B — Derivação de H4 (L2-M2) · em andamento (B1, B2, B3 concluídos)
+- [x] **B1** Ler `otra.md` §7 e extrair o esboço da derivação — `P06_DERIVACAO_H4.md` §1-2 ✓
+- [x] **B2** Formalizar balanços de massa-energia com competição (modelo R, C, D) — `P06` §2 ✓
+- [x] **B3** Derivar replicador $\dot z_k = z_k(\eta_k P_k/c_k - m_k - C(Z))$ a partir dos balanços — `P06` §2-3 ✓
+- [x] **B4** Identificar condições de falha (contraexemplo numérico explícito) — `P06` §4 + `b3_replicador.py` ✓
+- [x] **B5** Verificar que Teorema 5 é caso particular (η, c, m homogêneos) — `b3_replicador.py` B3.1 ✓
 - [ ] **B6** Extensão de `P03_verificacao_compendio.py` com os novos resultados
 
 ### Fase C — Fronteira de validade (L2-M3)
@@ -144,17 +144,31 @@ Coletamos 46 modelos EcoBase de ecossistemas aquáticos validados (publicados em
 
 **Conclusão:** os dados reais confirmam que a fórmula ingênua superestima a potência útil. A magnitude da superestimativa varia por ecossistema (0% a ~97%), mas a direção é consistente. Isso é a confirmação empírica da hipótese central da L2.
 
+## 7.7 B3 — Derivação de H4 (b3_replicador.py)
+
+**O que foi feito:**
+Implementamos e verificamos numericamente os Teoremas B1 e B2 de P06:
+- **Teorema B1:** com homogeneidade ($\eta/c$ e $m$ constantes), o replicador reduz-se ao Teorema 5 (Fisher–Odum): $\dot p_k = p_k \cdot \gamma \cdot (P_k - \bar P)$. Verificado para 3 projetos.
+- **Teorema B2:** condição de falha do MPP — projeto com maior $P$ pode ser selecionado contra se $\eta P/c$ for menor. Contraexemplo numérico: $P_i=10 > P_j=5$ mas $f_i=1,0 < f_j=3,9$.
+- **Simulação:** com heterogeneidade, o projeto de menor potência bruta domina; com homogeneidade, o de maior potência domina.
+
+**Conclusão:** H4 é derivável de balanços sob homogeneidade. Fora desse regime, a seleção maximiza potência reprodutivamente convertida, não potência bruta. Isso responde à crítica de Månsson & McGlade (1993).
+
 ## 8. Próximo passo concreto
 
-**Fase A concluída (A1–A6).** Próximo: **Fase B — Derivação de H4 (L2-M2)** ou **E3 (τ endógena)**.
+**Fase A concluída (A1–A6). Fase B avançada (B1–B5).** Próximo: **B6** (extensão de P03) ou **Fase C** (fronteira de validade, L2-M3).
 
-Opções (escolher uma):
-1. **B1 — Ler `otra.md` §7** e extrair o esboço da derivação do replicador (teórico, sem código).
-2. **E3 — τ endógena** (`e3_tau.py`): iteração de Picard, ρ(B+D), comparação de 3 formas funcionais. Requer `lib_rede.py`.
+Opções:
+1. **B6** — Estender `P03_verificacao_compendio.py` com os resultados de B1–B5.
+2. **C1–C4** — Caracterizar fronteira "limitado por taxa" vs "limitado por rendimento".
+3. **E3 completo** — rodar em todos os 46 modelos (atualmente 10).
+4. **E4 completo** — rodar em todos os 46 modelos (atualmente 45, 1 erro corrigido).
+5. **E2** — saturação S (depende de EN09/EN10 ou BioTIME).
+6. **Dados terrestres** — Kluane, LTER.
 
-**Estimativa:** B1–B2: 2–3 dias. E3: 4–6 dias (precisa de `lib_rede.py` primeiro).
+**Estimativa:** B6: 1–2 dias. C1–C4: 3–5 dias. E3/E4 completo: 1 dia cada.
 
-> **Recomendação:** começar por B1 (leitura + formalização), paralelamente criando `lib_rede.py` para E3.
+> **Recomendação:** B6 (extensão de P03) para fechar a verificação numérica da L2, depois C1–C4 para a fronteira de validade.
 
 ---
 
