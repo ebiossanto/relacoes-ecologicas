@@ -1,0 +1,115 @@
+# DEVLOG — Documento de Desenvolvimento
+
+> **Projeto:** Relações Ecológicas — programa de pesquisa em ecologia teórica
+> (MPP de Odum, OTRA-V, transformidade endógena, sistemas dinâmicos/lógica)
+> **Local:** `D:\Biblioteca\Relações ecologicas`
+> **Status do repositório:** git local inicializado (commit baseline pendente/realizado).
+> **Documento vivo:** este arquivo é **append-only**. A cada passo (experimento, correção, decisão), adicione uma nova entrada em `## Entradas` com data, autor, resumo, arquivos tocados e referência de commit. Nunca apague histórico; se uma decisão for revertida, registre a reversão como nova entrada.
+
+---
+
+## Como usar este documento
+
+- **Uma entrada por passo** (experimento executado, doc criado/editado, correção de honestidade, decisão de escopo).
+- Formato mínimo de entrada:
+  ```
+  ### YYYY-MM-DD · <autor> · <título curto>
+  - **O que:** ...
+  - **Por quê:** ...
+  - **Arquivos tocados:** ...
+  - **Verificação:** ...
+  - **Commit:** <hash> (ou "sem commit")
+  ```
+- **Não duplique** o conteúdo dos outros docs; este é o índice cronológico. Referencie por caminho.
+- Atualize também `CONTINUIDADE.md` (snapshot + próximos passos) no mesmo passo.
+
+---
+
+## Convenções do projeto
+
+- **Idioma:** português nos documentos; código em Python com comentários em português.
+- **Sem dependências externas** em experimentos: Python 3.13 stdlib (math, cmath, itertools, statistics, typing, random). numpy/scipy **não estão instalados** — não assumir.
+- **Regressão vs P04 obrigatória** antes de qualquer resultado novo (FCI=0,230769; α*=1,333333; b21=0,094285835; ρ(B+D)=0,273861).
+- **Honestidade:** nunca inventar referências, matrizes, autovalores ou fórmulas. Toda afirmação científica deve apontar para P04/P01/P02/otra.md ou para uma fonte com DOI verificado. Se uma afirmação não puder ser verificada, marcar explicitamente.
+- **Prefira Python puro**; se precisar de numpy/scipy, documente a exigência e não assuma instalação.
+- **Numerador de passos (P):** documentos novos usam prefixo `P` (P00…P08) para não colidir com `00_`–`03_` do corpus original.
+- **Linhas/questões:** L1–L6, Q1–Q18, marcos `Lx-My` conforme `P02_LINHAS_E_QUESTOES_DE_PESQUISA.md`.
+- **Arquivos de código na raiz:** `e1_puse.py`, `e5_q13.py`, `P03_verificacao_compendio.py`. Bibliotecas compartilhadas em `lib_rede.py` (a criar).
+- **Saídas de verificação:** `P04_saida_verificacao_compendio.txt` (canônica), `docs/ideas/e1_puse_saida.txt`, `docs/ideas/e5_q13_saida.txt`.
+
+---
+
+## Fases do programa
+
+| Fase | Status | Marcos | Descrição |
+|------|--------|--------|-----------|
+| 0 — Organização do corpus | ✅ concluída | — | Leitura integral, P00–P04, extração do zip `organistica fisiologica` |
+| 1 — Pesquisa bibliográfica | ✅ concluída | — | 4 subagentes, 174 fontes rastreáveis em `docs/research/` |
+| 2 — Ideação | ✅ concluída | — | `docs/ideas/` (8 arquivos, 5 hipóteses, 5 experimentos, 10 conexões) |
+| 3 — Execução (semana 1) | ✅ concluída | L2-M1, L4-M1, Q13 | E1 e E5 executados, 0 falhas |
+| 4 — Execução (semana 2) | ⏳ próxima | — | `lib_rede.py`, E3 (τ endógena) |
+| 5 — Execução (semana 3) | ⏳ | — | E2 (saturação S), E4 (lumpability/ΔHid) |
+| 6 — Consolidação (semana 4) | ⏳ | — | Atualizar síntese com resultados E1–E5 |
+
+---
+
+## Entradas
+
+### 2026-10-18 · agente principal · Organização inicial do corpus e produção dos documentos P00–P04
+- **O que:** Leitura integral do corpus; criação de `P00_PROGRAMA-MESTRE.md`, `P01_COMPENDIO_EQUACOES.md` (~110 equações), `P02_LINHAS_E_QUESTOES_DE_PESQUISA.md` (Q1–Q18, L1–L6, 27 marcos), `P03_verificacao_compendio.py` (30 verificações, 0 falhas, Python puro), `P04_saida_verificacao_compendio.txt`. Extração de `organistica fisiologica.zip`.
+- **Por quê:** ponto de partida do programa de pesquisa; necessidade de inventário, equações organizadas e verificação numérica.
+- **Arquivos tocados:** `P00`, `P01`, `P02`, `P03`, `P04`, pasta `organistica fisiologica/`.
+- **Verificação:** `P03` roda em Python 3.13 stdlib, 30 verificações, 0 falhas.
+- **Commit:** baseline.
+
+### 2026-10-18 · subagentes (general) · Pesquisa bibliográfica profunda (R01–R04)
+- **O que:** 4 subagentes paralelos mapearam MPP/MEPP, transformidade/emergy, TUR/flutuação, eco-exergia/β/ENA/lumpability. Consolidado pelo `biblio-profundo` em `docs/research/00–08` + `R01–R04` (174 fontes rastreáveis).
+- **Por quê:** sustentar as hipóteses com evidência; identificar lacunas e cruzamentos.
+- **Arquivos tocados:** `docs/research/*` (21 arquivos).
+- **Verificação:** DOIs conferidos no Crossref/OpenAlex; invenções sinalizadas (ex.: "Leopold & Milliman 1965" não existe).
+- **Commit:** baseline.
+
+### 2026-10-18 · subagente (general) · Ideação (docs/ideas/)
+- **O que:** `fome-ideador` gerou 8 arquivos em `docs/ideas/`: 5 hipóteses (HF1–HF5), 5 experimentos (E1–E5), 10 conexões inéditas, roadmap de 4 semanas.
+- **Por quê:** transformar fundamentação em hipóteses testáveis e experimentos mínimos.
+- **Arquivos tocados:** `docs/ideas/00–07`.
+- **Verificação:** cada hipótese rastreável a `P01/P02/P04/otra.md/docs/research`.
+- **Commit:** baseline.
+
+### 2026-10-18 · agente principal · Execução de E5 (não-comutatividade Q13)
+- **O que:** implementação corrigida de E5 em `e5_q13.py` (família 8×8 generalizando o 4×4 de E-11.6; controle s=0 exato). Q13 confirmada neste modelo.
+- **Por quê:** testar a não-comutatividade das reduções coarse↔detail.
+- **Arquivos tocados:** `e5_q13.py`, `docs/ideas/e5_q13_saida.txt`, `docs/ideas/06-ROADMAP_RAPIDO.md`, `docs/ideas/08-RESULTADOS_E1_E5.md`.
+- **Verificação:** 0 falhas; regressão vs P04 (spread=3, taxas 1 e 4, geradora válida).
+- **Commit:** baseline.
+
+### 2026-10-18 · agente principal · Execução de E1 (validade de P_use)
+- **O que:** implementação corrigida de E1 em `e1_puse.py` (regressão FCI=0,230769 e α*=1,333333; contrarrequisitos de `otra.md` §3.3; superestimativa quantificada).
+- **Por quê:** fechar o gargalo L2-M1 sobre a definição operacional de `P_use`.
+- **Arquivos tocados:** `e1_puse.py`, `docs/ideas/e1_puse_saida.txt`, `docs/ideas/08-RESULTADOS_E1_E5.md`.
+- **Verificação:** 0 falhas; regressão vs P04.
+- **Commit:** baseline.
+
+### 2026-10-18 · agente principal · Correções de honestidade
+- **O que:** descarte de invenções do `fome-ideador` (matriz 8×8 do P04 inexistente; fórmula `P_sat` logicamente impossível; dois testes de Q13 por artefatos). Marcação de `07-SUGESTOES_PARA_IMPLEMENTACAO.md` como obsoleto.
+- **Por quê:** manter a integridade científica; a fonte da verdade passa a ser o código executado.
+- **Arquivos tocados:** `docs/ideas/07-SUGESTOES_PARA_IMPLEMENTACAO.md`, `docs/ideas/08-RESULTADOS_E1_E5.md`, `docs/ideas/06-ROADMAP_RAPIDO.md`.
+- **Verificação:** código reexecutado com 0 falhas após cada correção.
+- **Commit:** baseline.
+
+### 2026-10-18 · agente principal · Inicialização do repositório git + documentos de desenvolvimento/continuidade
+- **O que:** `git init` no diretório do projeto; criação de `DEVLOG.md` e `CONTINUIDADE.md` (documentos vivos, append-only).
+- **Por quê:** rastreabilidade de passos; handoff entre sessões.
+- **Arquivos tocados:** `.git/`, `.gitignore`, `DEVLOG.md`, `CONTINUIDADE.md`.
+- **Verificação:** `git status` limpo após commit baseline.
+- **Commit:** baseline.
+
+---
+
+## Pendências conhecidas (ver CONTINUIDADE.md)
+
+- `lib_rede.py` não criada (necessária para E2/E3/E4).
+- `mpp_odum (1).zip` é duplicata de `mpp_odum.zip` (decisão de apagar pendente).
+- numpy/scipy não instalados — experimentos futuros devem ser stdlib.
+- `P01` marca tabelas de `β_i` e referências bibliográficas como "a conferir" na fonte primária — verificar antes de calibrar eco-exergia.
+- `P02` §6 excluiu a sublinha de indecidibilidade algorítmica — não reabrir sem nova evidência.

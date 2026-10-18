@@ -1,0 +1,15 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Temp / scratch
+*.tmp
+*.log
+
+# Large binary artifacts (keep source zips in corpus/ but not here)
+# (corpus zips are tracked intentionally)
